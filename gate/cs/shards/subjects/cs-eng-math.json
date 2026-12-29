@@ -1993,6 +1993,33 @@
       }
     },
     {
+      "id": "GATE_CS_2021_S1_Q30",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 30,
+      "paperQuestionNumber": 20,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "calculus",
+      "topicName": "Limits",
+      "difficulty": "easy",
+      "question": "Consider the following expression.\n$$\\lim_{x \\to -3} \\frac{\\sqrt{2x + 22} - 4}{x + 3}$$\nThe value of the above expression (rounded to $2$ decimal places) is ________.",
+      "explanation": "Using L'Hôpital's rule (0/0 form): $\\lim_{x \\to -3} \\frac{1/\\sqrt{2x + 22}}{1} = \\frac{1}{\\sqrt{16}} = \\frac{1}{4} = 0.25$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 0.25,
+        "max": 0.25
+      }
+    },
+    {
       "id": "GATE_CS_2021_S2_Q32",
       "exam": "GATE",
       "paper": "CS",
@@ -2933,6 +2960,33 @@
         "(D) $P, Q$ and $S$ only"
       ],
       "correctIndex": 3
+    },
+    {
+      "id": "GATE_CS_2018_S1_Q54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2018,
+      "shift": "Single Shift",
+      "questionNumber": 54,
+      "paperQuestionNumber": 44,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "probability-bayes-theorem",
+      "topicName": "Bayes' Theorem",
+      "difficulty": "medium",
+      "question": "Consider Guwahati (G) and Delhi (D) whose temperatures can be classified as high ($H$), medium ($M$) and low ($L$). Let $P(H_G)$ denote the probability that Guwahati has high temperature. Similarly, $P(M_G)$ and $P(L_G)$ denotes the probability of Guwahati having medium and low temperatures respectively. Similarly, we use $P(H_D), P(M_D)$ and $P(L_D)$ for Delhi.\n\nThe following table gives the conditional probabilities for Delhi's temperature given Guwahati's temperature:\n\n| | $H_D$ | $M_D$ | $L_D$ |\n| :---: | :---: | :---: | :---: |\n| $H_G$ | $0.40$ | $0.48$ | $0.12$ |\n| $M_G$ | $0.10$ | $0.65$ | $0.25$ |\n| $L_G$ | $0.01$ | $0.50$ | $0.49$ |\n\nIf it is known that $P(H_G) = 0.2$, $P(M_G) = 0.5$, and $P(L_G) = 0.3$, then the probability (correct to two decimal places) that Guwahati has high temperature given that Delhi has high temperature is ________.",
+      "explanation": "By Bayes' theorem: $P(H_D) = 0.2(0.40) + 0.5(0.10) + 0.3(0.01) = 0.08 + 0.05 + 0.003 = 0.133$. Thus $P(H_G \\mid H_D) = \\frac{0.08}{0.133} \\approx 0.6015 \\approx 0.60$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 0.6,
+        "max": 0.62
+      }
     },
     {
       "id": "GATE_CS_2017_S1_Q11",
@@ -3926,6 +3980,36 @@
       }
     },
     {
+      "id": "GATE_CS_2015_S2_Q13",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 13,
+      "paperQuestionNumber": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "discrete-math-relations",
+      "topicName": "Relations & Properties",
+      "difficulty": "easy",
+      "question": "Let $R$ be the relation on the set of positive integers such that $aRb$ if and only if $a$ and $b$ are distinct and have a common divisor other than $1$. Which one of the following statements about $R$ is true?",
+      "explanation": "Because $a$ and $b$ must be **distinct**, $R$ is irreflexive (not reflexive). $\\gcd(a,b) = \\gcd(b,a) > 1$ makes $R$ **symmetric**. $R$ is **not transitive**: $2R6$ and $6R3$, yet $\\gcd(2,3) = 1$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$R$ is symmetric and reflexive but not transitive",
+        "$R$ is reflexive but not symmetric and not transitive",
+        "$R$ is transitive but not reflexive and not symmetric",
+        "$R$ is symmetric but not reflexive and not transitive"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2015_S1_Q14",
       "exam": "GATE",
       "paper": "CS",
@@ -3956,6 +4040,33 @@
       "correctIndex": 1
     },
     {
+      "id": "GATE_CS_2015_S2_Q14",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 14,
+      "paperQuestionNumber": 4,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "number-theory",
+      "topicName": "Divisors & Factorization",
+      "difficulty": "easy",
+      "question": "The number of divisors of $2100$ is ________.",
+      "explanation": "Prime factorization: $2100 = 2^2 \\times 3^1 \\times 5^2 \\times 7^1$. Number of positive divisors $= (2+1)(1+1)(2+1)(1+1) = 3 \\times 2 \\times 3 \\times 2 = 36$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 36.0,
+        "max": 36.0
+      }
+    },
+    {
       "id": "GATE_CS_2015_S1_Q15",
       "exam": "GATE",
       "paper": "CS",
@@ -3984,6 +4095,33 @@
         "$\\frac{x}{(1-x)^2}$"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2015_S2_Q15",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 15,
+      "paperQuestionNumber": 5,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "linear-algebra",
+      "topicName": "Eigenvalues",
+      "difficulty": "easy",
+      "question": "The larger of the two eigenvalues of the matrix $\\begin{bmatrix} 4 & 5 \\\\ 2 & 1 \\end{bmatrix}$ is ________.",
+      "explanation": "Characteristic polynomial: $(4-\\lambda)(1-\\lambda) - 10 = \\lambda^2 - 5\\lambda - 6 = (\\lambda - 6)(\\lambda + 1) = 0$. Eigenvalues are $6$ and $-1$; the larger one is $6$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 6.0,
+        "max": 6.0
+      }
     },
     {
       "id": "GATE_CS_2015_S3_Q15",
@@ -5071,6 +5209,36 @@
         "min": 2.0,
         "max": 2.0
       }
+    },
+    {
+      "id": "GATE_CS_2014_S1_Q16",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 1",
+      "questionNumber": 16,
+      "paperQuestionNumber": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "calculus",
+      "topicName": "Calculus & Rolle's Theorem",
+      "difficulty": "medium",
+      "question": "Let the function\n$$f(\\theta) = \\begin{vmatrix} \\sin \\theta & \\cos \\theta & \\tan \\theta \\\\ \\sin(\\pi/6) & \\cos(\\pi/6) & \\tan(\\pi/6) \\\\ \\sin(\\pi/3) & \\cos(\\pi/3) & \\tan(\\pi/3) \\end{vmatrix}$$\nwhere $\\theta \\in \\left[\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right]$ and $f'(\\theta)$ denote the derivative of $f$ with respect to $\\theta$. Which of the following statements is/are **TRUE**?\n- (I) There exists $\\theta \\in \\left(\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right)$ such that $f'(\\theta) = 0$.\n- (II) There exists $\\theta \\in \\left(\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right)$ such that $f'(\\theta) \\neq 0$.",
+      "explanation": "$f(\\pi/6) = 0$ and $f(\\pi/3) = 0$ because two rows become identical. Since $f$ is continuous on $[\\pi/6, \\pi/3]$ and differentiable on $(\\pi/6, \\pi/3)$, by Rolle's theorem there exists $\\theta$ with $f'(\\theta) = 0$ (I is true). Also $f(\\theta)$ is not identically zero (e.g., at $\\theta = \\pi/4$, rows are linearly independent), so $f'(\\theta)$ cannot be identically $0$ (II is true).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "GATE_CS_2014_S3_Q16",
@@ -6209,6 +6377,66 @@
         "(D) $R > 0$"
       ],
       "correctIndex": 2
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q40",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 40,
+      "paperQuestionNumber": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "discrete-math-logic",
+      "topicName": "First-Order Logic",
+      "difficulty": "medium",
+      "question": "Which one of the following options is **CORRECT** given three positive integers $x, y$ and $z$, and a predicate\n$$P(x) = \\neg(x = 1) \\land \\forall y\\left(\\exists z(x = y * z) \\implies (y = x) \\lor (y = 1)\\right)$$",
+      "explanation": "$P(x)$ states that $x \\neq 1$ and every positive divisor $y$ of $x$ must be either $1$ or $x$, which is the exact definition of a prime number.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$P(x)$ being true means that $x$ is a prime number",
+        "$P(x)$ being true means that $x$ is a number other than $1$",
+        "$P(x)$ is always true irrespective of the value of $x$",
+        "$P(x)$ being true means that $x$ has exactly two factors other than $1$ and $x$"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q41",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 41,
+      "paperQuestionNumber": 31,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "calculus",
+      "topicName": "Definite Integration",
+      "difficulty": "medium",
+      "question": "Given $i = \\sqrt{-1}$, what will be the evaluation of the definite integral $\\int_{0}^{\\pi/2} \\frac{\\cos x + i\\sin x}{\\cos x - i\\sin x} \\, dx$?",
+      "explanation": "Using Euler's identity, $\\frac{\\cos x + i\\sin x}{\\cos x - i\\sin x} = \\frac{e^{ix}}{e^{-ix}} = e^{2ix}$. Integrating from $0$ to $\\pi/2$ gives $\\left[\\frac{e^{2ix}}{2i}\\right]_0^{\\pi/2} = \\frac{e^{i\\pi} - 1}{2i} = \\frac{-1 - 1}{2i} = \\frac{-1}{i} = i$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$0$",
+        "$2$",
+        "$-i$",
+        "$i$"
+      ],
+      "correctIndex": 3
     },
     {
       "id": "GATE_CS_2011_S1_Q43",

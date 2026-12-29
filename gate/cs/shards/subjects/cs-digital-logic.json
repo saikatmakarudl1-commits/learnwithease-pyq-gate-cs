@@ -2074,6 +2074,36 @@
       "correctIndex": 3
     },
     {
+      "id": "GATE_CS_2014_S1_Q17",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 1",
+      "questionNumber": 17,
+      "paperQuestionNumber": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra-and-kmaps",
+      "topicName": "Boolean Algebra & Minimization",
+      "difficulty": "easy",
+      "question": "Consider the following Boolean expression for $F$:\n$$F(P, Q, R, S) = PQ + \\bar{P}QR + \\bar{P}Q\\bar{R}S$$\nThe minimal sum-of-products form of $F$ is",
+      "explanation": "Factoring out $Q$: $F = Q(P + \\bar{P}(R + \\bar{R}S)) = Q(P + R + S) = PQ + QR + QS$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$PQ + QR + QS$",
+        "$P + Q + R + S$",
+        "$\\bar{P} + \\bar{Q} + \\bar{R} + \\bar{S}$",
+        "$\\bar{P}R + \\bar{P}\\bar{R}S + P$"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2014_S2_Q17",
       "exam": "GATE",
       "paper": "CS",
@@ -2132,6 +2162,33 @@
         "(D) $\\bar{P}\\bar{Q}\\bar{S} + \\bar{P}QS + PQS + P\\bar{Q}\\bar{S}$"
       ],
       "correctIndex": 1
+    },
+    {
+      "id": "GATE_CS_2014_S1_Q18",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 1",
+      "questionNumber": 18,
+      "paperQuestionNumber": 8,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "number-representations-and-arithmetic",
+      "topicName": "Number Systems & Radix",
+      "difficulty": "easy",
+      "question": "The base (or radix) of the number system such that the following equation holds is ________.\n$$\\frac{312}{20} = 13.1$$",
+      "explanation": "Converting to base $r$: $3r^2 + r + 2 = (2r)(r + 3 + 1/r) = 2r^2 + 6r + 2 \\implies r^2 - 5r = 0 \\implies r = 5$ (valid since all digits $< 5$).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 5.0,
+        "max": 5.0
+      }
     },
     {
       "id": "GATE_CS_2014_S3_Q18",

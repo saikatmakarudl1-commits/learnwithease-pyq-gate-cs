@@ -1280,6 +1280,33 @@
       }
     },
     {
+      "id": "GATE_CS_2021_S1_Q32",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 32,
+      "paperQuestionNumber": 22,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "memory-hierarchy-and-cache-mapping",
+      "topicName": "Direct-Mapped Cache Tag Bits",
+      "difficulty": "easy",
+      "question": "Consider a computer system with a byte-addressable primary memory of size $2^{32}$ bytes. Assume the computer system has a direct-mapped cache of size $32\\text{ KB}$ ($1\\text{ KB} = 2^{10}$ bytes), and each cache block is of size $64$ bytes. The size of the tag field is ________ bits.",
+      "explanation": "Physical address $= 32$ bits. Block offset $= \\log_2(64) = 6$ bits. Number of cache lines $= 32\\text{ KB} / 64\\text{ B} = 512 = 2^9$, so index $= 9$ bits. Tag bits $= 32 - 9 - 6 = 17$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 17.0,
+        "max": 17.0
+      }
+    },
+    {
       "id": "GATE_CS_2021_S1_Q34",
       "exam": "GATE",
       "paper": "CS",
@@ -1542,6 +1569,33 @@
         "3, 5, 1, 2, 4"
       ],
       "correctIndex": 2
+    },
+    {
+      "id": "GATE_CS_2020_S1_Q31",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2020,
+      "shift": "Single Shift",
+      "questionNumber": 31,
+      "paperQuestionNumber": 21,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "memory-hierarchy-and-cache-mapping",
+      "topicName": "Cache AMAT & Burst Transfer",
+      "difficulty": "medium",
+      "question": "A direct mapped cache memory of $1\\text{ MB}$ has a block size of $256$ bytes. The cache has an access time of $3\\text{ ns}$ and a hit rate of $94\\%$. During a cache miss, it takes $20\\text{ ns}$ to bring the first word of a block from the main memory, while each subsequent word takes $5\\text{ ns}$. The word size is $64$ bits. The average memory access time in $\\text{ns}$ (round off to $1$ decimal place) is ________.",
+      "explanation": "Word size $= 64\\text{ bits} = 8\\text{ bytes}$. Words per block $= 256 / 8 = 32$. Miss penalty $= 20 + 31 \\times 5 = 175\\text{ ns}$. $\\text{AMAT} = 3 + 0.06 \\times 175 = 3 + 10.5 = 13.5\\text{ ns}$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 13.5,
+        "max": 13.5
+      }
     },
     {
       "id": "GATE_CS_2020_S1_Q39",
@@ -2638,6 +2692,63 @@
       }
     },
     {
+      "id": "GATE_CS_2015_S2_Q53",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 53,
+      "paperQuestionNumber": 43,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "instruction-pipelining-and-hazards",
+      "topicName": "Pipeline Hazards & Forwarding",
+      "difficulty": "hard",
+      "question": "Consider the sequence of machine instructions given below:\n```\nMUL  R5, R0, R1\nDIV  R6, R2, R3\nADD  R7, R5, R6\nSUB  R8, R7, R4\n```\nIn the above sequence, `R0` to `R8` are general purpose registers. In the instructions shown, the first register stores the result of the operation performed on the second and the third registers. This sequence of instructions is to be executed in a pipelined instruction processor with the following 4 stages: (1) Instruction Fetch and Decode (IF), (2) Operand Fetch (OF), (3) Perform Operation (PO) and (4) Write back the result (WB). The IF, OF and WB stages take $1$ clock cycle each for any instruction. The PO stage takes $1$ clock cycle for `ADD` or `SUB` instruction, $3$ clock cycles for `MUL` instruction and $5$ clock cycles for `DIV` instruction. The pipelined processor uses operand forwarding from the PO stage to the OF stage. The number of clock cycles taken for the execution of the above sequence of instructions is ________.",
+      "explanation": "With one shared `PO` stage and `PO`-to-`OF` operand forwarding (in-order execution):\n- `MUL`: `IF`(1), `OF`(2), `PO`(3, 4, 5), `WB`(6)\n- `DIV`: `IF`(2), `OF`(3), stalls in `OF` waiting for `PO`, `PO`(6, 7, 8, 9, 10), `WB`(11)\n- `ADD`: `IF`(3), stalls in `OF` waiting for `R6` and `PO`, `PO`(11), `WB`(12)\n- `SUB`: `IF`(4..10), `OF`(11, receives `R7` via forwarding from `PO`(11)), `PO`(12), `WB`(13)\n\nTotal execution time $= 13$ clock cycles.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 13.0,
+        "max": 13.0
+      }
+    },
+    {
+      "id": "GATE_CS_2015_S2_Q54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 54,
+      "paperQuestionNumber": 44,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "subroutine-call-stack",
+      "topicName": "Stack Pointer & CALL Instruction",
+      "difficulty": "medium",
+      "question": "Consider a processor with byte-addressable memory. Assume that all registers, including Program Counter (PC) and Program Status Word (PSW), are of size $2$ bytes. A stack in the main memory is implemented from memory location $(0100)_{16}$ and it grows upward. The stack pointer (SP) points to the top element of the stack. The current value of SP is $(016\\text{E})_{16}$. The `CALL` instruction is of two words, the first word is the op-code and the second word is the starting address of the subroutine (one word $= 2$ bytes). The `CALL` instruction is implemented as follows:\n- Store the current value of PC in the stack\n- Store the value of PSW register in the stack\n- Load the starting address of the subroutine in PC\n\nThe content of PC just before the fetch of a `CALL` instruction is $(5\\text{FA}0)_{16}$. After execution of the `CALL` instruction, the value of the stack pointer is",
+      "explanation": "The stack grows **upward** (increasing addresses) and both PC and PSW are $2$ bytes each ($4$ bytes total pushed). Thus SP increments from $(016\\text{E})_{16}$ by $4$ bytes to $(0172)_{16}$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$(016\\text{A})_{16}$",
+        "$(016\\text{C})_{16}$",
+        "$(0170)_{16}$",
+        "$(0172)_{16}$"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2015_S3_Q57",
       "exam": "GATE",
       "paper": "CS",
@@ -2693,6 +2804,33 @@
       "natRange": {
         "min": 0.75,
         "max": 0.75
+      }
+    },
+    {
+      "id": "GATE_CS_2014_S1_Q19",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 1",
+      "questionNumber": 19,
+      "paperQuestionNumber": 9,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "instruction-formats",
+      "topicName": "Instruction Format & Addressing",
+      "difficulty": "easy",
+      "question": "A machine has a $32$-bit architecture, with $1$-word long instructions. It has $64$ registers, each of which is $32$ bits long. It needs to support $45$ instructions, which have an immediate operand in addition to two register operands. Assuming that the immediate operand is an unsigned integer, the maximum value of the immediate operand is ________.",
+      "explanation": "Opcode bits $= \\lceil \\log_2 45 \\rceil = 6$. Each of two register operands needs $\\log_2 64 = 6$ bits. Remaining bits for immediate $= 32 - 6 - 6 - 6 = 14$. Max unsigned value $= 2^{14} - 1 = 16383$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 16383.0,
+        "max": 16383.0
       }
     },
     {
@@ -2810,6 +2948,33 @@
       "correctIndex": 3
     },
     {
+      "id": "GATE_CS_2014_S3_Q53",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 3",
+      "questionNumber": 53,
+      "paperQuestionNumber": 43,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "instruction-pipelining-and-hazards",
+      "topicName": "Pipeline Performance & Speedup",
+      "difficulty": "hard",
+      "question": "An instruction pipeline has five stages, namely, instruction fetch (IF), instruction decode and register fetch (ID/RF), instruction execution (EX), memory access (MEM), and register writeback (WB) with stage latencies $1\\text{ ns}$, $2.2\\text{ ns}$, $2\\text{ ns}$, $1\\text{ ns}$, and $0.75\\text{ ns}$, respectively (ns stands for nanoseconds). To gain in terms of frequency, the designers have decided to split the ID/RF stage into three stages (ID, RF1, RF2) each of latency $2.2/3\\text{ ns}$. Also, the EX stage is split into two stages (EX1, EX2) each of latency $1\\text{ ns}$. The new design has a total of eight pipeline stages. A program has $20\\%$ branch instructions which execute in the EX stage and produce the next instruction pointer at the end of the EX stage in the old design and at the end of the EX2 stage in the new design. The IF stage stalls after fetching a branch instruction until the next instruction pointer is computed. All instructions other than the branch instruction have an average CPI of one in both the designs. The execution times of this program on the old and the new design are $P$ and $Q$ nanoseconds, respectively. The value of $P/Q$ is ________.",
+      "explanation": "Old pipeline: cycle time $= \\max(1, 2.2, 2, 1, 0.75) = 2.2\\text{ ns}$. Branch stalls $= 2$ cycles (ID/RF + EX), so $\\text{CPI}_P = 1 + 0.2 \\times 2 = 1.4 \\implies P = 1.4 \\times 2.2 = 3.08\\text{ ns/inst}$. New pipeline: cycle time $= \\max(1, 2.2/3, 1, 1, 0.75) = 1\\text{ ns}$. Branch stalls $= 5$ cycles (ID, RF1, RF2, EX1, EX2), so $\\text{CPI}_Q = 1 + 0.2 \\times 5 = 2.0 \\implies Q = 2.0 \\times 1 = 2.0\\text{ ns/inst}$. Therefore $P/Q = 3.08 / 2.0 = 1.54$ (official accepted range: $1.50$ to $1.60$).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 1.5,
+        "max": 1.6
+      }
+    },
+    {
       "id": "GATE_CS_2014_S1_Q54",
       "exam": "GATE",
       "paper": "CS",
@@ -2868,6 +3033,33 @@
         "Width of processor to main memory data bus"
       ],
       "correctIndex": 3
+    },
+    {
+      "id": "GATE_CS_2014_S3_Q54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 3",
+      "questionNumber": 54,
+      "paperQuestionNumber": 44,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "memory-hierarchy-and-cache-mapping",
+      "topicName": "Cache Memory Access Time",
+      "difficulty": "medium",
+      "question": "The memory access time is $1$ nanosecond for a read operation with a hit in cache, $5$ nanoseconds for a read operation with a miss in cache, $2$ nanoseconds for a write operation with a hit in cache and $10$ nanoseconds for a write operation with a miss in cache. Execution of a sequence of instructions involves $100$ instruction fetch operations, $60$ memory operand read operations and $40$ memory operand write operations. The cache hit-ratio is $0.9$. The average memory access time (in nanoseconds) in executing the sequence of instructions is ________.",
+      "explanation": "Total operations $= 100 + 60 + 40 = 200$: $160$ reads ($80\\%$) and $40$ writes ($20\\%$). Avg read time $= 0.9(1) + 0.1(5) = 1.4\\text{ ns}$. Avg write time $= 0.9(2) + 0.1(10) = 2.8\\text{ ns}$. Overall AMAT $= 0.8(1.4) + 0.2(2.8) = 1.12 + 0.56 = 1.68\\text{ ns}$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 1.68,
+        "max": 1.68
+      }
     },
     {
       "id": "GATE_CS_2014_S2_Q55",
@@ -3224,6 +3416,36 @@
       "correctIndex": 0
     },
     {
+      "id": "GATE_CS_2011_S1_Q21",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 21,
+      "paperQuestionNumber": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "io-and-interrupts",
+      "topicName": "I/O Organization & Interrupts",
+      "difficulty": "easy",
+      "question": "A computer handles several interrupt sources of which the following are relevant for this question:\n- Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)\n- Interrupt from Mouse (raises interrupt if the mouse is moved or a button is pressed)\n- Interrupt from Keyboard (raises interrupt when a key is pressed or released)\n- Interrupt from Hard Disk (raises interrupt when a disk read is completed)\n\nWhich one of these will be handled at the **HIGHEST** priority?",
+      "explanation": "Overheating threatens hardware damage/system failure, so a CPU thermal sensor interrupt is handled at the highest priority (above standard I/O peripherals).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Interrupt from Hard Disk",
+        "Interrupt from Mouse",
+        "Interrupt from Keyboard",
+        "Interrupt from CPU temperature sensor"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2011_S1_Q31",
       "exam": "GATE",
       "paper": "CS",
@@ -3252,6 +3474,36 @@
         "(D) Base Indexed Addressing"
       ],
       "correctIndex": 3
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q38",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 38,
+      "paperQuestionNumber": 28,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "io-and-dma",
+      "topicName": "DMA & Programmed I/O",
+      "difficulty": "medium",
+      "question": "On a non-pipelined sequential processor, a program segment, which is a part of the interrupt service routine, is given to transfer $500$ bytes from an I/O device to memory.\n\n```\n      Initialize the address register\n      Initialize the count to 500\nLOOP: Load a byte from device\n      Store in memory at address given by address register\n      Increment the address register\n      Decrement the count\n      If count != 0 go to LOOP\n```\n\nAssume that each statement in this program is equivalent to a machine instruction which takes one clock cycle to execute if it is a non-load/store instruction. The load-store instructions take two clock cycles to execute.\n\nThe designer of the system also has an alternate approach of using the DMA controller to implement the same transfer. The DMA controller requires $20$ clock cycles for initialization and other overheads. Each DMA transfer cycle takes two clock cycles to transfer one byte of data from the device to the memory.\n\nWhat is the approximate speedup when the DMA controller based design is used in place of the interrupt driven program based input-output?",
+      "explanation": "Programmed I/O: $2$ cycles init $+ 500 \\times (2 + 2 + 1 + 1 + 1) = 2 + 3500 = 3502$ cycles. DMA: $20 + 500 \\times 2 = 1020$ cycles. Speedup $= \\frac{3502}{1020} \\approx 3.43 \\approx 3.4$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$3.4$",
+        "$4.4$",
+        "$5.1$",
+        "$6.7$"
+      ],
+      "correctIndex": 0
     },
     {
       "id": "GATE_CS_2011_S1_Q51",

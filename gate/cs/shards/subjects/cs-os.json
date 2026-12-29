@@ -1458,6 +1458,36 @@
       }
     },
     {
+      "id": "GATE_CS_2020_S1_Q21",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2020,
+      "shift": "Single Shift",
+      "questionNumber": 21,
+      "paperQuestionNumber": 11,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "memory-management-allocation",
+      "topicName": "Memory Allocation (Fit Algorithms)",
+      "difficulty": "easy",
+      "question": "Consider allocation of memory to a new process. Assume that none of the existing holes in the memory will exactly fit the process's memory requirement. Hence, a new hole of smaller size will be created if allocation is made in any of the existing holes. Which one of the following statements is **TRUE**?",
+      "explanation": "Best fit chooses the smallest hole that can accommodate the process, so the leftover hole is always $\\le$ the leftover hole from any other fit policy (including first fit).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The hole created by first fit is always larger than the hole created by next fit.",
+        "The hole created by worst fit is always larger than the hole created by first fit.",
+        "The hole created by best fit is never larger than the hole created by first fit.",
+        "The hole created by next fit is never larger than the hole created by best fit."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "GATE_CS_2020_S1_Q22",
       "exam": "GATE",
       "paper": "CS",

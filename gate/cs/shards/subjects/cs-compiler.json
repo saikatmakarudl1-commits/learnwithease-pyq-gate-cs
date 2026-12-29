@@ -859,6 +859,36 @@
       }
     },
     {
+      "id": "GATE_CS_2022_S1_Q13",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 13,
+      "paperQuestionNumber": 13,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-compiler",
+      "subjectName": "Compiler Design",
+      "topicSlug": "lexical-analysis-and-parsing-ll-lr",
+      "topicName": "LR(1) & LALR(1) Parsing",
+      "difficulty": "easy",
+      "question": "Which one of the following statements is **TRUE**?",
+      "explanation": "Every DCFL has an LR(1) grammar, so LR(1) parsing is sufficient for deterministic context-free languages. (LALR(1) *can* introduce reduce-reduce conflicts when merging LR(1) states.)",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The LALR(1) parser for a grammar G cannot have reduce-reduce conflict if the LR(1) parser for G does not have reduce-reduce conflict.",
+        "Symbol table is accessed only during the lexical analysis phase.",
+        "Data flow analysis is necessary for run-time memory management.",
+        "LR(1) parsing is sufficient for deterministic context-free languages."
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2022_S1_Q29",
       "exam": "GATE",
       "paper": "CS",
@@ -1737,6 +1767,33 @@
         "P $\\leftrightarrow$ iv, Q $\\leftrightarrow$ i, R $\\leftrightarrow$ ii, S $\\leftrightarrow$ iii"
       ],
       "correctIndex": 1
+    },
+    {
+      "id": "GATE_CS_2016_S1_Q55",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2016,
+      "shift": "Set 1",
+      "questionNumber": 55,
+      "paperQuestionNumber": 45,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-compiler",
+      "subjectName": "Compiler Design",
+      "topicSlug": "operator-precedence-and-associativity",
+      "topicName": "Operator Precedence & Associativity",
+      "difficulty": "easy",
+      "question": "The attributes of three arithmetic operators in some programming language are given below.\n\n| Operator | Precedence | Associativity | Arity |\n| :---: | :---: | :---: | :---: |\n| `+` | High | Left | Binary |\n| `-` | Medium | Right | Binary |\n| `*` | Low | Left | Binary |\n\nThe value of the expression `2 - 5 + 1 - 7 * 3` in this language is ________.",
+      "explanation": "Highest precedence (`+`): `2 - (5 + 1) - 7 * 3` $= 2 - 6 - 7 * 3$. Next (`-`, **right**-associative): `(2 - (6 - 7)) * 3` $= (2 - (-1)) * 3 = 3 * 3 = 9$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 9.0,
+        "max": 9.0
+      }
     },
     {
       "id": "GATE_CS_2016_S2_Q55",
@@ -2640,6 +2697,37 @@
         "(D)"
       ],
       "correctIndex": 1
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q46",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 46,
+      "paperQuestionNumber": 36,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-compiler",
+      "subjectName": "Compiler Design",
+      "topicSlug": "code-generation-registers",
+      "topicName": "Code Generation & Register Allocation",
+      "difficulty": "medium",
+      "question": "Consider evaluating the following expression tree on a machine with load-store architecture in which memory can be accessed only through load and store instructions. The variables $a, b, c, d$ and $e$ are initially stored in memory. The binary operators used in this expression tree can be evaluated by the machine only when the operands are in registers. The instructions produce result only in a register. If no intermediate results can be stored in memory, what is the minimum number of registers needed to evaluate this expression?",
+      "explanation": "By Sethi-Ullman numbering: all leaves need label $1$ (since binary ops require operands in registers). Left subtree `a - b` needs $2$ registers. Right subtree: `c + d` needs $2$ registers; `e - (c + d)` has left child $1$ and right child $2$, so it needs $\\max(1,2) = 2$ registers (evaluate `c+d` into $R_1$, load `e` into $R_2$, compute $R_2 - R_1$). At the root `+`, both subtrees need $2$ registers, so total minimum registers $= 2 + 1 = 3$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2011_s1_q46.webp",
+      "options": [
+        "$2$",
+        "$9$",
+        "$5$",
+        "$3$"
+      ],
+      "correctIndex": 3
     },
     {
       "id": "GATE_CS_2011_S1_Q57",

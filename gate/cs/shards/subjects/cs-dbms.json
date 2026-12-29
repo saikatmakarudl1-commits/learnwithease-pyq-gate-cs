@@ -896,6 +896,36 @@
       }
     },
     {
+      "id": "GATE_CS_2022_S1_Q14",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 14,
+      "paperQuestionNumber": 14,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "normalization-bcnf-3nf",
+      "topicName": "BCNF Normalization",
+      "difficulty": "easy",
+      "question": "In a relational data model, which one of the following statements is **TRUE**?",
+      "explanation": "For a 2-attribute relation $R(A, B)$, every non-trivial FD is $A \\to B$ or $B \\to A$ (making the LHS a superkey), or there are no non-trivial FDs. Hence every 2-attribute relation is always in BCNF.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "A relation with only two attributes is always in BCNF.",
+        "If all attributes of a relation are prime attributes, then the relation is in BCNF.",
+        "Every relation has at least one non-prime attribute.",
+        "BCNF decompositions preserve functional dependencies."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2022_S1_Q25",
       "exam": "GATE",
       "paper": "CS",
@@ -1073,6 +1103,43 @@
         "min": 698.0,
         "max": 698.0
       }
+    },
+    {
+      "id": "GATE_CS_2021_S1_Q33",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 33,
+      "paperQuestionNumber": 23,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "query-estimation",
+      "topicName": "Selectivity & Output Cardinality",
+      "difficulty": "medium",
+      "question": "A relation $r(A, B)$ in a relational database has $1200$ tuples. The attribute $A$ has integer values ranging from $6$ to $20$, and the attribute $B$ has integer values ranging from $1$ to $20$. Assume that the attributes $A$ and $B$ are independently distributed.\n\nThe estimated number of tuples in the output of $\\sigma_{(A > 10) \\lor (B = 18)}(r)$ is ________.",
+      "explanation": "$A$ takes $20 - 6 + 1 = 15$ integer values; $A > 10$ covers $11..20$ ($10$ values), so $P(A > 10) = 10/15 = 2/3$. $P(B = 18) = 1/20$. By independence, $P(A > 10 \\lor B = 18) = \\frac{2}{3} + \\frac{1}{20} - \\frac{2}{60} = \\frac{41}{60}$, yielding $1200 \\times \\frac{41}{60} = 820$ tuples. (Official GATE 2021 key also accepted `205` under an alternative interpretation of the predicate.)",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 819.0,
+        "max": 820.0
+      },
+      "acceptedNatRanges": [
+        {
+          "min": 819.0,
+          "max": 820.0
+        },
+        {
+          "min": 205.0,
+          "max": 205.0
+        }
+      ]
     },
     {
       "id": "GATE_CS_2021_S1_Q37",
@@ -2815,6 +2882,36 @@
       "correctIndex": 2
     },
     {
+      "id": "GATE_CS_2014_S3_Q39",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 3",
+      "questionNumber": 39,
+      "paperQuestionNumber": 29,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "transactions-and-serializability",
+      "topicName": "Conflict Serializability",
+      "difficulty": "medium",
+      "question": "Consider the transactions `T1`, `T2`, and `T3` and the schedules `S1` and `S2` given below.\n```\nT1: r1(X); r1(Z); w1(X); w1(Z)\nT2: r2(Y); r2(Z); w2(Z)\nT3: r3(Y); r3(X); w3(Y)\n\nS1: r1(X); r3(Y); r3(X); r2(Y); r2(Z); w3(Y); w2(Z); r1(Z); w1(X); w1(Z)\nS2: r1(X); r3(Y); r2(Y); r3(X); r1(Z); r2(Z); w3(Y); w1(X); w2(Z); w1(Z)\n```\nWhich one of the following statements about the schedules is **TRUE**?",
+      "explanation": "In `S1`, precedence edges are $T_3 \\to T_1$ (`r3(X)` before `w1(X)`), $T_2 \\to T_3$ (`r2(Y)` before `w3(Y)`), and $T_2 \\to T_1$ (`w2(Z)` before `r1(Z)`/`w1(Z)`), which is acyclic ($T_2 \\to T_3 \\to T_1$). In `S2`, edges include $T_2 \\to T_3$ (`r2(Y)` before `w3(Y)`), $T_3 \\to T_1$ (`r3(X)` before `w1(X)`), AND $T_1 \\to T_2$ (`r1(Z)` before `w2(Z)`), forming a cycle $T_1 \\to T_2 \\to T_3 \\to T_1$. Thus only `S1` is conflict-serializable.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Only S1 is conflict-serializable.",
+        "Only S2 is conflict-serializable.",
+        "Both S1 and S2 are conflict-serializable.",
+        "Neither S1 nor S2 is conflict-serializable."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2014_S1_Q40",
       "exam": "GATE",
       "paper": "CS",
@@ -2873,6 +2970,36 @@
         "join selection factor between $r(R)$ and $s(S)$ is less than 0.5."
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2014_S3_Q40",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2014,
+      "shift": "Set 3",
+      "questionNumber": 40,
+      "paperQuestionNumber": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "relational-algebra",
+      "topicName": "Relational Algebra",
+      "difficulty": "medium",
+      "question": "Consider the relational schema given below, where `eId` of the relation `dependent` is a foreign key referring to `empId` of the relation `employee`. Assume that every employee has at least one associated dependent in the `dependent` relation.\n\n- `employee(empId, empName, empAge)`\n- `dependent(depId, eId, depName, depAge)`\n\nConsider the following relational algebra query:\n$$\\Pi_{\\text{empId}}(\\text{employee}) - \\Pi_{\\text{empId}}\\left(\\text{employee} \\bowtie_{(\\text{empId}=\\text{eId}) \\land (\\text{empAge} \\le \\text{depAge})} \\text{dependent}\\right)$$\n\nThe above query evaluates to the set of `empId`s of employees whose age is greater than that of",
+      "explanation": "The join finds every employee who has at least one dependent with `empAge <= depAge`. Subtracting those employees from all employees leaves only those whose age is strictly greater than **all of his/her dependents**.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "some dependent.",
+        "all dependents.",
+        "some of his/her dependents.",
+        "all of his/her dependents."
+      ],
+      "correctIndex": 3
     },
     {
       "id": "GATE_CS_2014_S1_Q50",
@@ -3446,6 +3573,36 @@
         "257"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q49",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 49,
+      "paperQuestionNumber": 39,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "indexing-and-hashing",
+      "topicName": "Indexing & Hashing",
+      "difficulty": "medium",
+      "question": "Consider a relational table $r$ with sufficient number of records, having attributes $A_1, A_2, \\dots, A_n$ and let $1 \\le p \\le n$. Two queries Q1 and Q2 are given below.\n- Q1: $\\pi_{A_1, \\dots, A_p}(\\sigma_{A_p = c}(r))$ where $c$ is a constant\n- Q2: $\\pi_{A_1, \\dots, A_p}(\\sigma_{c_1 \\le A_p \\le c_2}(r))$ where $c_1$ and $c_2$ are constants\n\nThe database can be configured to do ordered indexing on $A_p$ or hashing on $A_p$. Which of the following statements is **TRUE**?",
+      "explanation": "Q1 is a point/equality lookup, where hashing offers $O(1)$ average time versus $O(\\log N)$ for ordered indexing. Q2 is a range query, where ordered indexing (e.g., B+ tree) excels while hashing cannot preserve key order.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Ordered indexing will always outperform hashing for both queries",
+        "Hashing will always outperform ordered indexing for both queries",
+        "Hashing will outperform ordered indexing on Q1, but not on Q2",
+        "Hashing will outperform ordered indexing on Q2, but not on Q1"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "GATE_CS_2011_S1_Q56",

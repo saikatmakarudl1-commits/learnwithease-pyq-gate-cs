@@ -2599,6 +2599,37 @@
       "correctIndex": 1
     },
     {
+      "id": "GATE_CS_2016_S1_Q53",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2016,
+      "shift": "Set 1",
+      "questionNumber": 53,
+      "paperQuestionNumber": 43,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-toc",
+      "subjectName": "Theory of Computation",
+      "topicSlug": "pushdown-automata",
+      "topicName": "Pushdown Automata & DCFL",
+      "difficulty": "medium",
+      "question": "Consider the transition diagram of a PDA given below with input alphabet $\\Sigma = \\{a, b\\}$ and stack alphabet $\\Gamma = \\{X, Z\\}$. $Z$ is the initial stack symbol. Let $L$ denote the language accepted by the PDA.\n\nWhich one of the following is **TRUE**?",
+      "explanation": "The start state is accepting, so reading zero or more $a$'s alone accepts $a^n$ ($n \\ge 0$). Reading $b$'s pops $X$'s one-for-one until reaching $Z$, accepting $a^n b^n$ ($n \\ge 0$). There are no conflicting transitions, so this PDA is **deterministic**, meaning $L = \\{a^n \\mid n \\ge 0\\} \\cup \\{a^n b^n \\mid n \\ge 0\\}$ is a DCFL.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2016_s1_q53.webp",
+      "options": [
+        "$L = \\{a^n b^n \\mid n \\ge 0\\}$ and is not accepted by any finite automata",
+        "$L = \\{a^n \\mid n \\ge 0\\} \\cup \\{a^n b^n \\mid n \\ge 0\\}$ and is not accepted by any deterministic PDA",
+        "$L$ is not accepted by any Turing machine that halts on every input",
+        "$L = \\{a^n \\mid n \\ge 0\\} \\cup \\{a^n b^n \\mid n \\ge 0\\}$ and is deterministic context-free"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2016_S2_Q53",
       "exam": "GATE",
       "paper": "CS",
@@ -2627,6 +2658,36 @@
         "Neither L1 nor L2 is context-free."
       ],
       "correctIndex": 1
+    },
+    {
+      "id": "GATE_CS_2016_S1_Q54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2016,
+      "shift": "Set 1",
+      "questionNumber": 54,
+      "paperQuestionNumber": 44,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-toc",
+      "subjectName": "Theory of Computation",
+      "topicSlug": "turing-machines-and-undecidability",
+      "topicName": "Reductions & Decidability",
+      "difficulty": "hard",
+      "question": "Let $X$ be a recursive language and $Y$ be a recursively enumerable but not recursive language. Let $W$ and $Z$ be two languages such that $\\bar{Y}$ reduces to $W$, and $Z$ reduces to $\\bar{X}$ (reduction means the standard many-one reduction). Which one of the following statements is **TRUE**?",
+      "explanation": "Since $Y$ is RE but not recursive, $\\bar{Y}$ is **not RE**. Because $\\bar{Y} \\le_m W$, $W$ cannot be RE (otherwise $\\bar{Y}$ would be RE). Since $X$ is recursive, $\\bar{X}$ is also recursive, and $Z \\le_m \\bar{X}$ implies $Z$ is **recursive**.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "$W$ can be recursively enumerable and $Z$ is recursive.",
+        "$W$ can be recursive and $Z$ is recursively enumerable.",
+        "$W$ is not recursively enumerable and $Z$ is recursive.",
+        "$W$ is not recursively enumerable and $Z$ is not recursive."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "GATE_CS_2016_S2_Q54",
@@ -3609,6 +3670,36 @@
         "Table D"
       ],
       "correctIndex": 3
+    },
+    {
+      "id": "GATE_CS_2011_S1_Q18",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2011,
+      "shift": "Single Shift",
+      "questionNumber": 18,
+      "paperQuestionNumber": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-toc",
+      "subjectName": "Theory of Computation",
+      "topicSlug": "pushdown-automata-and-turing-machines",
+      "topicName": "Automata Expressive Power",
+      "difficulty": "easy",
+      "question": "Which of the following pairs have **DIFFERENT** expressive power?",
+      "explanation": "DFA $\\equiv$ NFA (regular languages), DTM $\\equiv$ NTM (recursively enumerable languages), and single-tape TM $\\equiv$ multi-tape TM. However, DPDA accepts only DCFLs, which are a strict subset of CFLs accepted by NPDAs.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Deterministic finite automata (DFA) and Non-deterministic finite automata (NFA)",
+        "Deterministic push down automata (DPDA) and Non-deterministic push down automata (NPDA)",
+        "Deterministic single-tape Turing machine and Non-deterministic single-tape Turing machine",
+        "Single-tape Turing machine and multi-tape Turing machine"
+      ],
+      "correctIndex": 1
     },
     {
       "id": "GATE_CS_2011_S1_Q34",

@@ -883,6 +883,124 @@
       }
     },
     {
+      "id": "GATE_CS_2021_S1_Q30",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 30,
+      "paperQuestionNumber": 20,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "calculus",
+      "topicName": "Limits",
+      "difficulty": "easy",
+      "question": "Consider the following expression.\n$$\\lim_{x \\to -3} \\frac{\\sqrt{2x + 22} - 4}{x + 3}$$\nThe value of the above expression (rounded to $2$ decimal places) is ________.",
+      "explanation": "Using L'Hôpital's rule (0/0 form): $\\lim_{x \\to -3} \\frac{1/\\sqrt{2x + 22}}{1} = \\frac{1}{\\sqrt{16}} = \\frac{1}{4} = 0.25$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 0.25,
+        "max": 0.25
+      }
+    },
+    {
+      "id": "GATE_CS_2021_S1_Q31",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 31,
+      "paperQuestionNumber": 21,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-pds",
+      "subjectName": "Programming & Data Structures",
+      "topicSlug": "stacks-and-queues",
+      "topicName": "Stacks & Queues",
+      "difficulty": "easy",
+      "question": "Consider the following sequence of operations on an empty stack.\n```\npush(54); push(52); pop(); push(55); push(62); s = pop();\n```\nConsider the following sequence of operations on an empty queue.\n```\nenqueue(21); enqueue(24); dequeue(); enqueue(28); enqueue(32); q = dequeue();\n```\nThe value of `s + q` is ________.",
+      "explanation": "Stack pops `62` (`s = 62`, LIFO). Queue dequeues `21` first, then `24` (`q = 24`, FIFO). Hence `s + q` $= 62 + 24 = 86$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 86.0,
+        "max": 86.0
+      }
+    },
+    {
+      "id": "GATE_CS_2021_S1_Q32",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 32,
+      "paperQuestionNumber": 22,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-coa",
+      "subjectName": "Computer Organization & Architecture",
+      "topicSlug": "memory-hierarchy-and-cache-mapping",
+      "topicName": "Direct-Mapped Cache Tag Bits",
+      "difficulty": "easy",
+      "question": "Consider a computer system with a byte-addressable primary memory of size $2^{32}$ bytes. Assume the computer system has a direct-mapped cache of size $32\\text{ KB}$ ($1\\text{ KB} = 2^{10}$ bytes), and each cache block is of size $64$ bytes. The size of the tag field is ________ bits.",
+      "explanation": "Physical address $= 32$ bits. Block offset $= \\log_2(64) = 6$ bits. Number of cache lines $= 32\\text{ KB} / 64\\text{ B} = 512 = 2^9$, so index $= 9$ bits. Tag bits $= 32 - 9 - 6 = 17$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 17.0,
+        "max": 17.0
+      }
+    },
+    {
+      "id": "GATE_CS_2021_S1_Q33",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2021,
+      "shift": "Set 1",
+      "questionNumber": 33,
+      "paperQuestionNumber": 23,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "query-estimation",
+      "topicName": "Selectivity & Output Cardinality",
+      "difficulty": "medium",
+      "question": "A relation $r(A, B)$ in a relational database has $1200$ tuples. The attribute $A$ has integer values ranging from $6$ to $20$, and the attribute $B$ has integer values ranging from $1$ to $20$. Assume that the attributes $A$ and $B$ are independently distributed.\n\nThe estimated number of tuples in the output of $\\sigma_{(A > 10) \\lor (B = 18)}(r)$ is ________.",
+      "explanation": "$A$ takes $20 - 6 + 1 = 15$ integer values; $A > 10$ covers $11..20$ ($10$ values), so $P(A > 10) = 10/15 = 2/3$. $P(B = 18) = 1/20$. By independence, $P(A > 10 \\lor B = 18) = \\frac{2}{3} + \\frac{1}{20} - \\frac{2}{60} = \\frac{41}{60}$, yielding $1200 \\times \\frac{41}{60} = 820$ tuples. (Official GATE 2021 key also accepted `205` under an alternative interpretation of the predicate.)",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 819.0,
+        "max": 820.0
+      },
+      "acceptedNatRanges": [
+        {
+          "min": 819.0,
+          "max": 820.0
+        },
+        {
+          "min": 205.0,
+          "max": 205.0
+        }
+      ]
+    },
+    {
       "id": "GATE_CS_2021_S1_Q34",
       "exam": "GATE",
       "paper": "CS",
