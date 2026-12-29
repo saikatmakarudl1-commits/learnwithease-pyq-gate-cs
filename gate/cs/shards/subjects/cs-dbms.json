@@ -593,6 +593,37 @@
       "correctIndex": 0
     },
     {
+      "id": "GATE_CS_2024_S1_Q20",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 20,
+      "paperQuestionNumber": 20,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "er-modeling",
+      "topicName": "Entity-Relationship Diagrams",
+      "difficulty": "easy",
+      "question": "Q.20 Let S be the specification: \"Instructors teach courses. Students register for courses. Courses are allocated classrooms. Instructors guide students.\" Which one of the following ER diagrams CORRECTLY represents S?",
+      "explanation": "Entities (`Instructor`, `Course`, `Classroom`, `Student`) must be rectangles and relationships (`Teaches`, `Allocation`, `Registration`, `Guides`) must be diamonds connecting the matching entities. Only **(iv)** represents all four cleanly.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2024_s1_q20.webp",
+      "options": [
+        "(i)",
+        "(ii)",
+        "(iii)",
+        "(iv)"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2024_S2_Q20",
       "exam": "GATE",
       "paper": "CS",
@@ -719,6 +750,40 @@
       ]
     },
     {
+      "id": "GATE_CS_2024_S2_Q27",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 27,
+      "paperQuestionNumber": 27,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "concurrency-control-2pl",
+      "topicName": "Two-Phase Locking (2PL)",
+      "difficulty": "easy",
+      "question": "Which of the following statements about the Two Phase Locking (2PL) protocol is/are TRUE?",
+      "explanation": "2PL enforces conflict serializability (A) by forbidding new lock acquisitions after the first release (C). Because transactions can wait cyclically for locks, deadlock is possible (D).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "2PL permits only serializable schedules",
+        "With 2PL, a transaction always locks the data item being read or written just before every operation and always releases the lock just after the operation",
+        "With 2PL, once a lock is released on any data item inside a transaction, no more locks on any data item can be obtained inside that transaction",
+        "A deadlock is possible with 2PL"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
       "id": "GATE_CS_2024_S1_Q35",
       "exam": "GATE",
       "paper": "CS",
@@ -745,6 +810,40 @@
         "min": 2.0,
         "max": 2.0
       }
+    },
+    {
+      "id": "GATE_CS_2024_S1_Q44",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 44,
+      "paperQuestionNumber": 44,
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "functional-dependencies",
+      "topicName": "Armstrong's Axioms",
+      "difficulty": "medium",
+      "question": "The symbol → indicates functional dependency in the context of a relational database. Which of the following options is/are TRUE?",
+      "explanation": "Decomposition (B), pseudotransitivity (C), and transitivity (D) are all sound inference rules for FDs. Option (A) fails because $(X, Y) \\to (Z, W)$ does not imply $X$ alone determines $(Z, W)$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "(X, Y) → (Z, W) implies X → (Z, W)",
+        "(X, Y) → (Z, W) implies (X, Y) → Z",
+        "((X, Y) → Z and W → Y) implies (X, W) → Z",
+        "(X → Y and Y → Z) implies X → Z"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "GATE_CS_2024_S2_Q45",
@@ -809,6 +908,33 @@
         2,
         3
       ]
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q56",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 56,
+      "paperQuestionNumber": 56,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "functional-dependencies",
+      "topicName": "Counting Disjoint Non-Empty FDs",
+      "difficulty": "medium",
+      "question": "A functional dependency F: X → Y is termed as a useful functional dependency if and only if it satisfies all the following three conditions: • X is not the empty set. • Y is not the empty set. • Intersection of X and Y is the empty set. For a relation R with 4 attributes, the total number of possible useful functional dependencies is ________",
+      "explanation": "Each of the $4$ attributes goes into $X$, $Y$, or neither ($3^4 = 81$). Subtract $X = \\emptyset$ ($2^4 = 16$) and $Y = \\emptyset$ ($2^4 = 16$), and add back $X = Y = \\emptyset$ ($1$): $81 - 16 - 16 + 1 = 50$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 50.0,
+        "max": 50.0
+      }
     },
     {
       "id": "GATE_CS_2023_S1_Q16",
@@ -1014,6 +1140,34 @@
         "$T_3 \\to T_1 \\to T_4 \\to T_2$"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2022_S1_Q56",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 56,
+      "paperQuestionNumber": 56,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-dbms",
+      "subjectName": "Databases",
+      "topicSlug": "sql-relational-division",
+      "topicName": "SQL EXCEPT & NOT EXISTS",
+      "difficulty": "medium",
+      "question": "Consider the relational database with the four schemas and instances shown in the figure below:\n`Student(sNo, sName, dNo)`, `Dept(dNo, dName)`, `Course(cNo, cName, dNo)`, `Register(sNo, cNo)`.\n\n**SQL Query:**\n```sql\nSELECT * FROM Student AS S WHERE NOT EXIST \n (SELECT cNo FROM Course WHERE dNo = “D01” \n EXCEPT \n SELECT cNo FROM Register WHERE sNo = S.sNo)\n```\n\nThe number of rows returned by the above SQL query is___________.",
+      "explanation": "Courses offered by `D01` are `{C11, C12}`. The subquery returns empty iff a student registered for both `C11` and `C12`. From `Register`, only `S01` and `S04` satisfy this, so `2` rows are returned.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2022_s1_q56.webp",
+      "natRange": {
+        "min": 2.0,
+        "max": 2.0
+      }
     },
     {
       "id": "GATE_CS_2021_S2_Q16",

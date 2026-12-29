@@ -846,6 +846,36 @@
       }
     },
     {
+      "id": "GATE_CS_2024_S1_Q17",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 17,
+      "paperQuestionNumber": 17,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-algorithms",
+      "subjectName": "Algorithms",
+      "topicSlug": "asymptotic-complexity",
+      "topicName": "Time Complexity Bounds",
+      "difficulty": "easy",
+      "question": "Given an integer array of size N, we want to check if the array is sorted (in either ascending or descending order). An algorithm solves this problem by making a single pass through the array and comparing each element of the array only with its adjacent elements. The worst-case time complexity of this algorithm is",
+      "explanation": "A single pass checking adjacent pairs always inspects up to $N - 1$ pairs in the worst case, so the worst-case time complexity is $\\Theta(N)$ — both $O(N)$ and $\\Omega(N)$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "both O(N) and Ω(N)",
+        "O(N) but not Ω(N)",
+        "Ω(N) but not O(N)",
+        "neither O(N) nor Ω(N)"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2024_S2_Q17",
       "exam": "GATE",
       "paper": "CS",
@@ -1018,6 +1048,38 @@
         "1"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2024_S1_Q45",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 45,
+      "paperQuestionNumber": 45,
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-algorithms",
+      "subjectName": "Algorithms",
+      "topicSlug": "graph-traversal-dfs-bfs",
+      "topicName": "DFS/BFS Spanning Tree Edges",
+      "difficulty": "medium",
+      "question": "Let G be a directed graph and T a depth first search (DFS) spanning tree in G that is rooted at a vertex v. Suppose T is also a breadth first search (BFS) tree in G, rooted at v. Which of the following statements is/are TRUE for every such graph G and tree T ?",
+      "explanation": "A forward edge $(u, w)$ skips at least one tree level ($\\text{depth}(w) \\ge \\text{depth}(u) + 2$), which contradicts the shortest-path level property of a BFS tree rooted at $v$. Hence no forward edges can exist (C).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "There are no back-edges in G with respect to the tree T",
+        "There are no cross-edges in G with respect to the tree T",
+        "There are no forward-edges in G with respect to the tree T",
+        "The only edges in G are the edges in T"
+      ],
+      "correctIndices": [
+        2
+      ]
     },
     {
       "id": "GATE_CS_2024_S1_Q51",

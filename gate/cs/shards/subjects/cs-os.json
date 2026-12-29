@@ -382,6 +382,63 @@
       "correctIndex": 3
     },
     {
+      "id": "GATE_CS_2025_S1_Q29",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2025,
+      "shift": "Set 1",
+      "questionNumber": 29,
+      "paperQuestionNumber": 29,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "process-state-transitions",
+      "topicName": "Ready Queue Entries",
+      "difficulty": "easy",
+      "question": "Q.29 Suppose in a multiprogramming environment, the following C program segment is \nexecuted. A process goes into I/O queue whenever an I/O related operation is \nperformed. Assume that there will always be a context switch whenever a process \nrequests for an I/O, and also whenever the process returns from an I/O. The number \nof times the process will enter the ready queue during its lifetime (not counting the \ntime the process enters the ready queue when it is run initially) is _______. (Answer \nin integer)\n```c\nint main()\n{\n int x=0,i=0;\n scanf(\"%d\",&x);\n for(i=0; i<20; i++)\n {\n x = x+20;\n printf(\"%d\\n\",x);\n }\n return 0;\n}\n```",
+      "explanation": "One `scanf` before the loop plus `20` `printf` calls inside the loop trigger `21` blocking I/O operations. Each completion returns the process to the ready queue once, giving `21` entries.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 21.0,
+        "max": 21.0
+      }
+    },
+    {
+      "id": "GATE_CS_2025_S1_Q38",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2025,
+      "shift": "Set 1",
+      "questionNumber": 38,
+      "paperQuestionNumber": 38,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "cpu-scheduling",
+      "topicName": "Dual-Processor Priority Scheduling",
+      "difficulty": "medium",
+      "question": "Q.38 A computer has two processors, M1 and M2. Four processes P1, P2, P3, P4 with CPU bursts of 20, 16, 25, and 10 milliseconds, respectively, arrive at the same time and these are the only processes in the system. The scheduler uses non-preemptive priority scheduling, with priorities decided as follows: • M1 uses priority of execution for the processes as, P1 > P3 > P2 > P4, i.e., P1 and P4 have highest and lowest priorities, respectively. • M2 uses priority of execution for the processes as, P2 > P3 > P4 > P1, i.e., P2 and P1 have highest and lowest priorities, respectively. A process Pi is scheduled to a processor Mk, if the processor is free and no other process Pj is waiting with higher priority. At any given point of time, a process can be allocated to any one of the free processors without violating the execution priority rules. Ignore the context switch time. What will be the average waiting time of the processes in milliseconds?",
+      "explanation": "At $t=0$, `M1` picks `P1` (20 ms) and `M2` picks `P2` (16 ms). At $t=16$, `M2` picks `P3` (wait 16). At $t=20$, `M1` picks `P4` (wait 20). Average wait $= (0 + 0 + 16 + 20) / 4 = 9.00\\text{ ms}$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "9.00",
+        "8.75",
+        "6.50",
+        "7.50"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2025_S2_Q47",
       "exam": "GATE",
       "paper": "CS",
@@ -561,6 +618,40 @@
       ]
     },
     {
+      "id": "GATE_CS_2024_S2_Q24",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 24,
+      "paperQuestionNumber": 24,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "memory-management-paging",
+      "topicName": "MMU Responsibilities",
+      "difficulty": "easy",
+      "question": "Which of the following tasks is/are the responsibility/responsibilities of the memory management unit (MMU) in a system with paging-based memory management?",
+      "explanation": "The MMU hardware translates virtual to physical addresses (B) and raises traps on missing pages (C) or write-permission violations (D). Allocating a new page table is handled by the OS kernel.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Allocate a new page table for a newly created process",
+        "Translate a virtual address to a physical address using the page table",
+        "Raise a trap when a virtual address is not found in the page table",
+        "Raise a trap when a process tries to write to a page marked with read-only permission in the page table"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
       "id": "GATE_CS_2024_S1_Q25",
       "exam": "GATE",
       "paper": "CS",
@@ -685,6 +776,67 @@
         "(a = 2, b = 2);(a = 2, b = 3);(a = 3, b = 4)"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q46",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 46,
+      "paperQuestionNumber": 46,
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "synchronization-semaphores",
+      "topicName": "Semaphores & Deadlock",
+      "difficulty": "medium",
+      "question": "Consider a multi-threaded program with two threads T1 and T2. The threads share two semaphores: s1 (initialized to 1) and s2 (initialized to 0). The threads also share a global variable x (initialized to 0). The threads execute the code shown below.\n\nWhich of the following outcomes is/are possible when threads T1 and T2 execute concurrently?",
+      "explanation": "If `T1` runs first, it prints `1`, then blocks on `wait(s2)` while holding `s1`, deadlocking `T2` before printing (C). If `T2` runs first, it prints `1`, posts `s2` and `s1`, and `T1` prints `2` (B).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2024_s2_q46.webp",
+      "options": [
+        "T1 runs first and prints 1, T2 runs next and prints 2",
+        "T2 runs first and prints 1, T1 runs next and prints 2",
+        "T1 runs first and prints 1, T2 does not print anything (deadlock)",
+        "T2 runs first and prints 1, T1 does not print anything (deadlock)"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q53",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 53,
+      "paperQuestionNumber": 53,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-os",
+      "subjectName": "Operating System",
+      "topicSlug": "disk-access-time",
+      "topicName": "Random Disk Read Time",
+      "difficulty": "medium",
+      "question": "Consider a disk with the following specifications: rotation speed of 6000 RPM, average seek time of 5 milliseconds, 500 sectors/track, 512-byte sectors. A file has content stored in 3000 sectors located randomly on the disk. Assuming average rotational latency, the total time (in seconds, rounded off to 2 decimal places) to read the entire file from the disk is _________",
+      "explanation": "Rotation time $= 60/6000 = 10\\text{ ms}$, avg rotational latency $= 5\\text{ ms}$, sector transfer $= 10/500 = 0.02\\text{ ms}$. Per sector $= 5 + 5 + 0.02 = 10.02\\text{ ms}$; $3000$ sectors take $30.06\\text{ s}$ (accepted range: `29.50–30.50`).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 29.5,
+        "max": 30.5
+      }
     },
     {
       "id": "GATE_CS_2024_S1_Q57",

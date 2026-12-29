@@ -536,6 +536,39 @@
       ]
     },
     {
+      "id": "GATE_CS_2024_S2_Q30",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 30,
+      "paperQuestionNumber": 30,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra",
+      "topicName": "Boolean Identities",
+      "difficulty": "easy",
+      "question": "For a Boolean variable x, which of the following statements is/are FALSE?",
+      "explanation": "In Boolean algebra, $x + 1 = 1$ (not $x$, so B is FALSE) and $x \\cdot x = x$ (not $0$, so C is FALSE). Options A and D hold for all $x$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "x. 1 = x",
+        "x + 1 = x",
+        "x. x = 0",
+        "$x + \\bar{x} = 1$"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ]
+    },
+    {
       "id": "GATE_CS_2024_S1_Q47",
       "exam": "GATE",
       "paper": "CS",
@@ -637,6 +670,34 @@
       ]
     },
     {
+      "id": "GATE_CS_2024_S1_Q64",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 64,
+      "paperQuestionNumber": 64,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "multiplexers",
+      "topicName": "2-to-1 Multiplexer Tree",
+      "difficulty": "medium",
+      "question": "Consider a digital logic circuit consisting of three 2-to-1 multiplexers M1, M2, and M3 as shown below. X1 and X2 are inputs of M1. X3 and X4 are inputs of M2. A, B, and C are select lines of M1, M2, and M3, respectively. M1 M2 M3 A B C 1 0 1 0 1 0 X2 X1 X4 X3 Y Q1 Q2 S1 S2 S3 For an instance of inputs X1=1, X2=1, X3=0, and X4=0, the number of combinations of A, B, C that give the output Y=1 is _________",
+      "explanation": "Because $X_1 = X_2 = 1$, $Q_1 = 1$ for both values of $A$. Because $X_3 = X_4 = 0$, $Q_2 = 0$ for both values of $B$. Thus $Y = 1$ iff $C = 0$, leaving $2 \\times 2 = 4$ valid $(A, B, C)$ triples.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2024_s1_q64.webp",
+      "natRange": {
+        "min": 4.0,
+        "max": 4.0
+      }
+    },
+    {
       "id": "GATE_CS_2023_S1_Q21",
       "exam": "GATE",
       "paper": "CS",
@@ -693,6 +754,37 @@
         "min": 110.0,
         "max": 110.0
       }
+    },
+    {
+      "id": "GATE_CS_2023_S1_Q43",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2023,
+      "shift": "Single Shift",
+      "questionNumber": 43,
+      "paperQuestionNumber": 43,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "sequential-circuits",
+      "topicName": "Flip-Flop State Reachability",
+      "difficulty": "medium",
+      "question": "Consider a sequential digital circuit consisting of T flip-flops and D flip-flops as shown in the figure. CLKIN is the clock input to the circuit. At the beginning, Q1, Q2 and Q3 have values 0, 1 and 1, respectively. Which one of the given values of (Q1, Q2, Q3) can NEVER be obtained with this digital circuit?",
+      "explanation": "Next-state equations: $Q_1^+ = Q_1 \\oplus \\overline{Q_3}$, $Q_2^+ = Q_1$, $Q_3^+ = Q_3 \\oplus Q_2$. Starting at `(0, 1, 1)`, the cycle visits `(0,0,0) -> (1,0,0) -> (0,1,0) -> (1,0,1) -> (1,1,1) -> (1,1,0) -> (0,1,1)`. State **`(0, 0, 1)`** is never reached.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2023_s1_q43.webp",
+      "options": [
+        "(0, 0, 1)",
+        "(1, 0, 0)",
+        "(1, 0, 1)",
+        "(1, 1, 1)"
+      ],
+      "correctIndex": 0
     },
     {
       "id": "GATE_CS_2023_S1_Q44",

@@ -982,6 +982,36 @@
       "correctIndex": 1
     },
     {
+      "id": "GATE_CS_2024_S2_Q12",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 12,
+      "paperQuestionNumber": 12,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "propositional-logic",
+      "topicName": "Logical Implication",
+      "difficulty": "easy",
+      "question": "Let p and q be the following propositions: p: Fail grade can be given. q: Student scores more than 50% marks. Consider the statement: “Fail grade cannot be given when student scores more than 50% marks.” Which one of the following is the CORRECT representation of the above statement in propositional logic?",
+      "explanation": "If the student scores more than $50\\%$ ($q$), then a fail grade cannot be given ($\\neg p$), written $q \\to \\neg p$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "q → ¬ p",
+        "q → p",
+        "p → q",
+        "¬ p → q"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "GATE_CS_2024_S1_Q14",
       "exam": "GATE",
       "paper": "CS",
@@ -1217,6 +1247,39 @@
         "$\\bar{z} \\le \\bar{x}$"
       ],
       "correctIndex": 3
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q47",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 47,
+      "paperQuestionNumber": 47,
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "linear-algebra-matrices",
+      "topicName": "Elementary Row Swap",
+      "difficulty": "medium",
+      "question": "Let A be an n × n matrix over the set of all real numbers $\\mathbb{R}$ . Let B be a matrix obtained from A by swapping two rows. Which of the following statements is/are TRUE?",
+      "explanation": "Swapping two rows multiplies the determinant by $-1$ (A), preserving $\\det \\ne 0$ and thus invertibility (B). Symmetry and zero trace are not preserved in general.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The determinant of B is the negative of the determinant of A",
+        "If A is invertible, then B is also invertible",
+        "If A is symmetric, then B is also symmetric",
+        "If the trace of A is zero, then the trace of B is also zero"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ]
     },
     {
       "id": "GATE_CS_2024_S1_Q49",
@@ -1714,6 +1777,34 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
+      }
+    },
+    {
+      "id": "GATE_CS_2022_S1_Q34",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 34,
+      "paperQuestionNumber": 34,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-eng-math",
+      "subjectName": "Engineering Mathematics",
+      "topicSlug": "calculus-limits",
+      "topicName": "Limits & L'Hôpital's Rule",
+      "difficulty": "easy",
+      "question": "The value of the following limit is ________. (See the expression shown in the figure.)",
+      "explanation": "Substitute $t = \\sqrt{x} \\to 0^+$: $\\lim_{t\\to 0^+} \\frac{t}{1 - e^{2t}}$. Applying L'Hôpital's rule gives $\\lim_{t\\to 0^+} \\frac{1}{-2e^{2t}} = -0.5$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2022_s1_q34.webp",
+      "natRange": {
+        "min": -0.5,
+        "max": -0.5
       }
     },
     {

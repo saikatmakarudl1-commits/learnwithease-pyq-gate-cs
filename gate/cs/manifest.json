@@ -3,8 +3,8 @@
   "exam": "GATE",
   "paper": "CS",
   "paperName": "Computer Science & Information Technology",
-  "updatedAt": "2026-12-29T19:45:48.325048+00:00",
-  "totalQuestions": 1649,
+  "updatedAt": "2026-12-29T20:18:29.391163+00:00",
+  "totalQuestions": 1690,
   "totalPdfs": 26,
   "yearRange": [
     2011,
@@ -20,7 +20,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2026_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2026_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2026_s1.json",
-      "questionCount": 63,
+      "questionCount": 65,
       "pdfSizeKb": 2398,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -48,7 +48,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2025_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2025_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2025_s1.json",
-      "questionCount": 62,
+      "questionCount": 65,
       "pdfSizeKb": 1001,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -76,7 +76,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2024_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2024_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2024_s1.json",
-      "questionCount": 51,
+      "questionCount": 65,
       "pdfSizeKb": 815,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -90,7 +90,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2024_S2.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2024_S2_Key.pdf",
       "shardPath": "gate/cs/shards/years/2024_s2.json",
-      "questionCount": 50,
+      "questionCount": 65,
       "pdfSizeKb": 865,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -104,7 +104,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2023_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2023_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2023_s1.json",
-      "questionCount": 63,
+      "questionCount": 65,
       "pdfSizeKb": 526,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -118,7 +118,7 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2022_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2022_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2022_s1.json",
-      "questionCount": 60,
+      "questionCount": 65,
       "pdfSizeKb": 2154,
       "hasPdf": true,
       "hasParsedQuestions": true
@@ -381,7 +381,7 @@
       "subjectId": "general-aptitude",
       "subjectName": "General Aptitude (GA)",
       "shardPath": "gate/cs/shards/subjects/general-aptitude.json",
-      "questionCount": 258,
+      "questionCount": 260,
       "yearSpan": [
         2011,
         2026
@@ -391,7 +391,7 @@
       "subjectId": "cs-eng-math",
       "subjectName": "Engineering Mathematics",
       "shardPath": "gate/cs/shards/subjects/cs-eng-math.json",
-      "questionCount": 224,
+      "questionCount": 227,
       "yearSpan": [
         2011,
         2026
@@ -401,7 +401,7 @@
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
       "shardPath": "gate/cs/shards/subjects/cs-digital-logic.json",
-      "questionCount": 90,
+      "questionCount": 93,
       "yearSpan": [
         2011,
         2026
@@ -411,7 +411,7 @@
       "subjectId": "cs-coa",
       "subjectName": "Computer Organization & Architecture",
       "shardPath": "gate/cs/shards/subjects/cs-coa.json",
-      "questionCount": 123,
+      "questionCount": 132,
       "yearSpan": [
         2011,
         2026
@@ -431,7 +431,7 @@
       "subjectId": "cs-algorithms",
       "subjectName": "Algorithms",
       "shardPath": "gate/cs/shards/subjects/cs-algorithms.json",
-      "questionCount": 198,
+      "questionCount": 200,
       "yearSpan": [
         2011,
         2026
@@ -441,7 +441,7 @@
       "subjectId": "cs-toc",
       "subjectName": "Theory of Computation",
       "shardPath": "gate/cs/shards/subjects/cs-toc.json",
-      "questionCount": 126,
+      "questionCount": 127,
       "yearSpan": [
         2011,
         2026
@@ -451,7 +451,7 @@
       "subjectId": "cs-compiler",
       "subjectName": "Compiler Design",
       "shardPath": "gate/cs/shards/subjects/cs-compiler.json",
-      "questionCount": 92,
+      "questionCount": 93,
       "yearSpan": [
         2011,
         2026
@@ -461,7 +461,7 @@
       "subjectId": "cs-os",
       "subjectName": "Operating System",
       "shardPath": "gate/cs/shards/subjects/cs-os.json",
-      "questionCount": 130,
+      "questionCount": 135,
       "yearSpan": [
         2011,
         2026
@@ -471,7 +471,7 @@
       "subjectId": "cs-dbms",
       "subjectName": "Databases",
       "shardPath": "gate/cs/shards/subjects/cs-dbms.json",
-      "questionCount": 121,
+      "questionCount": 126,
       "yearSpan": [
         2011,
         2026
@@ -481,7 +481,7 @@
       "subjectId": "cs-cn",
       "subjectName": "Computer Networks",
       "shardPath": "gate/cs/shards/subjects/cs-cn.json",
-      "questionCount": 131,
+      "questionCount": 141,
       "yearSpan": [
         2011,
         2026

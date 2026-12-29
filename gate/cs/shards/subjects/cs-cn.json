@@ -454,6 +454,39 @@
       "correctIndex": 3
     },
     {
+      "id": "GATE_CS_2025_S1_Q22",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2025,
+      "shift": "Set 1",
+      "questionNumber": 22,
+      "paperQuestionNumber": 22,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "tcp-handshake",
+      "topicName": "TCP Control Flags",
+      "difficulty": "easy",
+      "question": "Q.22 Consider the 3-way handshaking protocol for TCP connection establishment. Let the three packets exchanged during the connection establishment be denoted as P1, P2, and P3, in order. Which of the following option(s) is/are TRUE with respect to TCP header flags that are set in the packets?",
+      "explanation": "In the 3-way handshake, `P1` sends `SYN=1` (D), `P2` replies with `SYN=1, ACK=1` (B), and `P3` finishes with `SYN=0, ACK=1`.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "P3: SYN = 1, ACK = 1",
+        "P2: SYN = 1, ACK = 1",
+        "P2: SYN = 0, ACK = 1",
+        "P1: SYN = 1"
+      ],
+      "correctIndices": [
+        1,
+        3
+      ]
+    },
+    {
       "id": "GATE_CS_2025_S2_Q23",
       "exam": "GATE",
       "paper": "CS",
@@ -600,6 +633,134 @@
       }
     },
     {
+      "id": "GATE_CS_2024_S1_Q16",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 16,
+      "paperQuestionNumber": 16,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "http-dns-tcp-ordering",
+      "topicName": "Web Request Packet Sequence",
+      "difficulty": "easy",
+      "question": "A user starts browsing a webpage hosted at a remote server. The browser opens a single TCP connection to fetch the entire webpage from the server. The webpage consists of a top-level index page with multiple embedded image objects. Assume that all caches (e.g., DNS cache, browser cache) are all initially empty. The following packets leave the user’s computer in some order. (i) HTTP GET request for the index page (ii) DNS request to resolve the web server’s name to its IP address (iii) HTTP GET request for an image object (iv) TCP SYN to open a connection to the web server Which one of the following is the CORRECT chronological order (earliest in time to latest) of the packets leaving the computer ?",
+      "explanation": "With empty caches, DNS lookup `(ii)` runs first, followed by TCP `SYN` `(iv)`, then `HTTP GET` for the index page `(i)`, and finally `HTTP GET` for an embedded image `(iii)`.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "(iv), (ii), (iii), (i)",
+        "(ii), (iv), (iii), (i)",
+        "(ii), (iv), (i), (iii)",
+        "(iv), (ii), (i), (iii)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q23",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 23,
+      "paperQuestionNumber": 23,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-and-mac-addressing",
+      "topicName": "Layer-2 vs Layer-3 Addressing",
+      "difficulty": "easy",
+      "question": "Node X has a TCP connection open to node Y. The packets from X to Y go through an intermediate IP router R. Ethernet switch S is the first switch on the network path between X and R. Consider a packet sent from X to Y over this connection. Which of the following statements is/are TRUE about the destination IP and MAC addresses on this packet at the time it leaves X?",
+      "explanation": "The destination IP stays the final host `Y` end-to-end (B). The destination MAC leaving `X` is that of the next-hop router `R` (switches operate transparently at L2, so C is false).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The destination IP address is the IP address of R",
+        "The destination IP address is the IP address of Y",
+        "The destination MAC address is the MAC address of S",
+        "The destination MAC address is the MAC address of Y"
+      ],
+      "correctIndices": [
+        1
+      ]
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q28",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 28,
+      "paperQuestionNumber": 28,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ipv4-fragmentation",
+      "topicName": "IPv4 Fragmentation Rules",
+      "difficulty": "easy",
+      "question": "Which of the following statements about IPv4 fragmentation is/are TRUE?",
+      "explanation": "Any router whose outgoing MTU is smaller than the datagram size may fragment it (B), and fragments are reassembled only at the final destination host (C).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The fragmentation of an IP datagram is performed only at the source of the datagram",
+        "The fragmentation of an IP datagram is performed at any IP router which finds that the size of the datagram to be transmitted exceeds the MTU",
+        "The reassembly of fragments is performed only at the destination of the datagram",
+        "The reassembly of fragments is performed at all intermediate routers along the path from the source to the destination"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "GATE_CS_2024_S1_Q29",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 29,
+      "paperQuestionNumber": 29,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "tcp-handshake",
+      "topicName": "TCP Three-Way Handshake",
+      "difficulty": "easy",
+      "question": "TCP client P successfully establishes a connection to TCP server Q. Let NP denote the sequence number in the SYN sent from P to Q. Let NQ denote the acknowledgement number in the SYN ACK from Q to P. Which of the following statements is/are CORRECT?",
+      "explanation": "The client picks its initial sequence number $N_P$ randomly (A). Because `SYN` consumes one sequence number, the server replies with acknowledgement number $N_Q = N_P + 1$ (D).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The sequence number NP is chosen randomly by P",
+        "The sequence number NP is always 0 for a new connection",
+        "The acknowledgement number NQ is equal to NP",
+        "The acknowledgement number NQ is equal to NP + 1"
+      ],
+      "correctIndices": [
+        0,
+        3
+      ]
+    },
+    {
       "id": "GATE_CS_2024_S1_Q31",
       "exam": "GATE",
       "paper": "CS",
@@ -726,6 +887,60 @@
       "correctIndex": 0
     },
     {
+      "id": "GATE_CS_2024_S2_Q54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 54,
+      "paperQuestionNumber": 54,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "tcp-congestion-control",
+      "topicName": "TCP Slow Start After Timeout",
+      "difficulty": "medium",
+      "question": "Consider a TCP connection operating at a point of time with the congestion window of size 12 MSS (Maximum Segment Size), when a timeout occurs due to packet loss. Assuming that all the segments transmitted in the next two RTTs (Round Trip Time) are acknowledged correctly, the congestion window size (in MSS) during the third RTT will be _________",
+      "explanation": "Timeout sets $\\text{ssthresh} = 12/2 = 6\\text{ MSS}$ and $\\text{cwnd} = 1\\text{ MSS}$ (RTT 1). Slow start doubles each RTT: `2 MSS` (RTT 2) and **`4 MSS`** (RTT 3).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 4.0,
+        "max": 4.0
+      }
+    },
+    {
+      "id": "GATE_CS_2024_S2_Q55",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 2",
+      "questionNumber": 55,
+      "paperQuestionNumber": 55,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ethernet-csma-cd",
+      "topicName": "Minimum Frame Size",
+      "difficulty": "medium",
+      "question": "Consider an Ethernet segment with a transmission speed of $10^8$ bits/sec and a maximum segment length of 500 meters. If the speed of propagation of the signal in the medium is $2 \\times 10^8$ meters/sec, then the minimum frame size (in bits) required for collision detection is _________",
+      "explanation": "For collision detection, $L \\ge 2 \\cdot \\frac{d}{v} \\cdot B = 2 \\cdot \\frac{500}{2\\times 10^8} \\cdot 10^8 = 500$ bits.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 500.0,
+        "max": 500.0
+      }
+    },
+    {
       "id": "GATE_CS_2024_S1_Q58",
       "exam": "GATE",
       "paper": "CS",
@@ -751,6 +966,33 @@
       "natRange": {
         "min": 40.0,
         "max": 40.0
+      }
+    },
+    {
+      "id": "GATE_CS_2024_S1_Q65",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2024,
+      "shift": "Set 1",
+      "questionNumber": 65,
+      "paperQuestionNumber": 65,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ipv4-fragmentation",
+      "topicName": "Multi-Hop IPv4 Fragmentation",
+      "difficulty": "medium",
+      "question": "Consider sending an IP datagram of size 1420 bytes (including 20 bytes of IP header) from a sender to a receiver over a path of two links with a router between them. The first link (sender to router) has an MTU (Maximum Transmission Unit) size of 542 bytes, while the second link (router to receiver) has an MTU size of 360 bytes. The number of fragments that would be delivered at the receiver is ________",
+      "explanation": "Original payload $= 1400$ bytes. Link 1 max payload $= \\lfloor 522/8 \\rfloor \\times 8 = 520$ bytes $\\implies$ 3 fragments (`520`, `520`, `360`). Link 2 max payload $= \\lfloor 340/8 \\rfloor \\times 8 = 336$ bytes $\\implies$ each splits into 2 (`336+184`, `336+184`, `336+24`), totaling `6` fragments.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 6.0,
+        "max": 6.0
       }
     },
     {
@@ -943,6 +1185,33 @@
       "correctIndex": 2
     },
     {
+      "id": "GATE_CS_2022_S1_Q35",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 35,
+      "paperQuestionNumber": 35,
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "dns-resolution",
+      "topicName": "Iterative DNS Resolution",
+      "difficulty": "easy",
+      "question": "Consider the resolution of the domain name www.gate.org.in by a DNS resolver. Assume that no resource records are cached anywhere across the DNS servers and that iterative query mechanism is used in the resolution. The number of DNS query-response pairs involved in completely resolving the domain name is_____________.",
+      "explanation": "With empty caches and iterative resolution, the resolver queries $4$ servers in order: root (`.`), `.in`, `.org.in`, and `www.gate.org.in`, giving `4` query-response pairs.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 4.0,
+        "max": 4.0
+      }
+    },
+    {
       "id": "GATE_CS_2022_S1_Q55",
       "exam": "GATE",
       "paper": "CS",
@@ -975,6 +1244,34 @@
         1,
         3
       ]
+    },
+    {
+      "id": "GATE_CS_2022_S1_Q57",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2022,
+      "shift": "Single Shift",
+      "questionNumber": 57,
+      "paperQuestionNumber": 57,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "distance-vector-routing",
+      "topicName": "Count-to-Infinity Loop Probability",
+      "difficulty": "medium",
+      "question": "Consider a network with three routers P, Q, R shown in the figure below. All the links have cost of unity. The routers exchange distance vector routing information and have converged on the routing tables, after which the link Q-R fails. Assume that P and Q send out routing updates at random times, each at the same average rate. The probability of a routing loop formation (rounded off to one decimal place) between P and Q, leading to count-to-infinity problem, is___________. P Q R",
+      "explanation": "After link `Q-R` fails, a routing loop occurs if `P` transmits its stale distance-2 route to `Q` before `Q` advertises `infinity` to `P`. With equal independent update rates, this happens with probability `0.5`.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "diagramPath": "gate/cs/assets/2022_s1_q57.webp",
+      "natRange": {
+        "min": 0.5,
+        "max": 0.5
+      }
     },
     {
       "id": "GATE_CS_2022_S1_Q59",

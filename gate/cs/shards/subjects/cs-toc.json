@@ -849,6 +849,40 @@
       "correctIndex": 2
     },
     {
+      "id": "GATE_CS_2023_S1_Q24",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2023,
+      "shift": "Single Shift",
+      "questionNumber": 24,
+      "paperQuestionNumber": 24,
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-toc",
+      "subjectName": "Theory of Computation",
+      "topicSlug": "closure-properties",
+      "topicName": "Closure Under Intersection",
+      "difficulty": "easy",
+      "question": "Which of the following statements is/are CORRECT?",
+      "explanation": "Regular, recursive, and recursively enumerable languages are all closed under intersection (A, C, D). Context-free languages are not (e.g., $\\{a^n b^n c^m\\} \\cap \\{a^m b^n c^n\\} = \\{a^n b^n c^n\\}$).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "The intersection of two regular languages is regular.",
+        "The intersection of two context-free languages is context-free.",
+        "The intersection of two recursive languages is recursive.",
+        "The intersection of two recursively enumerable languages is recursively enumerable."
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
       "id": "GATE_CS_2023_S1_Q26",
       "exam": "GATE",
       "paper": "CS",

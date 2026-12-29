@@ -184,6 +184,36 @@
       "correctIndex": 0
     },
     {
+      "id": "GATE_CS_2026_S1_Q04",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2026,
+      "shift": "Set 1",
+      "questionNumber": 4,
+      "paperQuestionNumber": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "quantitative-aptitude",
+      "topicName": "Constraint Optimization",
+      "difficulty": "easy",
+      "question": "A student needs to enroll for a minimum of 60 credits. A student cannot enroll for more than 70 credits. The credits are divided amongst project and three distinct sets of courses namely, core courses, specialization courses, and elective courses. It is compulsory for a student to enroll for exactly 15 credits of core courses and exactly 20 credits of project. In addition, a student has to enroll for a minimum of 10 credits of specialization courses. The maximum credits of elective courses that a student can enroll for is ______",
+      "explanation": "Maximum total credits $= 70$. Mandatory minimums $= 15 + 20 + 10 = 45$. Maximum elective credits $= 70 - 45 = 25$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "correctIndex": 3
+    },
+    {
       "id": "GATE_CS_2026_S2_Q04",
       "exam": "GATE",
       "paper": "CS",
@@ -212,6 +242,36 @@
         "20"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "GATE_CS_2026_S1_Q05",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2026,
+      "shift": "Set 1",
+      "questionNumber": 5,
+      "paperQuestionNumber": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "analytical-aptitude",
+      "topicName": "Logical Converse",
+      "difficulty": "easy",
+      "question": "‘When the teacher is in the room, all students stand silently.’ If the above statement is true, which one of the following statements is not necessarily true?",
+      "explanation": "Knowing 'if teacher is in the room, all students stand silently' does not imply the converse ('if all students are standing, the teacher is in the room'). Hence **C** is not necessarily true.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "If any student is not standing silently, then the teacher is not in the room.",
+        "When the teacher is in the room, all students are silent.",
+        "If all students are standing, then the teacher is in the room.",
+        "When the teacher is in the room, all students are standing."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "GATE_CS_2026_S2_Q05",
