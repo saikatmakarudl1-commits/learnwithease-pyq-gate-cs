@@ -3,7 +3,7 @@
   "exam": "GATE",
   "paper": "CS",
   "paperName": "Computer Science & Information Technology",
-  "updatedAt": "2026-12-29T17:35:05.434983+00:00",
+  "updatedAt": "2026-12-29T17:35:44.588309+00:00",
   "totalQuestions": 1335,
   "totalPdfs": 26,
   "yearRange": [
@@ -560,7 +560,7 @@
     {
       "id": "gate-cs-subj-general-aptitude-set-1",
       "title": "General Aptitude (GA) — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in General Aptitude (GA) (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in General Aptitude (GA) (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "general-aptitude",
       "subjectName": "General Aptitude (GA)",
@@ -573,7 +573,7 @@
     {
       "id": "gate-cs-subj-general-aptitude-set-2",
       "title": "General Aptitude (GA) — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in General Aptitude (GA) (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in General Aptitude (GA) (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "general-aptitude",
       "subjectName": "General Aptitude (GA)",
@@ -586,7 +586,7 @@
     {
       "id": "gate-cs-subj-cs-eng-math-set-1",
       "title": "Engineering Mathematics — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Engineering Mathematics (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Engineering Mathematics (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-eng-math",
       "subjectName": "Engineering Mathematics",
@@ -599,7 +599,7 @@
     {
       "id": "gate-cs-subj-cs-eng-math-set-2",
       "title": "Engineering Mathematics — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Engineering Mathematics (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Engineering Mathematics (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-eng-math",
       "subjectName": "Engineering Mathematics",
@@ -612,7 +612,7 @@
     {
       "id": "gate-cs-subj-cs-digital-logic-set-1",
       "title": "Digital Logic — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Digital Logic (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Digital Logic (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
@@ -625,7 +625,7 @@
     {
       "id": "gate-cs-subj-cs-digital-logic-set-2",
       "title": "Digital Logic — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Digital Logic (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Digital Logic (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
@@ -638,7 +638,7 @@
     {
       "id": "gate-cs-subj-cs-coa-set-1",
       "title": "Computer Organization & Architecture — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Computer Organization & Architecture (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Computer Organization & Architecture (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-coa",
       "subjectName": "Computer Organization & Architecture",
@@ -651,7 +651,7 @@
     {
       "id": "gate-cs-subj-cs-coa-set-2",
       "title": "Computer Organization & Architecture — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Computer Organization & Architecture (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Computer Organization & Architecture (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-coa",
       "subjectName": "Computer Organization & Architecture",
@@ -664,7 +664,7 @@
     {
       "id": "gate-cs-subj-cs-pds-set-1",
       "title": "Programming & Data Structures — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Programming & Data Structures (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Programming & Data Structures (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-pds",
       "subjectName": "Programming & Data Structures",
@@ -677,7 +677,7 @@
     {
       "id": "gate-cs-subj-cs-pds-set-2",
       "title": "Programming & Data Structures — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Programming & Data Structures (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Programming & Data Structures (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-pds",
       "subjectName": "Programming & Data Structures",
@@ -690,7 +690,7 @@
     {
       "id": "gate-cs-subj-cs-algorithms-set-1",
       "title": "Algorithms — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Algorithms (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Algorithms (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-algorithms",
       "subjectName": "Algorithms",
@@ -703,7 +703,7 @@
     {
       "id": "gate-cs-subj-cs-algorithms-set-2",
       "title": "Algorithms — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Algorithms (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Algorithms (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-algorithms",
       "subjectName": "Algorithms",
@@ -716,7 +716,7 @@
     {
       "id": "gate-cs-subj-cs-toc-set-1",
       "title": "Theory of Computation — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Theory of Computation (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Theory of Computation (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-toc",
       "subjectName": "Theory of Computation",
@@ -729,7 +729,7 @@
     {
       "id": "gate-cs-subj-cs-toc-set-2",
       "title": "Theory of Computation — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Theory of Computation (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Theory of Computation (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-toc",
       "subjectName": "Theory of Computation",
@@ -742,7 +742,7 @@
     {
       "id": "gate-cs-subj-cs-compiler-set-1",
       "title": "Compiler Design — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Compiler Design (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Compiler Design (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-compiler",
       "subjectName": "Compiler Design",
@@ -755,7 +755,7 @@
     {
       "id": "gate-cs-subj-cs-compiler-set-2",
       "title": "Compiler Design — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Compiler Design (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Compiler Design (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-compiler",
       "subjectName": "Compiler Design",
@@ -768,7 +768,7 @@
     {
       "id": "gate-cs-subj-cs-os-set-1",
       "title": "Operating System — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Operating System (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Operating System (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-os",
       "subjectName": "Operating System",
@@ -781,7 +781,7 @@
     {
       "id": "gate-cs-subj-cs-os-set-2",
       "title": "Operating System — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Operating System (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Operating System (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-os",
       "subjectName": "Operating System",
@@ -794,7 +794,7 @@
     {
       "id": "gate-cs-subj-cs-dbms-set-1",
       "title": "Databases — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Databases (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Databases (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-dbms",
       "subjectName": "Databases",
@@ -807,7 +807,7 @@
     {
       "id": "gate-cs-subj-cs-dbms-set-2",
       "title": "Databases — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Databases (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Databases (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-dbms",
       "subjectName": "Databases",
@@ -820,7 +820,7 @@
     {
       "id": "gate-cs-subj-cs-cn-set-1",
       "title": "Computer Networks — PYQ Set #1",
-      "description": "25 curated GATE CS PYQs in Computer Networks (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Computer Networks (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-cn",
       "subjectName": "Computer Networks",
@@ -833,7 +833,7 @@
     {
       "id": "gate-cs-subj-cs-cn-set-2",
       "title": "Computer Networks — PYQ Set #2",
-      "description": "25 curated GATE CS PYQs in Computer Networks (2011–2026) with exact MCQ, MSQ, NAT & MTA grading.",
+      "description": "25 curated GATE CS PYQs in Computer Networks (2011–2026) with MCQ, MSQ, NAT & MTA grading.",
       "kind": "SUBJECT_TEST",
       "subjectId": "cs-cn",
       "subjectName": "Computer Networks",
