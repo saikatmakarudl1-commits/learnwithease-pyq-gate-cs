@@ -3,8 +3,8 @@
   "exam": "GATE",
   "paper": "CS",
   "paperName": "Computer Science & Information Technology",
-  "updatedAt": "2026-12-29T17:35:44.588309+00:00",
-  "totalQuestions": 1335,
+  "updatedAt": "2026-12-29T17:42:08.906946+00:00",
+  "totalQuestions": 1584,
   "totalPdfs": 26,
   "yearRange": [
     2011,
@@ -300,10 +300,10 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2014_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2014_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2014_s1.json",
-      "questionCount": 65,
+      "questionCount": 57,
       "pdfSizeKb": 942,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "gate-cs-2014-s2",
@@ -317,7 +317,7 @@
       "questionCount": 65,
       "pdfSizeKb": 933,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "gate-cs-2014-s3",
@@ -342,10 +342,10 @@
       "pdfPath": "gate/cs/pdfs/GATE_CS_2013_S1.pdf",
       "answerKeyPdfPath": "gate/cs/pdfs/GATE_CS_2013_S1_Key.pdf",
       "shardPath": "gate/cs/shards/years/2013_s1.json",
-      "questionCount": 65,
+      "questionCount": 62,
       "pdfSizeKb": 214,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "gate-cs-2012-s1",
@@ -359,7 +359,7 @@
       "questionCount": 65,
       "pdfSizeKb": 384,
       "hasPdf": true,
-      "hasParsedQuestions": false
+      "hasParsedQuestions": true
     },
     {
       "id": "gate-cs-2011-s1",
@@ -381,7 +381,7 @@
       "subjectId": "general-aptitude",
       "subjectName": "General Aptitude (GA)",
       "shardPath": "gate/cs/shards/subjects/general-aptitude.json",
-      "questionCount": 203,
+      "questionCount": 240,
       "yearSpan": [
         2011,
         2026
@@ -391,7 +391,7 @@
       "subjectId": "cs-eng-math",
       "subjectName": "Engineering Mathematics",
       "shardPath": "gate/cs/shards/subjects/cs-eng-math.json",
-      "questionCount": 178,
+      "questionCount": 216,
       "yearSpan": [
         2011,
         2026
@@ -401,7 +401,7 @@
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
       "shardPath": "gate/cs/shards/subjects/cs-digital-logic.json",
-      "questionCount": 77,
+      "questionCount": 88,
       "yearSpan": [
         2011,
         2026
@@ -411,7 +411,7 @@
       "subjectId": "cs-coa",
       "subjectName": "Computer Organization & Architecture",
       "shardPath": "gate/cs/shards/subjects/cs-coa.json",
-      "questionCount": 97,
+      "questionCount": 114,
       "yearSpan": [
         2011,
         2026
@@ -421,7 +421,7 @@
       "subjectId": "cs-pds",
       "subjectName": "Programming & Data Structures",
       "shardPath": "gate/cs/shards/subjects/cs-pds.json",
-      "questionCount": 132,
+      "questionCount": 150,
       "yearSpan": [
         2011,
         2026
@@ -431,7 +431,7 @@
       "subjectId": "cs-algorithms",
       "subjectName": "Algorithms",
       "shardPath": "gate/cs/shards/subjects/cs-algorithms.json",
-      "questionCount": 159,
+      "questionCount": 194,
       "yearSpan": [
         2011,
         2026
@@ -441,7 +441,7 @@
       "subjectId": "cs-toc",
       "subjectName": "Theory of Computation",
       "shardPath": "gate/cs/shards/subjects/cs-toc.json",
-      "questionCount": 105,
+      "questionCount": 123,
       "yearSpan": [
         2011,
         2026
@@ -451,7 +451,7 @@
       "subjectId": "cs-compiler",
       "subjectName": "Compiler Design",
       "shardPath": "gate/cs/shards/subjects/cs-compiler.json",
-      "questionCount": 79,
+      "questionCount": 89,
       "yearSpan": [
         2011,
         2026
@@ -461,7 +461,7 @@
       "subjectId": "cs-os",
       "subjectName": "Operating System",
       "shardPath": "gate/cs/shards/subjects/cs-os.json",
-      "questionCount": 107,
+      "questionCount": 129,
       "yearSpan": [
         2011,
         2026
@@ -471,7 +471,7 @@
       "subjectId": "cs-dbms",
       "subjectName": "Databases",
       "shardPath": "gate/cs/shards/subjects/cs-dbms.json",
-      "questionCount": 93,
+      "questionCount": 116,
       "yearSpan": [
         2011,
         2026
@@ -481,7 +481,7 @@
       "subjectId": "cs-cn",
       "subjectName": "Computer Networks",
       "shardPath": "gate/cs/shards/subjects/cs-cn.json",
-      "questionCount": 105,
+      "questionCount": 125,
       "yearSpan": [
         2011,
         2026
