@@ -1,0 +1,9 @@
+# Local QA / review outputs — keep out of public repo
+review_diagrams.html
+needs_review.json
+.work_extracted/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env*.local

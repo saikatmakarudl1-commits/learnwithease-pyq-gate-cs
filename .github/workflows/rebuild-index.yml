@@ -1,0 +1,30 @@
+name: Rebuild PYQ Shards & Manifest
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'gate/**'
+      - 'scripts/rebuild_manifest.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild subject shards & manifest.json
+        run: python3 scripts/rebuild_manifest.py
+      - name: Commit updated index if changed
+        run: |
+          git config user.name "LearnWithEase Bot"
+          git config user.email "bot@learnwithease.app"
+          git add gate/cs/manifest.json gate/cs/shards/subjects/
+          git diff --cached --quiet || git commit -m "chore: auto-rebuild PYQ shards & manifest"
+          git push
