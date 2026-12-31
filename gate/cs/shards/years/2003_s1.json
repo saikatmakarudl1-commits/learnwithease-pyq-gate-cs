@@ -714,7 +714,8 @@
         "I, III and IV only"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_21.webp"
     },
     {
       "id": "GATE_CS_2003_S1_22",
@@ -1430,7 +1431,8 @@
       ],
       "correctIndex": 3,
       "gate2027InSyllabus": false,
-      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus"
+      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus",
+      "diagramPath": "gate/cs/assets/2003_s1_42.webp"
     },
     {
       "id": "GATE_CS_2003_S1_43",
@@ -1533,7 +1535,8 @@
         "(D) (11, 11)"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_45.webp"
     },
     {
       "id": "GATE_CS_2003_S1_46",
@@ -1567,7 +1570,8 @@
         "(D) A + B, and A - B, and A + 1"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_46.webp"
     },
     {
       "id": "GATE_CS_2003_S1_47",
@@ -1601,7 +1605,8 @@
         "(D) 4"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_47.webp"
     },
     {
       "id": "GATE_CS_2003_S1_48",
@@ -1703,7 +1708,8 @@
         "(D) 8"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_50.webp"
     },
     {
       "id": "GATE_CS_2003_S1_51",
@@ -1873,7 +1879,8 @@
         "$L_1 = L$"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_55.webp"
     },
     {
       "id": "GATE_CS_2003_S1_56",
@@ -2316,7 +2323,8 @@
         "41"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_68.webp"
     },
     {
       "id": "GATE_CS_2003_S1_69",

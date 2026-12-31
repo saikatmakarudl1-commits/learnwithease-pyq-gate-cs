@@ -62,7 +62,8 @@
         "A grid of dimension $4 \\times 4$"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2026_s1_2.webp"
     },
     {
       "id": "GATE_CS_2026_S1_Q03",

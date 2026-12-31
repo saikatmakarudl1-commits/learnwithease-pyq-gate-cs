@@ -272,7 +272,8 @@
         "$(\\bar{C} + \\bar{D})(\\bar{C} + D) + (A + B)$"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1999_s1_1_8.webp"
     },
     {
       "id": "GATE_CS_1999_S1_1_9",
@@ -510,7 +511,8 @@
         "$3$"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1999_s1_1_15.webp"
     },
     {
       "id": "GATE_CS_1999_S1_1_16",
@@ -1139,7 +1141,8 @@
         2,
         3
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1999_s1_2_8.webp"
     },
     {
       "id": "GATE_CS_1999_S1_2_9",

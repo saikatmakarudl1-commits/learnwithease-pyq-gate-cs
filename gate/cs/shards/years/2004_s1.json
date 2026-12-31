@@ -1635,7 +1635,8 @@
         "5"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2004_s1_q48.webp"
     },
     {
       "id": "GATE_CS_2004_S1_Q49",
@@ -2316,7 +2317,8 @@
         "$(Q_1 \\oplus Q_2)$"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2004_s1_q68.webp"
     },
     {
       "id": "GATE_CS_2004_S1_Q69",
@@ -3200,7 +3202,8 @@
         "5"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2004_s1_q94.webp"
     },
     {
       "id": "GATE_CS_2004_S1_Q95",

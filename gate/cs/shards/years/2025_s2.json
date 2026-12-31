@@ -986,7 +986,8 @@
         1,
         2
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2025_s2_31.webp"
     },
     {
       "id": "GATE_CS_2025_S2_Q32",

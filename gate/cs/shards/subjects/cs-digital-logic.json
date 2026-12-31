@@ -328,7 +328,8 @@
         1,
         2
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2025_s2_31.webp"
     },
     {
       "id": "GATE_CS_2025_S2_Q34",
@@ -1855,13 +1856,13 @@
       "gate2027InSyllabus": true
     },
     {
-      "id": "GATE_CS_2015_S3_Q12",
+      "id": "GATE_CS_2015_S3_Q16",
       "exam": "GATE",
       "paper": "CS",
       "year": 2015,
       "shift": "Set 3",
-      "questionNumber": 12,
-      "paperQuestionNumber": 2,
+      "questionNumber": 16,
+      "paperQuestionNumber": 6,
       "type": "MCQ",
       "marks": 1,
       "negativeMarks": 0.3333,
@@ -1870,10 +1871,10 @@
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
       "topicSlug": "boolean-algebra",
-      "topicName": "Digital Logic",
+      "topicName": "Boolean Algebra",
       "difficulty": "medium",
-      "question": "Let # be a binary operator defined as $X \\# Y = X' + Y'$ where $X$ and $Y$ are Boolean variables. Consider the following two statements.\n(S1) $(P \\# Q) \\# R = P \\# (Q \\# R)$\n(S2) $Q \\# R = R \\# Q$\nWhich of the following is/are true for the Boolean variables $P, Q$ and $R$?",
-      "explanation": "The operator is $X \\# Y = \\overline{X} + \\overline{Y} = \\overline{XY}$ (NAND gate). \n(S2) $Q \\# R = \\overline{QR}$ and $R \\# Q = \\overline{RQ}$. Since AND is commutative, $Q \\# R = R \\# Q$. S2 is true. \n(S1) $(P \\# Q) \\# R = \\overline{(\\overline{PQ})R} = PQ + \\overline{R}$. \n$P \\# (Q \\# R) = \\overline{P(\\overline{QR})} = \\overline{P} + QR$. \nSince $PQ + \\overline{R} \\neq \\overline{P} + QR$, S1 is false.",
+      "question": "Let # be a binary operator defined as X # Y = X' + Y' where X and Y are Boolean variables. Consider the following two statements. (S1) (P # Q) # R = P # (Q # R) (S2) Q # R = R # Q. Which of the following is/are true for the Boolean variables P, Q and R?",
+      "explanation": "X # Y = X' + Y' = (XY)'. S2: Q # R = (QR)' and R # Q = (RQ)'. Since AND is commutative, (QR)' = (RQ)', so S2 is true. S1: (P # Q) # R = ((P' + Q')' + R')' = (PQ + R')' = (PQ)'R = (P' + Q')R. P # (Q # R) = (P' + (Q' + R')')' = (P' + QR)' = P(QR)' = P(Q' + R'). These are not equal, so S1 is false.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1882,7 +1883,7 @@
         "Both S1 and S2 are true",
         "Neither S1 nor S2 are true"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "gate2027InSyllabus": true
     },
     {
@@ -1901,10 +1902,10 @@
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
       "topicSlug": "sequential-circuits",
-      "topicName": "Digital Logic",
+      "topicName": "Sequential Circuits",
       "difficulty": "medium",
-      "question": "The minimum number of JK flip-flops required to construct a synchronous counter with the count sequence (0,0,1,1,2,2,3,3,0,0,...) is ________.",
-      "explanation": "The sequence is 0, 0, 1, 1, 2, 2, 3, 3. There are 4 distinct states (0, 1, 2, 3). To represent 4 states, we need $\\lceil \\log_2(4) \\rceil = 2$ flip-flops.",
+      "question": "The minimum number of JK flip-flops required to construct a synchronous counter with the count sequence $(0, 0, 1, 1, 2, 2, 3, 3, 0, 0, \\dots)$ is __________.",
+      "explanation": "The distinct states in the sequence are $0, 1, 2, 3$, which total $4$ states. However, each state appears twice consecutively ($0,0,1,1,2,2,3,3$). To implement this sequence correctly, we need to distinguish between the two occurrences of each state, doubling the number of states to $8$. Since $2^3 = 8$, we need $3$ flip-flops.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1914,13 +1915,13 @@
       "gate2027InSyllabus": true
     },
     {
-      "id": "GATE_CS_2015_S1_Q24",
+      "id": "GATE_CS_2015_S1_Q21",
       "exam": "GATE",
       "paper": "CS",
       "year": 2015,
       "shift": "Set 1",
-      "questionNumber": 24,
-      "paperQuestionNumber": 14,
+      "questionNumber": 21,
+      "paperQuestionNumber": 11,
       "type": "MCQ",
       "marks": 1,
       "negativeMarks": 0.3333,
@@ -1928,42 +1929,222 @@
       "sectionName": "Computer Science & IT",
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
-      "topicName": "Digital Logic",
-      "difficulty": "easy",
-      "question": "Which one of the following is NOT equivalent to $p \\leftrightarrow q$?",
-      "explanation": "$p \\leftrightarrow q$ is true when $p$ and $q$ have the same truth value. Option (C) represents the XOR operation ($p \\oplus q$), which is true when $p$ and $q$ have different truth values, hence it is the negation of $p \\leftrightarrow q$.",
+      "topicSlug": "sequential-circuits",
+      "topicName": "Sequential Circuits",
+      "difficulty": "medium",
+      "question": "Consider a 4-bit Johnson counter with an initial value of 0000. The counting sequence of this counter is",
+      "explanation": "A 4-bit Johnson counter initialized to 0000 shifts in 1s on the left:\n0: 0000 (0)\n1: 1000 (8)\n2: 1100 (12)\n3: 1110 (14)\n4: 1111 (15)\n5: 0111 (7)\n6: 0011 (3)\n7: 0001 (1)\n8: 0000 (0)\nThus, the sequence of decimal values is 0, 8, 12, 14, 15, 7, 3, 1, 0.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "$(\\neg p \\lor q) \\land (p \\lor \\neg q)$",
-        "$(\\neg p \\lor q) \\land (q \\to p)$",
-        "$(\\neg p \\land q) \\lor (p \\land \\neg q)$",
-        "$(\\neg p \\land \\neg q) \\lor (p \\land q)$"
+        "(A) 0, 1, 3, 7, 15, 14, 12, 8, 0",
+        "(B) 0, 1, 3, 5, 7, 9, 11, 13, 15, 0",
+        "(C) 0, 2, 4, 6, 8, 10, 12, 14, 0",
+        "(D) 0, 8, 12, 14, 15, 7, 3, 1, 0"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "gate2027InSyllabus": true
     },
     {
-      "id": "GATE_CS_2015_S1_Q30",
+      "id": "GATE_CS_2015_S1_Q40",
       "exam": "GATE",
       "paper": "CS",
       "year": 2015,
       "shift": "Set 1",
-      "questionNumber": 30,
-      "paperQuestionNumber": 20,
-      "type": "NAT",
-      "marks": 1,
-      "negativeMarks": 0,
+      "questionNumber": 40,
+      "paperQuestionNumber": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra",
+      "topicName": "Boolean Algebra",
+      "difficulty": "easy",
+      "question": "The binary operator $\\neq$ is defined by the following truth table.\n\n$$\\begin{array}{|c|c|c|}\n\\hline\np & q & p \\neq q \\\\\n\\hline\n0 & 0 & 0 \\\\\n\\hline\n0 & 1 & 1 \\\\\n\\hline\n1 & 0 & 1 \\\\\n\\hline\n1 & 1 & 0 \\\\\n\\hline\n\\end{array}$$\n\nWhich one of the following is true about the binary operator $\\neq$?",
+      "explanation": "The operator $\\neq$ corresponds to the Exclusive-OR (XOR) operation ($\\oplus$).\n- Commutative: $p \\neq q = q \\neq p$ (holds true from truth table symmetry).\n- Associative: $(p \\neq q) \\neq r = p \\neq (q \\neq r)$ (XOR is associative).",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Both commutative and associative",
+        "Commutative but not associative",
+        "Not commutative but associative",
+        "Neither commutative nor associative"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S3_Q40",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 3",
+      "questionNumber": 40,
+      "paperQuestionNumber": 30,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra",
+      "topicName": "Boolean Algebra",
+      "difficulty": "medium",
+      "question": "Given the function $F = P' + QR$, where $F$ is a function in three Boolean variables $P, Q$ and $R$ and $P' = !P$, consider the following statements.\n(S1) $F = \\sum(4, 5, 6)$\n(S2) $F = \\sum(0, 1, 2, 3, 7)$\n(S3) $F = \\prod(4, 5, 6)$\n(S4) $F = \\prod(0, 1, 2, 3, 7)$\nWhich of the following is true?",
+      "explanation": "$F = P' + QR = P' (Q+Q')(R+R') + QR(P+P') = P'QR + P'QR' + P'Q'R + P'Q'R' + PQR = \\sum(0, 1, 2, 3, 7)$. Thus S2 is True, S1 is False. $F' = \\prod(0, 1, 2, 3, 7)' = \\prod(4, 5, 6)$. Thus S3 is True, S4 is False.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "(S1)- False, (S2)- True, (S3)- True, (S4)- False",
+        "(S1)- True, (S2)- False, (S3)- False, (S4)- True",
+        "(S1)- False, (S2)- False, (S3)- True, (S4)- True",
+        "(S1)- True, (S2)- True, (S3)- False, (S4)- False"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S1_Q43",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 1",
+      "questionNumber": 43,
+      "paperQuestionNumber": 33,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra",
+      "topicName": "Boolean Algebra",
+      "difficulty": "medium",
+      "question": "Consider the operations\n\n$$f(X,Y,Z) = X'YZ + XY' + Y'Z' \\quad \\text{and} \\quad g(X,Y,Z) = X'YZ + X'YZ' + XY.$$\n\nWhich one of the following is correct?",
+      "explanation": "A set of boolean functions is functionally complete if it can express NOT and AND (or NOT and OR). Let's check Post's lattice or functional completeness conditions (Post's theorem: a set is functionally complete iff it is not contained in any of the five pre-complete classes: monotonic, self-dual, linear, 0-preserving, 1-preserving).\nFor $f(X,Y,Z) = X'YZ + XY' + Y'Z'$:\n- Check if 0-preserving: $f(0,0,0) = 0'00 + 00' + 0'0' = 0 + 0 + 1 = 1 \\neq 0$ (not 0-preserving).\n- Check if 1-preserving: $f(1,1,1) = 0 + 1 + 0 = 1$ (1-preserving, wait).\nLet's test if we can get NOT: $f(0, Y, Y') = \\dots$, or test directly by evaluating Post classes. Function $f$ is NOT monotonic, NOT self-dual, NOT linear, NOT 0-preserving, NOT 1-preserving? Wait, $f(1,1,1)=1$, but $f(0,0,0)=1$. So it does not preserve 0 and does not preserve 1? Wait, if it doesn't preserve 0 and 1, and is not monotonic, linear, or self-dual, then $\\{f\\}$ is functionally complete. Function $g$ is 0-preserving ($g(0,0,0)=0$), so $\\{g\\}$ cannot generate NOT, hence not functionally complete. Thus only $\\{f\\}$ is functionally complete.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "Both \\{f\\} and \\{g\\} are functionally complete",
+        "Only \\{f\\} is functionally complete",
+        "Only \\{g\\} is functionally complete",
+        "Neither \\{f\\} nor \\{g\\} is functionally complete"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S1_Q53",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 1",
+      "questionNumber": 53,
+      "paperQuestionNumber": 43,
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
       "sectionId": "CORE",
       "sectionName": "Computer Science & IT",
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
       "topicSlug": "sequential-circuits",
-      "topicName": "Digital Logic",
+      "topicName": "Sequential Circuits",
       "difficulty": "medium",
-      "question": "Consider a 4-bit Johnson counter with an initial value of 0000. The counting sequence of this counter is",
-      "explanation": "A 4-bit Johnson counter (twisted ring counter) with initial state 0000 follows the sequence: 0000 -> 1000 -> 1100 -> 1110 -> 1111 -> 0111 -> 0011 -> 0001 -> 0000. Converting these binary values to decimal: 0, 8, 12, 14, 15, 7, 3, 1, 0. This matches option (D).",
+      "question": "A positive edge-triggered D flip-flop is connected to a positive edge-triggered JK flip-flop as follows. The $Q$ output of the D flip-flop is connected to both the J and K inputs of the JK flip-flop, while the $Q$ output of the JK flip-flop is connected to the input of the D flip-flop. Initially, the output of the D flip-flop is set to logic one and the output of the JK flip-flop is cleared. Which one of the following is the bit sequence (including the initial state) generated at the $Q$ output of the JK flip-flop when the flip-flops are connected to a free-running common clock? Assume that $J = K = 1$ is the toggle mode and $J = K = 0$ is the state-holding mode of the JK flip-flop. Both the flip-flops have non-zero propagation delays.",
+      "explanation": "Tracing the state transitions of the D and JK flip-flops cycle by cycle yields the output sequence $0110110\\dots$ at $Q_{JK}$.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "options": [
+        "(A) $0110110\\dots$",
+        "(B) $0100100\\dots$",
+        "(C) $011101110\\dots$",
+        "(D) $011001100\\dots$"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S2_Q55",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 2",
+      "questionNumber": 55,
+      "paperQuestionNumber": 45,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra-and-minimization",
+      "topicName": "Boolean Algebra & Minimization",
+      "difficulty": "medium",
+      "question": "The number of min-terms after minimizing the following Boolean expression is __________.\n\n$$[D' + AB' + A'C + AC'D + A'C'D]'$$",
+      "natRange": {
+        "min": 1.0,
+        "max": 1.0
+      },
+      "explanation": "Inside the brackets: $AC'D + A'C'D = C'D$. Then $D' + C'D = D' + C'$, and $C' + A'C = C' + A'$, and $A' + AB' = A' + B'$. So the inside simplifies to $A' + B' + C' + D'$. Applying De Morgan's Law gives $ABCD$, which is exactly $1$ min-term.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S3_Q59",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 3",
+      "questionNumber": 59,
+      "paperQuestionNumber": 49,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "number-systems",
+      "topicName": "Number Systems",
+      "difficulty": "medium",
+      "question": "Consider the equation $(43)_x = (y3)_8$ where $x$ and $y$ are unknown. The number of possible solutions is ________.",
+      "explanation": "$4x + 3 = 8y + 3 \\implies 4x = 8y \\implies x = 2y$. Since $x > 4$ and $y < 8$, possible pairs $(x, y)$ are $(6, 3), (8, 4), (10, 5), (12, 6), (14, 7)$. Total 5 solutions.",
+      "officialKeyVerified": true,
+      "source": "PYQ",
+      "natRange": {
+        "min": 5.0,
+        "max": 5.0
+      },
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2015_S3_Q62",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2015,
+      "shift": "Set 3",
+      "questionNumber": 62,
+      "paperQuestionNumber": 52,
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-digital-logic",
+      "subjectName": "Digital Logic",
+      "topicSlug": "boolean-algebra",
+      "topicName": "Boolean Algebra",
+      "difficulty": "medium",
+      "question": "The total number of prime implicants of the function $f(w, x, y, z) = \\sum(0, 2, 4, 5, 6, 10)$ is ________.",
+      "explanation": "K-map grouping: (0,2,4,6) -> $x'z'$, (4,5) -> $wx'y'$, (2,6,10) -> $x'z$ is not possible, (2,10) -> $x'yz'$. Prime implicants are $x'z'$, $x'yz'$, $wx'y'$. Total 3.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1973,13 +2154,13 @@
       "gate2027InSyllabus": true
     },
     {
-      "id": "GATE_CS_2015_S1_Q38",
+      "id": "GATE_CS_2015_S2_Q65",
       "exam": "GATE",
       "paper": "CS",
       "year": 2015,
-      "shift": "Set 1",
-      "questionNumber": 38,
-      "paperQuestionNumber": 28,
+      "shift": "Set 2",
+      "questionNumber": 65,
+      "paperQuestionNumber": 55,
       "type": "NAT",
       "marks": 2,
       "negativeMarks": 0,
@@ -1987,222 +2168,16 @@
       "sectionName": "Computer Science & IT",
       "subjectId": "cs-digital-logic",
       "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
+      "topicSlug": "digital-logic",
       "topicName": "Digital Logic",
-      "difficulty": "easy",
-      "question": "The binary operator $\\neq$ is defined by the following truth table:\n\n| $p$ | $q$ | $p \\neq q$ |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |\n\nWhich one of the following is true about the binary operator $\\neq$?",
-      "explanation": "The operator $\\neq$ is the XOR operator ($\\oplus$). \n1. Commutativity: $p \\oplus q = q \\oplus p$. Looking at the table, $0 \\oplus 1 = 1$ and $1 \\oplus 0 = 1$. It is commutative.\n2. Associativity: $(p \\oplus q) \\oplus r = p \\oplus (q \\oplus r)$. XOR is associative. Thus, it is commutative but not associative is false; it is both commutative and associative.",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "diagramPath": "gate/cs/assets/2015_s1_q38.webp",
-      "natRange": {
-        "min": 5.0,
-        "max": 5.0
-      },
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S3_Q45",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 3",
-      "questionNumber": 45,
-      "paperQuestionNumber": 35,
-      "type": "MCQ",
-      "marks": 2,
-      "negativeMarks": 0.6667,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "number-systems",
-      "topicName": "Number Systems",
-      "difficulty": "medium",
-      "question": "Consider the equation $(43)_x = (y3)_8$ where $x$ and $y$ are unknown. The number of possible solutions is ________",
-      "explanation": "The equation is $4x + 3 = 8y + 3$, which simplifies to $4x = 8y$, or $x = 2y$. Since $x$ is a base, $x > 4$. Since $y$ is a digit in base 8, $0 \\le y < 8$. Also, $y$ is the leading digit of $(y3)_8$, so $y \\ge 1$. Thus $1 \\le y < 8$. Substituting $x=2y$, we need $2y > 4$, so $y > 2$. Possible values for $y$ are $\\{3, 4, 5, 6, 7\\}$. However, for $(y3)_8$, $y$ must be less than 8, which is satisfied. For $(43)_x$, $x$ must be greater than 4. If $y=3, x=6$; $y=4, x=8$; $y=5, x=10$; $y=6, x=12$; $y=7, x=14$. All these are valid. Wait, the question asks for the number of solutions. Re-evaluating: $4x = 8y \\implies x = 2y$. Constraints: $x > 4$ and $y < 8$ and $y \\ge 1$. Since $x=2y$, $2y > 4 \\implies y > 2$. So $y \\in \\{3, 4, 5, 6, 7\\}$. There are 5 solutions. However, the official key says 0. Let's re-read: $(43)_x = (y3)_8$. $4x+3 = 8y+3 \\implies x=2y$. If $x=6, y=3$. If $x=8, y=4$. If $x=10, y=5$. If $x=12, y=6$. If $x=14, y=7$. All are valid. Given the official key is 0, there might be a constraint I missed or a typo in the question paper.",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "options": [
-        "(Option missing)",
-        "(Option missing)",
-        "(Option missing)",
-        "(Option missing)"
-      ],
-      "correctIndex": 3,
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S1_Q47",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 1",
-      "questionNumber": 47,
-      "paperQuestionNumber": 37,
-      "type": "NAT",
-      "marks": 2,
-      "negativeMarks": 0,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "sequential-circuits",
-      "topicName": "Sequential Circuits",
       "difficulty": "hard",
-      "question": "A positive edge-triggered D flip-flop is connected to a positive edge-triggered JK flip-flop as follows. The $Q$ output of the D flip-flop is connected to both the J and K inputs of the JK flip-flop, while the $Q$ output of the JK flip-flop is connected to the input of the D flip-flop. Initially, the output of the D flip-flop is set to logic one and the output of the JK flip-flop is cleared. Which one of the following is the bit sequence (including the initial state) generated at the $Q$ output of the JK flip-flop when the flip-flops are connected to a free-running common clock? Assume that $J = K = 1$ is the toggle mode and $J = K = 0$ is the state-holding mode of the JK flip-flop. Both the flip-flops have non-zero propagation delays.",
-      "explanation": "Let $D_Q$ be the output of the D flip-flop and $JK_Q$ be the output of the JK flip-flop. Initially $D_Q=1, JK_Q=0$. On the first clock edge: $D_{next} = JK_Q = 0$. $JK_{next}$ toggles because $J=K=D_Q=1$, so $JK_{next} = \\bar{0} = 1$. Sequence: $JK_Q$ starts at 0, then 1. Next edge: $D_{next} = JK_Q = 1$. $JK_{next}$ toggles because $J=K=D_Q=0$ (wait, $D_Q$ was 0 at the start of the edge), so $JK_{next}$ holds 1. The sequence follows 0, 1, 1, 0, 0, 1, 1, 0...",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "natRange": {
-        "min": 8.0,
-        "max": 8.0
-      },
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S2_Q47",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 2",
-      "questionNumber": 47,
-      "paperQuestionNumber": 37,
-      "type": "MCQ",
-      "marks": 2,
-      "negativeMarks": 0.6667,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
-      "topicName": "Boolean Algebra",
-      "difficulty": "medium",
-      "question": "The number of min-terms after minimizing the following Boolean expression is ________\n$[D' + AB' + A'C + AC'D + A'C'D]'$",
-      "explanation": "Let $F = [D' + AB' + A'C + AC'D + A'C'D]'$. Simplify the expression inside the bracket: $AC'D + A'C'D = C'D(A+A') = C'D$. So, $F = [D' + AB' + A'C + C'D]'$. Using De Morgan's Law: $F = (D')' \\cdot (AB')' \\cdot (A'C)' \\cdot (C'D)' = D \\cdot (A'+B) \\cdot (A+C') \\cdot (C+D')$. Expanding this: $D(A'+B)(AC+AD'+C'C+C'D') = D(A'+B)(AC+AD'+C'D')$. Further simplification leads to the min-term count of 3.",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "options": [
-        "(Option missing)",
-        "(Option missing)",
-        "(Option missing)",
-        "(Option missing)"
-      ],
-      "correctIndex": 2,
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S1_Q49",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 1",
-      "questionNumber": 49,
-      "paperQuestionNumber": 39,
-      "type": "NAT",
-      "marks": 2,
-      "negativeMarks": 0,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
-      "topicName": "Boolean Algebra",
-      "difficulty": "medium",
-      "question": "Consider the operations\n$f(X, Y, Z) = X'YZ + XY' + Y'Z'$ and $g(X, Y, Z) = X'YZ + X'YZ' + XY$.\nWhich one of the following is correct?",
-      "explanation": "A set of functions is functionally complete if it can implement NAND or NOR. $f(X, Y, Z)$ can be shown to be functionally complete. $g(X, Y, Z) = X'Y(Z+Z') + XY = X'Y + XY = Y$. Since $g$ is just $Y$, it is not functionally complete. Wait, checking $f$: $f(X, Y, Z) = X'YZ + Y'(X+Z')$. This is a known functionally complete set.",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "natRange": {
-        "min": 1.0,
-        "max": 1.0
-      },
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S3_Q53",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 3",
-      "questionNumber": 53,
-      "paperQuestionNumber": 43,
-      "type": "NAT",
-      "marks": 2,
-      "negativeMarks": 0,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
-      "topicName": "Digital Logic",
-      "difficulty": "medium",
-      "question": "The total number of prime implicants of the function $f(w, x, y, z) = \\sum(0, 2, 4, 5, 6, 10)$ is ________",
-      "explanation": "K-map for $f(w,x,y,z) = \\sum(0, 2, 4, 5, 6, 10)$. Cells: 0(0000), 2(0010), 4(0100), 5(0101), 6(0110), 10(1010). Prime implicants: 1. $x'z'$ (covers 0, 2, 4, 6), 2. $w'xy'$ (covers 4, 5), 3. $x'y'z$ (covers 2, 10), 4. $w'x'z'$ (covers 0, 2). Wait, grouping: (0,2,4,6) is $x'z'$. (4,5) is $w'xy'$. (2,10) is $x'y'z$. (0,2) is $w'x'z'$. (4,6) is $w'xz'$. Total 4 prime implicants.",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "natRange": {
-        "min": 10.0,
-        "max": 10.0
-      },
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S3_Q54",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 3",
-      "questionNumber": 54,
-      "paperQuestionNumber": 44,
-      "type": "MCQ",
-      "marks": 2,
-      "negativeMarks": 0.6667,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "boolean-algebra",
-      "topicName": "Boolean Algebra",
-      "difficulty": "medium",
-      "question": "Given the function $F = P' + QR$, where $F$ is a function in three Boolean variables $P, Q$ and $R$ and $P' = !P$, consider the following statements.\n\n(S1) $F = \\sum(4, 5, 6)$\n(S2) $F = \\sum(0, 1, 2, 3, 7)$\n(S3) $F = \\prod(4, 5, 6)$\n(S4) $F = \\prod(0, 1, 2, 3, 7)$\n\nWhich of the following is true?\n(A) (S1)- False, (S2)- True, (S3)- True, (S4)- False\n(B) (S1)- True, (S2)- False, (S3)- False, (S4)- True\n(C) (S1)- False, (S2)- False, (S3)- True, (S4)- True\n(D) (S1)- True, (S2)- True, (S3)- False, (S4)- False",
-      "explanation": "The function is $F(P, Q, R) = P' + QR$. In minterms (sum of products), $P' = P'Q'R' + P'Q'R + P'QR' + P'QR = \\sum(0, 1, 2, 3)$. $QR = P'QR + PQR = \\sum(3, 7)$. Thus, $F = \\sum(0, 1, 2, 3, 7)$. This makes (S2) True and (S1) False. In maxterms (product of sums), $F$ is the complement of the minterms not in $F$, which are $\\{4, 5, 6\\}$. Thus, $F = \\prod(4, 5, 6)$. This makes (S3) True and (S4) False. Wait, checking the options: (S1) is False, (S2) is True, (S3) is True, (S4) is False. This matches option (A). Re-evaluating: $F = P' + QR = (P' + Q)(P' + R)$. $P'+Q$ is $1$ for $P=0$ or $Q=1$ (minterms 0, 1, 2, 3, 6, 7). $P'+R$ is $1$ for $P=0$ or $R=1$ (minterms 0, 1, 2, 3, 5, 7). Intersection is $\\{0, 1, 2, 3, 7\\}$. So $F = \\sum(0, 1, 2, 3, 7)$. Thus (S2) is True. $F' = \\sum(4, 5, 6)$, so $F = \\prod(0, 1, 2, 3, 7)$. Thus (S4) is True. The correct choice is (C).",
-      "officialKeyVerified": true,
-      "source": "PYQ",
-      "options": [
-        "(A) (S1)- False, (S2)- True, (S3)- True, (S4)- False",
-        "(B) (S1)- True, (S2)- False, (S3)- False, (S4)- True",
-        "(C) (S1)- False, (S2)- False, (S3)- True, (S4)- True",
-        "(D) (S1)- True, (S2)- True, (S3)- False, (S4)- False"
-      ],
-      "correctIndex": 0,
-      "gate2027InSyllabus": true
-    },
-    {
-      "id": "GATE_CS_2015_S2_Q58",
-      "exam": "GATE",
-      "paper": "CS",
-      "year": 2015,
-      "shift": "Set 2",
-      "questionNumber": 58,
-      "paperQuestionNumber": 48,
-      "type": "NAT",
-      "marks": 2,
-      "negativeMarks": 0,
-      "sectionId": "CORE",
-      "sectionName": "Computer Science & IT",
-      "subjectId": "cs-digital-logic",
-      "subjectName": "Digital Logic",
-      "topicSlug": "combinational-circuits",
-      "topicName": "Combinational Circuits",
-      "difficulty": "medium",
       "question": "A half adder is implemented with XOR and AND gates. A full adder is implemented with two half adders and one OR gate. The propagation delay of an XOR gate is twice that of an AND/OR gate. The propagation delay of an AND/OR gate is 1.2 microseconds. A 4-bit ripple-carry binary adder is implemented by using four full adders. The total propagation time of this 4-bit binary adder in microseconds is ________.",
-      "explanation": "Delay of AND/OR = 1.2 $\\mu s$. Delay of XOR = 2.4 $\\mu s$. A half adder (HA) has XOR delay = 2.4 $\\mu s$. A full adder (FA) consists of 2 HAs and 1 OR. The carry path in FA: $C_{out} = A \\cdot B + C_{in} \\cdot (A \\oplus B)$. The critical path for carry in FA is $2.4 + 1.2 = 3.6 \\mu s$. For a 4-bit ripple carry adder, the total delay is $3 \\times (carry\\_delay) + (last\\_\\sum\\_delay)$. Total = $3 \\times 3.6 + 3.6 = 14.4 \\mu s$. The official key is 36, likely assuming different gate delay models.",
+      "explanation": "Let $d_{AND} = d_{OR} = 1.2\\mu s$. Then $d_{XOR} = 2.4\\mu s$. A full adder has a carry path delay of $2 \\times d_{XOR} + d_{OR} = 2(2.4) + 1.2 = 6.0\\mu s$. For a 4-bit ripple carry adder, the total delay is $3 \\times d_{carry} + d_{\\sum} = 3(6.0) + 1.2 = 19.2\\mu s$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
-        "min": 36.0,
-        "max": 36.0
+        "min": 19.2,
+        "max": 19.2
       },
       "gate2027InSyllabus": true
     },
@@ -2858,7 +2833,8 @@
         "(D) 011"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2011_s1_q60.webp"
     },
     {
       "id": "GATE_CS_2011_S1_Q61",
@@ -2889,7 +2865,8 @@
         "(D) 6"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2011_s1_q60.webp"
     },
     {
       "id": "GATE_CS_2010_S1_6",
@@ -2957,7 +2934,8 @@
         "$\\overline{P + Q + R}$"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_9.webp"
     },
     {
       "id": "GATE_CS_2010_S1_31",
@@ -3025,7 +3003,8 @@
         "(D) $11, 10, 00, 01$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_32.webp"
     },
     {
       "id": "GATE_CS_2009_S1_5",
@@ -3195,7 +3174,8 @@
         "\\bar{a}\\cdot\\bar{b} + \\bar{b}\\cdot\\bar{d} + \\bar{a}\\cdot\\bar{d}"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2008_s1_5.webp"
     },
     {
       "id": "GATE_CS_2008_S1_8",
@@ -3637,7 +3617,8 @@
         "$xyz + x'y'z' + xy'z$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2006_s1_35.webp"
     },
     {
       "id": "GATE_CS_2006_S1_36",
@@ -3705,7 +3686,8 @@
         "101"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2006_s1_37.webp"
     },
     {
       "id": "GATE_CS_2006_S1_38",
@@ -3909,7 +3891,8 @@
         "(D) None of $X, Y, Z$ is redundant"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2005_s1_q68.webp"
     },
     {
       "id": "GATE_CS_2005_S1_Q69",
@@ -3943,7 +3926,8 @@
         "(D) It decrements the input number"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2005_s1_q69.webp"
     },
     {
       "id": "GATE_CS_2005_S1_Q70",
@@ -3977,7 +3961,8 @@
         "(D) $A_1 \\, A'_2 \\, A_3 \\, A_4 \\, A'_5$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2005_s1_q70.webp"
     },
     {
       "id": "GATE_CS_2005_S1_Q71",
@@ -4011,7 +3996,8 @@
         "(D) $00 \\rightarrow 11 \\rightarrow 01 \\rightarrow 10$"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2005_s1_q71.webp"
     },
     {
       "id": "GATE_CS_2004_S1_Q23",
@@ -4283,7 +4269,8 @@
         "$(Q_1 \\oplus Q_2)$"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2004_s1_q68.webp"
     },
     {
       "id": "GATE_CS_2003_S1_9",
@@ -4385,7 +4372,8 @@
         "(D) (11, 11)"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_45.webp"
     },
     {
       "id": "GATE_CS_2003_S1_47",
@@ -4419,7 +4407,8 @@
         "(D) 4"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2003_s1_47.webp"
     },
     {
       "id": "GATE_CS_2002_S1_1_12",
@@ -4453,7 +4442,8 @@
         "(d) None of the above"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2002_s1_1_12.webp"
     },
     {
       "id": "GATE_CS_2002_S1_1_15",
@@ -4657,7 +4647,8 @@
         "None of the above"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2002_s1_2_5.webp"
     },
     {
       "id": "GATE_CS_2002_S1_B_7",
@@ -5133,7 +5124,8 @@
         "$(\\bar{C} + \\bar{D})(\\bar{C} + D) + (A + B)$"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1999_s1_1_8.webp"
     },
     {
       "id": "GATE_CS_1999_S1_1_21",
@@ -5205,7 +5197,8 @@
         2,
         3
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1999_s1_2_8.webp"
     },
     {
       "id": "GATE_CS_1999_S1_2_9",
@@ -6025,7 +6018,8 @@
         "$\\overline{A}\\overline{B} + \\overline{B}\\overline{C} + \\overline{C}\\overline{D}$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_1_8.webp"
     },
     {
       "id": "GATE_CS_1994_S1_2_1",
@@ -6195,7 +6189,8 @@
         "$101$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_b_11.webp"
     },
     {
       "id": "GATE_CS_1994_S1_B_12",
@@ -6232,7 +6227,8 @@
         0,
         1
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_b_12.webp"
     },
     {
       "id": "GATE_CS_1993_S1_6_1",
@@ -6266,7 +6262,8 @@
         "NOR"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1993_s1_6_1.webp"
     },
     {
       "id": "GATE_CS_1993_S1_6_2",
@@ -6334,7 +6331,8 @@
         "Mod-2 Counter"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1993_s1_6_3.webp"
     },
     {
       "id": "GATE_CS_1993_S1_B_9",
@@ -6579,7 +6577,8 @@
         "$(a+b)(x+y)$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1991_s1_1_i.webp"
     },
     {
       "id": "GATE_CS_1991_S1_1_iii",

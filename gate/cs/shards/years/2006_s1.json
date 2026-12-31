@@ -1191,7 +1191,8 @@
         "$xyz + x'y'z' + xy'z$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2006_s1_35.webp"
     },
     {
       "id": "GATE_CS_2006_S1_36",
@@ -1259,7 +1260,8 @@
         "101"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2006_s1_37.webp"
     },
     {
       "id": "GATE_CS_2006_S1_38",
@@ -1599,7 +1601,8 @@
         "$(d-f), (a-b), (b-f), (d-e), (d-c)$"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2006_s1_47.webp"
     },
     {
       "id": "GATE_CS_2006_S1_48",

@@ -613,7 +613,8 @@
         "a uni-programmed operating system"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1996_s1_1_18.webp"
     },
     {
       "id": "GATE_CS_1996_S1_1_19",

@@ -411,7 +411,8 @@
         "(d) None of the above"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2002_s1_1_12.webp"
     },
     {
       "id": "GATE_CS_2002_S1_1_13",
@@ -1024,7 +1025,8 @@
         "None of the above"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2002_s1_2_5.webp"
     },
     {
       "id": "GATE_CS_2002_S1_2_6",

@@ -1738,7 +1738,8 @@
         "8 KB"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1998_s1_2_16.webp"
     },
     {
       "id": "GATE_CS_1998_S1_2_17",

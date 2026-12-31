@@ -170,7 +170,8 @@
         "3 2 4 1 6 5"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2007_s1_5.webp"
     },
     {
       "id": "GATE_CS_2007_S1_6",
@@ -886,7 +887,8 @@
         "(D)"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2007_s1_26.webp"
     },
     {
       "id": "GATE_CS_2007_S1_27",
@@ -2521,7 +2523,8 @@
         "(D) $b^* ab^* ab^*$"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2007_s1_74.webp"
     },
     {
       "id": "GATE_CS_2007_S1_75",

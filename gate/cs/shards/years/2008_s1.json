@@ -170,7 +170,8 @@
         "\\bar{a}\\cdot\\bar{b} + \\bar{b}\\cdot\\bar{d} + \\bar{a}\\cdot\\bar{d}"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2008_s1_5.webp"
     },
     {
       "id": "GATE_CS_2008_S1_6",
@@ -646,7 +647,8 @@
         "(D) QMNPOR"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2008_s1_19.webp"
     },
     {
       "id": "GATE_CS_2008_S1_20",
@@ -1534,7 +1536,8 @@
         "(D) all the vertices"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2008_s1_45.webp"
     },
     {
       "id": "GATE_CS_2008_S1_46",
@@ -2796,7 +2799,8 @@
         "5"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2008_s1_82.webp"
     },
     {
       "id": "GATE_CS_2008_S1_83",

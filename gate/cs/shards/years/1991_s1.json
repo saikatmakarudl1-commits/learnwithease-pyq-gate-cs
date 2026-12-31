@@ -34,7 +34,8 @@
         "$(a+b)(x+y)$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1991_s1_1_i.webp"
     },
     {
       "id": "GATE_CS_1991_S1_1_ii",
@@ -265,7 +266,8 @@
         "min": 144.0,
         "max": 144.0
       },
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1991_s1_1_viii.webp"
     },
     {
       "id": "GATE_CS_1991_S1_1_ix",
@@ -299,7 +301,8 @@
         "4, 6, 1, 7, 2, 5, 8, 3"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1991_s1_1_ix.webp"
     },
     {
       "id": "GATE_CS_1991_S1_1_x",
@@ -1600,9 +1603,9 @@
       "shift": "Single Shift",
       "questionNumber": 48,
       "paperQuestionNumber": "B_15",
-      "type": "NAT",
+      "type": "MCQ",
       "marks": 2,
-      "negativeMarks": 0,
+      "negativeMarks": 0.6667,
       "sectionId": "CORE",
       "sectionName": "Computer Science & IT",
       "subjectId": "cs-eng-math",
@@ -1617,11 +1620,14 @@
       "originalFormat": "DESCRIPTIVE",
       "webVerified": false,
       "source": "PYQ",
-      "natRange": {
-        "min": 0.0,
-        "max": 0.0
-      },
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "options": [
+        "$a \\cdot b$",
+        "$a + b$",
+        "$\\frac{a \\cdot b}{2}$",
+        "$a^2 + b^2$"
+      ],
+      "correctIndex": 0
     },
     {
       "id": "GATE_CS_1991_S1_B_16",

@@ -1530,7 +1530,8 @@
         "ExitX: V(R), P(S); EntryY: V(S), P(R)"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2013_s1_39.webp"
     },
     {
       "id": "GATE_CS_2013_S1_Q50",

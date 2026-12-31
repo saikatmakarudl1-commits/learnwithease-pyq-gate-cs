@@ -614,7 +614,8 @@
         "1"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1997_s1_3_3.webp"
     },
     {
       "id": "GATE_CS_1997_S1_3_4",

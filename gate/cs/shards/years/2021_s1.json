@@ -1487,7 +1487,6 @@
       "explanation": "The language $L$ consists of all strings ending in '011'. A DFA for this must track the suffix. Starting from the initial state, a '0' moves to a state representing the suffix '0'. From there, a '1' moves to a state representing '01', and a subsequent '1' moves to an accepting state representing '011'. If a '0' is encountered in the '01' state, it stays in the '0' state. If a '0' is encountered in the '011' state, it goes back to the '0' state. If a '1' is encountered in the '011' state, it must go back to the start state because the suffix '011' is broken. Diagram (A) correctly implements these transitions.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "gate/cs/assets/2021_s1_q48.webp",
       "options": [
         "Diagram A",
         "Diagram B",

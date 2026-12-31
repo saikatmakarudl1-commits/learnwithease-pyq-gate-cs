@@ -1533,7 +1533,8 @@
         2,
         3
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2024_s2_48.webp"
     },
     {
       "id": "GATE_CS_2024_S2_Q49",

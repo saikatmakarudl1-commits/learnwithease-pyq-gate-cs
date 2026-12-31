@@ -613,7 +613,8 @@
         "NOR"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1993_s1_6_1.webp"
     },
     {
       "id": "GATE_CS_1993_S1_6_2",
@@ -681,7 +682,8 @@
         "Mod-2 Counter"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1993_s1_6_3.webp"
     },
     {
       "id": "GATE_CS_1993_S1_6_4",

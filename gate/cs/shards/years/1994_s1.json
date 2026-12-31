@@ -274,7 +274,8 @@
         "$\\overline{A}\\overline{B} + \\overline{B}\\overline{C} + \\overline{C}\\overline{D}$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_1_8.webp"
     },
     {
       "id": "GATE_CS_1994_S1_1_9",
@@ -1155,7 +1156,8 @@
         "(0+1)*"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_2_10.webp"
     },
     {
       "id": "GATE_CS_1994_S1_3_1",
@@ -1185,8 +1187,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1222,8 +1224,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1258,8 +1260,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         0
@@ -1363,8 +1365,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1399,8 +1401,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1469,8 +1471,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         0
@@ -1539,8 +1541,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1609,8 +1611,8 @@
       "options": [
         "True",
         "False",
-        "None of the above",
-        "None of the above"
+        "Cannot be determined from the given data",
+        "Both True and False depending on input"
       ],
       "correctIndices": [
         1
@@ -1882,7 +1884,8 @@
         "$101$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_b_11.webp"
     },
     {
       "id": "GATE_CS_1994_S1_B_12",
@@ -1919,7 +1922,8 @@
         0,
         1
       ],
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_b_12.webp"
     },
     {
       "id": "GATE_CS_1994_S1_B_13",
@@ -2467,7 +2471,8 @@
         "Cannot be determined from the graph."
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/1994_s1_b_28.webp"
     }
   ]
 }

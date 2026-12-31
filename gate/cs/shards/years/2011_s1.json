@@ -838,7 +838,6 @@
       "explanation": "$K_4$ is the complete graph on 4 vertices, which can be drawn in the plane without edge intersections (it is a triangle with an internal vertex connected to all three, or just drawn with edges crossing none if outer/inner). $Q_3$ is the 3-dimensional hypercube graph with 8 vertices and 12 edges, which is bipartite and planar (it can be drawn as a smaller square inside a larger square with corresponding corners connected, having no edge crossings). Thus, both $K_4$ and $Q_3$ are planar.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "gate/cs/assets/2011_s1_q27.webp",
       "options": [
         "(A) $K_4$ is planar while $Q_3$ is not",
         "(B) Both $K_4$ and $Q_3$ are planar",
@@ -1025,7 +1024,6 @@
       "explanation": "Checking the max-heap property (parent $\\ge$ children) for tree (A):\\n- Root 10: children 8, 6 (10 $\\ge$ 8, 10 $\\ge$ 6)\\n- Node 8: children 4, 5 (8 $\\ge$ 4, 8 $\\ge$ 5)\\n- Node 6: child 2 (6 $\\ge$ 2)\\n- Node 5: child 1 (5 $\\ge$ 1)\\nAll parent-child relations satisfy the max-heap property in (A). (B) has 6 with children 1, 2 and another node violating; (C) has 10 with children 5, 6, but node 5 has children 8, 2 (8 > 5 violation); (D) violates at root.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "gate/cs/assets/2011_s1_q33.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1150,7 +1148,6 @@
       "explanation": "Given: $\\downarrow$ has lower precedence than $\\uparrow$. $\\uparrow$ is right-associative, $\\downarrow$ is left-associative. Expression: $7 \\downarrow 3 \\uparrow 4 \\uparrow 3 \\downarrow 2$. \n1. Group by precedence: $7 \\downarrow (3 \\uparrow (4 \\uparrow 3)) \\downarrow 2$. \n2. Apply left-associativity for $\\downarrow$: $(7 \\downarrow (3 \\uparrow (4 \\uparrow 3))) \\downarrow 2$. \nThis structure corresponds to option (A), where the root is the final $\\downarrow$ operator, its left child is the sub-expression $(7 \\downarrow (3 \\uparrow (4 \\uparrow 3)))$, and its right child is 2.",
       "officialKeyVerified": true,
       "source": "PYQ",
-      "diagramPath": "gate/cs/assets/2011_s1_q37.webp",
       "options": [
         "(A)",
         "(B)",
@@ -1877,7 +1874,8 @@
         "(D) 011"
       ],
       "correctIndex": 3,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2011_s1_q60.webp"
     },
     {
       "id": "GATE_CS_2011_S1_Q61",
@@ -1908,7 +1906,8 @@
         "(D) 6"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2011_s1_q60.webp"
     },
     {
       "id": "GATE_CS_2011_S1_Q62",

@@ -307,7 +307,8 @@
         "$\\overline{P + Q + R}$"
       ],
       "correctIndex": 1,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_9.webp"
     },
     {
       "id": "GATE_CS_2010_S1_10",
@@ -717,7 +718,8 @@
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": false,
-      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus",
+      "diagramPath": "gate/cs/assets/2010_s1_21.webp"
     },
     {
       "id": "GATE_CS_2010_S1_22",
@@ -1092,7 +1094,8 @@
         "(D) $11, 10, 00, 01$"
       ],
       "correctIndex": 0,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_32.webp"
     },
     {
       "id": "GATE_CS_2010_S1_33",
@@ -1636,7 +1639,8 @@
         "88 nanoseconds"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_48.webp"
     },
     {
       "id": "GATE_CS_2010_S1_49",
@@ -1806,7 +1810,8 @@
         "40"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_53.webp"
     },
     {
       "id": "GATE_CS_2010_S1_54",
@@ -1840,7 +1845,8 @@
         "1"
       ],
       "correctIndex": 2,
-      "gate2027InSyllabus": true
+      "gate2027InSyllabus": true,
+      "diagramPath": "gate/cs/assets/2010_s1_54.webp"
     },
     {
       "id": "GATE_CS_2010_S1_55",
