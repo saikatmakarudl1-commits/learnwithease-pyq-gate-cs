@@ -30,7 +30,8 @@
         "I will not leave the place until the minister meet me.",
         "I will not leave the place until the minister meets me."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q02",
@@ -60,7 +61,8 @@
         "paradigm",
         "paraffin"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q03",
@@ -90,7 +92,8 @@
         "literal",
         "figurine"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q04",
@@ -120,7 +123,8 @@
         "tagazen",
         "relffer"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q05",
@@ -150,7 +154,8 @@
         "72",
         "96"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q06",
@@ -181,7 +186,8 @@
         "Smooth",
         "Soft"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q07",
@@ -211,7 +217,8 @@
         "Indian currency notes have sufficient space for all the Indian languages.",
         "Linguistic pluralism is strong evidence of India's diversity."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q08",
@@ -241,7 +248,8 @@
         "(i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q09",
@@ -271,7 +279,8 @@
         "$(2x-5)$",
         "$(x+1)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q10",
@@ -301,7 +310,8 @@
         "60.01",
         "92.02"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q11",
@@ -328,7 +338,8 @@
       "natRange": {
         "min": 11.0,
         "max": 11.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q12",
@@ -358,7 +369,8 @@
         "$a_n = 2a_{n-1} + a_{n-2}$",
         "$a_n = 2a_{n-1} + 2a_{n-2}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q13",
@@ -385,7 +397,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q14",
@@ -412,7 +425,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q15",
@@ -439,7 +453,8 @@
       "natRange": {
         "min": 15.0,
         "max": 15.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q16",
@@ -469,7 +484,8 @@
         "$\\bar{x}y + xy$",
         "$xy + \\bar{x}\\bar{y}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q17",
@@ -496,7 +512,8 @@
       "natRange": {
         "min": -11.0,
         "max": -11.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q18",
@@ -523,7 +540,8 @@
       "natRange": {
         "min": 3.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q19",
@@ -550,7 +568,8 @@
       "natRange": {
         "min": 31.0,
         "max": 31.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q20",
@@ -580,7 +599,8 @@
         "The worst case time complexity for both operations will be $\\Omega(n)$",
         "Worst case time complexity for both operations will be $\\Omega(\\log n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q21",
@@ -608,7 +628,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q22",
@@ -638,7 +659,8 @@
         "f(i, *s)",
         "f(i, *p)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q23",
@@ -668,7 +690,8 @@
         "$\\Theta(n^2)$, $\\Theta(n \\log n)$, and $\\Theta(n \\log n)$",
         "$\\Theta(n^2)$, $\\Theta(n \\log n)$, and $\\Theta(n^2)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q24",
@@ -698,7 +721,8 @@
         "Neither P nor Q",
         "Both P and Q"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q25",
@@ -725,7 +749,8 @@
       "natRange": {
         "min": 2016.0,
         "max": 2016.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q26",
@@ -755,7 +780,8 @@
         "$\\{a^n | n \\ge 0\\} \\cup \\{b^n | n \\ge 0\\} \\cup \\{a^n b^n | n \\ge 0\\}$",
         "$\\{a, b\\}^*$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q27",
@@ -785,7 +811,8 @@
         "III and IV only",
         "II and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q28",
@@ -815,7 +842,8 @@
         "$(0+1)^*00(0+1)^* + (0+1)^*11(0+1)^*$",
         "$00(0+1)^*11 + 11(0+1)^*00$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q29",
@@ -842,7 +870,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q30",
@@ -872,7 +901,8 @@
         "Uniform random",
         "Highest priority first with priority proportional to CPU burst length"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q31",
@@ -902,7 +932,8 @@
         "VWXY",
         "VWXYZ"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q32",
@@ -932,7 +963,8 @@
         "Isolation",
         "Deadlock-freedom"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q33",
@@ -962,7 +994,8 @@
         "3NF",
         "BCNF"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q34",
@@ -992,7 +1025,9 @@
         "DHCP",
         "RARP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2016_S1_Q35",
@@ -1022,7 +1057,9 @@
         "(ii) and (iv) only",
         "(iv) only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2016_S1_Q36",
@@ -1049,7 +1086,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q37",
@@ -1076,7 +1114,8 @@
       "natRange": {
         "min": 197.9,
         "max": 198.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q38",
@@ -1103,7 +1142,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q39",
@@ -1130,7 +1170,8 @@
       "natRange": {
         "min": 0.33,
         "max": 0.34
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q40",
@@ -1161,7 +1202,8 @@
         "$PQ + \\bar{P}\\bar{Q}R$",
         "$\\bar{Q}\\bar{R} + PQR$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q41",
@@ -1188,7 +1230,8 @@
       "natRange": {
         "min": 456.0,
         "max": 456.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q42",
@@ -1215,7 +1258,8 @@
       "natRange": {
         "min": 33.0,
         "max": 34.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q43",
@@ -1245,7 +1289,8 @@
         "$\\Theta(\\sqrt{n})$",
         "$\\Theta(n)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q44",
@@ -1275,7 +1320,8 @@
         "$b > (a + 1)$",
         "$b != a$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q45",
@@ -1305,7 +1351,8 @@
         "3 1 2 2 1 3 4",
         "3 1 2 1 1 2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q46",
@@ -1335,7 +1382,8 @@
         "4, 2",
         "4, 4"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q47",
@@ -1365,7 +1413,8 @@
         "$O(2^d)$ but not $O(d)$",
         "$O(d 2^d)$ but not $O(2^d)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q48",
@@ -1393,7 +1442,8 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q49",
@@ -1420,7 +1470,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q50",
@@ -1450,7 +1501,8 @@
         "both I and II",
         "neither I nor II"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q51",
@@ -1478,7 +1530,8 @@
       "natRange": {
         "min": 256.0,
         "max": 256.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q52",
@@ -1508,7 +1561,8 @@
         "$\\{a^m b^n | m \\ge 0 \\text{ or } n > 0\\}$ and $\\{a^m b^n | m > 0 \\text{ and } n > 0\\}$",
         "$\\{a^m b^n | m \\ge 0 \\text{ and } n > 0\\}$ and $\\{a^m b^n | m > 0 \\text{ or } n > 0\\}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q53",
@@ -1539,7 +1593,8 @@
         "$L$ is not accepted by any Turing machine that halts on every input",
         "$L = \\{a^n \\mid n \\ge 0\\} \\cup \\{a^n b^n \\mid n \\ge 0\\}$ and is deterministic context-free"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q54",
@@ -1569,7 +1624,8 @@
         "$W$ is not recursively enumerable and $Z$ is recursive.",
         "$W$ is not recursively enumerable and $Z$ is not recursive."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q55",
@@ -1596,7 +1652,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q56",
@@ -1626,7 +1683,9 @@
         "2 3 1",
         "syntax error"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2016_S1_Q57",
@@ -1653,7 +1712,8 @@
       "natRange": {
         "min": 384.0,
         "max": 384.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q58",
@@ -1680,7 +1740,8 @@
       "natRange": {
         "min": 346.0,
         "max": 346.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q59",
@@ -1707,7 +1768,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q60",
@@ -1737,7 +1799,8 @@
         "The progress condition is satisfied",
         "It cannot cause a deadlock"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q61",
@@ -1767,7 +1830,8 @@
         "guarantee serializability but not deadlock-freedom",
         "guarantee deadlock-freedom but not serializability"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q62",
@@ -1797,7 +1861,9 @@
         "{m, K_A^-(H(m))}",
         "{m, K_A^+(m)}"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2016_S1_Q63",
@@ -1824,7 +1890,8 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q64",
@@ -1851,7 +1918,8 @@
       "natRange": {
         "min": 1.1,
         "max": 1.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q65",
@@ -1878,7 +1946,8 @@
       "natRange": {
         "min": 2500.0,
         "max": 2500.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

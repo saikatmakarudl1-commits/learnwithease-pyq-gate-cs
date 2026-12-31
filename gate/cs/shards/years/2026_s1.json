@@ -30,7 +30,8 @@
         "arsonist",
         "anarchist"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q02",
@@ -60,7 +61,8 @@
         "A grid of dimension $2 \\times 6$",
         "A grid of dimension $4 \\times 4$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q03",
@@ -90,7 +92,8 @@
         "63",
         "32"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q04",
@@ -120,7 +123,8 @@
         "20",
         "25"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q05",
@@ -150,7 +154,8 @@
         "If all students are standing, then the teacher is in the room.",
         "When the teacher is in the room, all students are standing."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q06",
@@ -180,7 +185,8 @@
         "P is True and Q is False",
         "P is True and Q is True"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q07",
@@ -211,7 +217,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q08",
@@ -242,7 +249,8 @@
         "$-H_{10}(S) + H_{20}(S)$",
         "$H_{15}(S) - H_{20}(S)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q09",
@@ -272,7 +280,8 @@
         "Fifth",
         "Sixth"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q10",
@@ -302,7 +311,8 @@
         "7/18",
         "5/6"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q11",
@@ -332,7 +342,8 @@
         "1/2",
         "2/3"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q12",
@@ -362,7 +373,8 @@
         "1023",
         "255"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q13",
@@ -392,7 +404,8 @@
         "1",
         "n + 1"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q14",
@@ -423,7 +436,8 @@
         "P-1, Q-4, R-3, S-2",
         "P-2, Q-3, R-1, S-4"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q15",
@@ -453,7 +467,8 @@
         "ADD R0, X, Y\nSTORE Z, R0",
         "LOAD R0, X\nLOAD R1, Y\nADD R2, R0, R1\nSTORE Z, R2"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q16",
@@ -483,7 +498,8 @@
         "Write-after-read",
         "Write-after-write"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q17",
@@ -513,7 +529,8 @@
         "$T_1(n) = \\Theta(n^{\\log_4 5})$",
         "$T_1(n) = \\Theta(n^{\\log_4 5} \\log_2 n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q18",
@@ -543,7 +560,8 @@
         "The TCP connection is half-duplex",
         "The client and server can initiate closing of the connection at the same time"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q19",
@@ -577,7 +595,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q20",
@@ -610,7 +629,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q21",
@@ -643,7 +663,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q22",
@@ -664,7 +685,7 @@
       "topicName": "Computer Arithmetic",
       "difficulty": "medium",
       "question": "Consider the 8-bit signed integers $X$, $Y$ and $Z$ represented using the sign-magnitude form. The binary representations of $X$ and $Y$ are as follows:\\n\\n$$X: 10110100 \\quad Y: 01001100$$\\n\\nWhich of the following operations to compute $Z$ result(s) in an arithmetic overflow?",
-      "explanation": "In 8-bit sign-magnitude representation, the MSB is the sign bit ($0$ for positive, $1$ for negative) and the remaining 7 bits represent the magnitude. \n- $X = 10110100_2 \\implies \text{sign} = 1, \text{magnitude} = 0110100_2 = 52_{10} \\implies X = -52$.\n- $Y = 01001100_2 \\implies \text{sign} = 0, \text{magnitude} = 1001100_2 = 76_{10} \\implies Y = +76$.\n\nThe range of 8-bit sign-magnitude integers is $[-127, +127]$.\n- (A) $Z = X + Y = -52 + 76 = +24$ (Valid, no overflow).\n- (B) $Z = X - Y = -52 - 76 = -128$, which is outside $[-127, +127]$ (Arithmetic overflow occurs).\n- (C) $Z = -X + Y = -(-52) + 76 = 52 + 76 = +128$, which is outside $[-127, +127]$ (Arithmetic overflow occurs).\n- (D) $Z = -X - Y = 52 - 76 = -24$ (Valid, no overflow).",
+      "explanation": "In 8-bit sign-magnitude representation, the MSB is the sign bit ($0$ for positive, $1$ for negative) and the remaining 7 bits represent the magnitude. \n- $X = 10110100_2 \\implies \\text{sign} = 1, \\text{magnitude} = 0110100_2 = 52_{10} \\implies X = -52$.\n- $Y = 01001100_2 \\implies \\text{sign} = 0, \\text{magnitude} = 1001100_2 = 76_{10} \\implies Y = +76$.\n\nThe range of 8-bit sign-magnitude integers is $[-127, +127]$.\n- (A) $Z = X + Y = -52 + 76 = +24$ (Valid, no overflow).\n- (B) $Z = X - Y = -52 - 76 = -128$, which is outside $[-127, +127]$ (Arithmetic overflow occurs).\n- (C) $Z = -X + Y = -(-52) + 76 = 52 + 76 = +128$, which is outside $[-127, +127]$ (Arithmetic overflow occurs).\n- (D) $Z = -X - Y = 52 - 76 = -24$ (Valid, no overflow).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -676,7 +697,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q23",
@@ -709,7 +731,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q24",
@@ -741,7 +764,8 @@
       ],
       "correctIndices": [
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q25",
@@ -775,7 +799,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q26",
@@ -808,7 +833,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q27",
@@ -840,7 +866,8 @@
       ],
       "correctIndices": [
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q28",
@@ -872,7 +899,8 @@
       ],
       "correctIndices": [
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q29",
@@ -905,7 +933,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q30",
@@ -938,7 +967,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q31",
@@ -972,7 +1002,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q32",
@@ -999,7 +1030,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q33",
@@ -1026,7 +1058,8 @@
       "natRange": {
         "min": 11.0,
         "max": 11.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q34",
@@ -1053,7 +1086,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q35",
@@ -1080,7 +1114,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q36",
@@ -1110,7 +1145,8 @@
         "35E80000",
         "35EC0000"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q37",
@@ -1141,7 +1177,8 @@
         "$D_1 = \\bar{P} \\bar{Q_1} + \\bar{P} Q_0 + Q_1 Q_0 \\quad D_0 = \\bar{P} Q_0 + \\bar{P} Q_1 + Q_1 \\bar{Q_0}$",
         "$D_1 = P \\bar{Q_1} + \\bar{P} Q_0 + Q_1 Q_0 \\quad D_0 = \\bar{P} \\bar{Q_0} + \\bar{P} Q_1 + Q_1 \\bar{Q_0}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q38",
@@ -1171,7 +1208,8 @@
         "$N = M + K$",
         "$N = M - K$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q39",
@@ -1201,7 +1239,8 @@
         "E1: head == NULL\nE2: 1 + getListSize(head->next)",
         "E1: head->next == NULL\nE2: 1 + getListSize(head)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q40",
@@ -1231,7 +1270,8 @@
         "10",
         "5"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q41",
@@ -1261,7 +1301,8 @@
         "Both S1 and S2 are true",
         "Neither S1 nor S2 is true"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q42",
@@ -1292,7 +1333,8 @@
         "B4: { g * k, b + i }\nB5: { }",
         "B4: { g * k }\nB5: { }"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q43",
@@ -1322,7 +1364,8 @@
         "$\\Pi_P(R \\bowtie_{R.P=S.Y} S)$",
         "$\\Pi_P(S \\bowtie_{S.Y=R.Q} R)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q44",
@@ -1352,7 +1395,8 @@
         "$11 \\le t < 12$",
         "$12 \\le t < 13$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q45",
@@ -1382,7 +1426,8 @@
         "20",
         "11"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q46",
@@ -1416,7 +1461,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q47",
@@ -1448,7 +1494,8 @@
       ],
       "correctIndices": [
         0
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q48",
@@ -1481,7 +1528,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q49",
@@ -1514,7 +1562,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q50",
@@ -1548,7 +1597,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q51",
@@ -1580,7 +1630,8 @@
       ],
       "correctIndices": [
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q52",
@@ -1613,7 +1664,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q53",
@@ -1633,7 +1685,7 @@
       "topicSlug": "syntax-directed-translation",
       "topicName": "Compiler Design",
       "difficulty": "medium",
-      "question": "Consider the following two syntax-directed definitions SDD1 and SDD2 for type declarations.\n\n| SDD1 | SDD2 |\n| :--- | :--- |\n| Grammar (G1) | Semantic Rules | Grammar (G2) | Semantic Rules |\n| $D \\to T V$ | $D.type = T.type; V.type = T.type$ | $D \\to D_1 id$ | $D.type = D_1.type; put(id.entry, D_1.type)$ |\n| $T \\to int$ | $T.type = int$ | $D \\to T id$ | $D.type = T.type; put(id.entry, T.type)$ |\n| $T \\to float$ | $T.type = float$ | $T \\to int$ | $T.type = int$ |\n| $V \\to V_1 id$ | $V_1.type = V.type; put(id.entry, V.type)$ | $T \\to float$ | $T.type = float$ |\n| $V \\to id$ | $put(id.entry, V.type)$ | | |\n\n$D$ is the start symbol, and $int, float$ and $id$ are the three terminals. The non-terminal $V_1$ is the same as $V$ and the non-terminal $D_1$ is the same as $D$. Here, the subscript is used to differentiate the grammar symbols on the two sides of a production. The function $put$ updates the symbol table with the type information for an identifier.\n\nLet P and Q be the languages specified by grammars G1 and G2, respectively.\n\nWhich of the following statements is/are true?",
+      "question": "Consider the following two syntax-directed definitions SDD1 and SDD2 for type declarations.\n\n| SDD1 | SDD2 |\n| :--- | :--- |\n| Grammar (G1) | Semantic Rules | Grammar (G2) | Semantic Rules |\n| $D \\to T V$ | $D.type = T.type; V.type = T.type$ | $D \\to D_1 id$ | $D.type = D_1.type; put(id.entry, D_1.type)$ |\n| $T \\to \\int$ | $T.type = \\int$ | $D \\to T id$ | $D.type = T.type; put(id.entry, T.type)$ |\n| $T \\to float$ | $T.type = float$ | $T \\to \\int$ | $T.type = \\int$ |\n| $V \\to V_1 id$ | $V_1.type = V.type; put(id.entry, V.type)$ | $T \\to float$ | $T.type = float$ |\n| $V \\to id$ | $put(id.entry, V.type)$ | | |\n\n$D$ is the start symbol, and $\\int, float$ and $id$ are the three terminals. The non-terminal $V_1$ is the same as $V$ and the non-terminal $D_1$ is the same as $D$. Here, the subscript is used to differentiate the grammar symbols on the two sides of a production. The function $put$ updates the symbol table with the type information for an identifier.\n\nLet P and Q be the languages specified by grammars G1 and G2, respectively.\n\nWhich of the following statements is/are true?",
       "explanation": "Both grammars generate the same language (a type followed by one or more identifiers). SDD2 uses only synthesized attributes (the type is passed up from T to D, then down/across via the rule), making it S-attributed. SDD1 uses inherited attributes to pass the type from T to V, making it L-attributed. Both correctly populate the symbol table with the same type information for the identifiers.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1648,7 +1700,8 @@
         0,
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q54",
@@ -1681,7 +1734,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q55",
@@ -1714,7 +1768,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q56",
@@ -1748,7 +1803,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q57",
@@ -1775,7 +1831,8 @@
       "natRange": {
         "min": 34.0,
         "max": 34.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q58",
@@ -1802,7 +1859,8 @@
       "natRange": {
         "min": 4.24,
         "max": 4.26
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q59",
@@ -1829,7 +1887,8 @@
       "natRange": {
         "min": 77.3,
         "max": 77.3
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q60",
@@ -1857,7 +1916,8 @@
       "natRange": {
         "min": 95.0,
         "max": 95.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q61",
@@ -1884,7 +1944,8 @@
       "natRange": {
         "min": 65536.0,
         "max": 65536.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q62",
@@ -1911,7 +1972,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q63",
@@ -1938,7 +2000,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q64",
@@ -1965,7 +2028,8 @@
       "natRange": {
         "min": 9.5,
         "max": 9.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q65",
@@ -1992,7 +2056,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

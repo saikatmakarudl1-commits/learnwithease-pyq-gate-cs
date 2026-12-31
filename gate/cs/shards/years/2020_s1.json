@@ -30,7 +30,8 @@
         "for, in",
         "within, for"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q02",
@@ -60,7 +61,8 @@
         "desirable",
         "praiseworthy"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q03",
@@ -90,7 +92,8 @@
         "Flew",
         "Flighter"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q04",
@@ -120,7 +123,8 @@
         "Billions of people are responsible for man-made emissions.",
         "Billions of people are affected by melting glaciers."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q05",
@@ -151,7 +155,8 @@
         "1-b-2",
         "1-f-e-2"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q06",
@@ -181,7 +186,8 @@
         "GST does not have a component specific to UT.",
         "GST is imposed at the point of usage of goods and services."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q07",
@@ -211,7 +217,8 @@
         "$90$",
         "$110$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q08",
@@ -242,7 +249,8 @@
         "$\\pi \\left[ (b^2 - a^2) + \\frac{n}{4}(b - a)^2 \\right]$",
         "$\\pi \\left[ (b^2 - a^2) + n(b - a)^2 \\right]$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q09",
@@ -272,7 +280,8 @@
         "$120^\\circ$",
         "$180^\\circ$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q10",
@@ -303,7 +312,8 @@
         "20 % profit",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q11",
@@ -333,7 +343,8 @@
         "II and III only",
         "I and III only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q12",
@@ -363,7 +374,8 @@
         "$\\Theta(\\log_b \\log_a n)$",
         "$\\Theta(\\log_2 \\log_2 n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q13",
@@ -393,7 +405,8 @@
         "I and III only",
         "III only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q14",
@@ -424,7 +437,8 @@
         "3, 5, 2, 1, 4",
         "3, 5, 1, 2, 4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q15",
@@ -454,7 +468,8 @@
         "20, 19, 18, 16, 15, 12, 11, 10",
         "19, 16, 18, 20, 11, 12, 10, 15"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q16",
@@ -484,7 +499,8 @@
         "$\\Theta(n^2 \\log n)$",
         "$\\Theta(n^3)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q17",
@@ -514,7 +530,8 @@
         "$10^*(0^*10^*10^*)^*$",
         "$(0^*10^*10^*)^*10^*$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q18",
@@ -544,7 +561,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q19",
@@ -574,7 +592,8 @@
         "II only",
         "None of I, II, and III"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q20",
@@ -604,7 +623,8 @@
         "I and III only",
         "III only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q21",
@@ -634,7 +654,8 @@
         "The hole created by best fit is never larger than the hole created by first fit.",
         "The hole created by next fit is never larger than the hole created by best fit."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q22",
@@ -664,7 +685,8 @@
         "I, II, and IV only",
         "I, III, and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q23",
@@ -695,7 +717,8 @@
         "0",
         "6"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q24",
@@ -725,7 +748,8 @@
         "Ovals with double/bold border",
         "Ovals that contain underlined identifiers"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q25",
@@ -755,7 +779,8 @@
         "II and III only",
         "II only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q26",
@@ -785,7 +810,8 @@
         "$\\Theta(n^2)$",
         "$\\Theta(1)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q27",
@@ -812,7 +838,8 @@
       "natRange": {
         "min": 0.125,
         "max": 0.125
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q28",
@@ -839,7 +866,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q29",
@@ -866,7 +894,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q30",
@@ -893,7 +922,8 @@
       "natRange": {
         "min": 1034.0,
         "max": 1034.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q31",
@@ -920,7 +950,8 @@
       "natRange": {
         "min": 13.5,
         "max": 13.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q32",
@@ -947,7 +978,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q33",
@@ -974,7 +1006,9 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2020_S1_Q34",
@@ -1001,7 +1035,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q35",
@@ -1028,7 +1063,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q36",
@@ -1058,7 +1094,8 @@
         "L2 and L3 only",
         "L2, L3, and L4 only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q37",
@@ -1088,7 +1125,8 @@
         "II and III only",
         "III and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q38",
@@ -1119,7 +1157,8 @@
         "z = sum(2, 4, 5, 6, 7)",
         "z = sum(2, 3, 5)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q39",
@@ -1149,7 +1188,8 @@
         "0x83400000",
         "0xC8500000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q40",
@@ -1179,7 +1219,8 @@
         "A3 and A4 are mapped to the same cache set.",
         "A1 and A3 are mapped to the same cache set."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q41",
@@ -1209,7 +1250,8 @@
         "Theta(|E| log |V|)",
         "Theta(|V|)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q42",
@@ -1239,7 +1281,8 @@
         "Neither L1 nor L2 is context-free.",
         "L1 is context-free but L2 is not context-free."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q43",
@@ -1269,7 +1312,8 @@
         "Only Rule 2 is L-attributed.",
         "Neither Rule 1 nor Rule 2 is L-attributed."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q44",
@@ -1299,7 +1343,8 @@
         "It ensures that all processes execute CODE SECTION P mutually exclusively.",
         "It ensures that at most n-1 processes are in CODE SECTION P at any time."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q45",
@@ -1329,7 +1374,8 @@
         "Option C",
         "Option D"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q46",
@@ -1359,7 +1405,8 @@
         "$R$ has a nontrivial functional dependency $X \\to A$, where $X$ is not a superkey and $A$ is a non-prime attribute and $X$ is a proper subset of some key.",
         "A cell in $R$ holds a set instead of an atomic value."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q47",
@@ -1390,7 +1437,8 @@
         "Schedule C (as shown in image)",
         "Schedule D (as shown in image)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q48",
@@ -1420,7 +1468,8 @@
         "III and IV only",
         "I and IV only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q49",
@@ -1450,7 +1499,8 @@
         "C",
         "D"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q50",
@@ -1480,7 +1530,8 @@
         "if and only if $\\forall u \\in V, f(u)$ is negative",
         "if and only if $f(u)$ is the distance from $s$ to $u$ in the graph obtained by adding a new vertex $s$ to $G$ and edges of zero weight from $s$ to every vertex of $G$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q51",
@@ -1510,7 +1561,8 @@
         "$\\Theta(k \\log n)$",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q52",
@@ -1537,7 +1589,8 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q53",
@@ -1564,7 +1617,8 @@
       "natRange": {
         "min": 2.15,
         "max": 2.18
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q54",
@@ -1591,7 +1645,8 @@
       "natRange": {
         "min": 14.0,
         "max": 14.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q55",
@@ -1618,7 +1673,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q56",
@@ -1645,7 +1701,8 @@
       "natRange": {
         "min": 55.0,
         "max": 55.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q57",
@@ -1672,7 +1729,8 @@
       "natRange": {
         "min": 511.0,
         "max": 511.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q58",
@@ -1699,7 +1757,8 @@
       "natRange": {
         "min": 81.0,
         "max": 81.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q59",
@@ -1726,7 +1785,8 @@
       "natRange": {
         "min": 99.0,
         "max": 99.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q60",
@@ -1754,7 +1814,8 @@
       "natRange": {
         "min": 5.25,
         "max": 5.25
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q61",
@@ -1781,7 +1842,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q62",
@@ -1808,7 +1870,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q63",
@@ -1835,7 +1898,8 @@
       "natRange": {
         "min": 154.5,
         "max": 155.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q64",
@@ -1862,7 +1926,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q65",
@@ -1889,7 +1954,8 @@
       "natRange": {
         "min": 44.0,
         "max": 44.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

@@ -30,7 +30,8 @@
         "India does not follow any colonial practices",
         "India has helped other countries gain freedom"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q02",
@@ -60,7 +61,8 @@
         "did you say that",
         "had you said"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q03",
@@ -90,7 +92,8 @@
         "1:Q, 2:R, 3:S, 4:P",
         "1:S, 2:P, 3:R, 4:Q"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q04",
@@ -120,7 +123,8 @@
         "110",
         "120"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q05",
@@ -150,7 +154,8 @@
         "4.000",
         "4.444"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q06",
@@ -180,7 +185,8 @@
         "Koenigsberg was renamed Kaliningrad, as that was its original Russian name",
         "Poland and Lithuania are on the route from Kaliningrad to the rest of Russia"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q07",
@@ -210,7 +216,8 @@
         "Many more cases of dengue are being diagnosed this year since the introduction of a new and effective diagnostic test",
         "The number of people with malarial fever (also contracted from mosquito bites) has increased this year"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q08",
@@ -240,7 +247,8 @@
         "4, 52",
         "14, 52"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q09",
@@ -268,7 +276,8 @@
       "natRange": {
         "min": 140.0,
         "max": 140.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q10",
@@ -298,7 +307,8 @@
         "6: 38 a.m.",
         "6: 45 a.m."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q11",
@@ -325,7 +335,8 @@
       "natRange": {
         "min": 11.85,
         "max": 11.95
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q12",
@@ -352,7 +363,8 @@
       "natRange": {
         "min": 3.8,
         "max": 3.9
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q13",
@@ -379,7 +391,8 @@
       "natRange": {
         "min": 36.0,
         "max": 36.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q14",
@@ -406,7 +419,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q15",
@@ -436,7 +450,8 @@
         "$f(0) + f(4) > 0$",
         "$f(0) + f(4) < 0$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q16",
@@ -466,7 +481,8 @@
         "$2^n$",
         "$2^{2^{n-1}}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q17",
@@ -496,7 +512,8 @@
         "$k$-bit ring counter.",
         "$k$-bit Johnson counter."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q18",
@@ -523,7 +540,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q19",
@@ -550,7 +568,8 @@
       "natRange": {
         "min": 20.0,
         "max": 20.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q20",
@@ -577,7 +596,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q21",
@@ -607,7 +627,8 @@
         "p = n * (n-1) / 3 * (n-2) / 2;",
         "p = n * (n-1) * (n-2) / 6.0;"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q22",
@@ -637,7 +658,8 @@
         "10, 8, 7, 1, 2, 3, 5",
         "10, 8, 7, 5, 3, 2, 1"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q23",
@@ -667,7 +689,8 @@
         "$\\Theta(n^2)$",
         "$\\Theta(\\log n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q24",
@@ -697,7 +720,8 @@
         "the shortest paths from W to only those nodes that are leaves of T.",
         "the longest path in the graph."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q25",
@@ -727,7 +751,8 @@
         "Both (I) and (II)",
         "Neither (I) nor (II)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q26",
@@ -757,7 +782,8 @@
         "If $A \\le_m B$ and B is recursively enumerable then A is recursively enumerable.",
         "If $A \\le_m B$ and B is not recursively enumerable then A is not recursively enumerable."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q27",
@@ -787,7 +813,8 @@
         "(C) Both $+$ and $*$ are right associative",
         "(D) Both $+$ and $*$ are left associative"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q28",
@@ -817,7 +844,8 @@
         "(C) Symbol table management",
         "(D) Inline expansion"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q29",
@@ -847,7 +875,8 @@
         "(C) Prototyping is a method of requirements validation.",
         "(D) Requirements review is carried out to find the errors in system design."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q30",
@@ -874,7 +903,8 @@
       "natRange": {
         "min": 99.55,
         "max": 99.65
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q31",
@@ -901,7 +931,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q32",
@@ -929,7 +960,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q33",
@@ -959,7 +991,8 @@
         "(C) Both RIP and OSPF use link state routing",
         "(D) Both RIP and OSPF use distance vector routing"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q34",
@@ -989,7 +1022,8 @@
         "(C) listen",
         "(D) accept"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q35",
@@ -1017,7 +1051,8 @@
       "natRange": {
         "min": 26.0,
         "max": 26.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q36",
@@ -1048,7 +1083,8 @@
         "(C) T2 = T3, T3 < T1",
         "(D) T1 = T3, T3 > T2"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q37",
@@ -1078,7 +1114,8 @@
         "(C) Only I2 and I3",
         "(D) Only I3 and I4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q38",
@@ -1108,7 +1145,9 @@
         "A single HTTP request from $Q$ to $S$ is sufficient, and a single TCP connection between $Q$ and $S$ is necessary for this",
         "A single HTTP request from $Q$ to $S$ is sufficient, and this is possible without any TCP connection between $Q$ and $S$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S2_Q39",
@@ -1139,7 +1178,8 @@
         "$S$ is both conflict-serializable and recoverable",
         "$S$ is neither conflict-serializable nor is it recoverable"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q40",
@@ -1169,7 +1209,8 @@
         "join selection factor between $r(R)$ and $s(S)$ is more than 0.5.",
         "join selection factor between $r(R)$ and $s(S)$ is less than 0.5."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q41",
@@ -1199,7 +1240,8 @@
         "Deadlock occurs if the consumer succeeds in acquiring semaphore $s$ when the buffer is empty.",
         "The starting value for the semaphore $n$ must be 1 and not 0 for deadlock-free operation."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q42",
@@ -1227,7 +1269,8 @@
       "natRange": {
         "min": 1000.0,
         "max": 1000.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q43",
@@ -1257,7 +1300,8 @@
         "Last-in-first-out",
         "Most-recently-used"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q44",
@@ -1287,7 +1331,8 @@
         "X is declared as \"char X[4] [32] [8]\".",
         "X is declared as \"char X[32] [16] [2]\"."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q45",
@@ -1317,7 +1362,8 @@
         "undecidable and not recursively enumerable",
         "decidable but not recursively enumerable"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q46",
@@ -1347,7 +1393,8 @@
         "Both $L_1$ and $L_2$ are regular",
         "Neither $L_1$ nor $L_2$ are regular"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q47",
@@ -1374,7 +1421,8 @@
       "natRange": {
         "min": 34.0,
         "max": 34.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q48",
@@ -1401,7 +1449,8 @@
       "natRange": {
         "min": 358.0,
         "max": 358.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q49",
@@ -1429,7 +1478,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q50",
@@ -1456,7 +1506,8 @@
       "natRange": {
         "min": 1.72,
         "max": 1.74
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q51",
@@ -1486,7 +1537,8 @@
         "A queue can be implemented where ENQUEUE takes a sequence of three instructions and DEQUEUE takes a single instruction.",
         "A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction each."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q52",
@@ -1516,7 +1568,8 @@
         "The function returns 0 when j = 50.",
         "The function will exhaust the runtime stack or run into an infinite loop when j = 50."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q53",
@@ -1546,7 +1599,8 @@
         "A smaller block size implies a larger cache tag and hence lower cache hit time",
         "A smaller block size incurs a lower cache miss penalty"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q54",
@@ -1576,7 +1630,8 @@
         "Width of way selection multiplexor",
         "Width of processor to main memory data bus"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q55",
@@ -1606,7 +1661,8 @@
         "41640000H",
         "C16C0000H"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q56",
@@ -1636,7 +1692,9 @@
         "(C) Both I and II",
         "(D) Neither I nor II"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S2_Q57",
@@ -1664,7 +1722,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q58",
@@ -1691,7 +1750,8 @@
       "natRange": {
         "min": 0.259,
         "max": 0.261
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q59",
@@ -1718,7 +1778,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q60",
@@ -1748,7 +1809,8 @@
         "(C) S2 is true and S1 is false",
         "(D) Neither S1 nor S2 are true"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q61",
@@ -1775,7 +1837,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q62",
@@ -1803,7 +1866,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q63",
@@ -1833,7 +1897,8 @@
         "(C) $(a \\land b \\land c) \\to (c \\lor a)$",
         "(D) $a \\to (b \\to a)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q64",
@@ -1863,7 +1928,8 @@
         "(C) select R.* from R,(select distinct a from S) as S1 where R.a=S1.a",
         "(D) select R.* from R,S where R.a=S.a and is unique R"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q65",
@@ -1890,7 +1956,8 @@
       "natRange": {
         "min": 10000.0,
         "max": 10000.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

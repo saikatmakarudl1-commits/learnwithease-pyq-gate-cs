@@ -30,7 +30,8 @@
         "plunder, loot",
         "yielding, resistant"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q02",
@@ -60,7 +61,8 @@
         "as enough bright",
         "bright as enough"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q03",
@@ -90,7 +92,8 @@
         "X",
         "Y"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q04",
@@ -120,7 +123,8 @@
         "18",
         "19"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q05",
@@ -150,7 +154,8 @@
         "1/4",
         "4/15"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q06",
@@ -180,7 +185,8 @@
         "urgent",
         "political"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q07",
@@ -210,7 +216,8 @@
         "The box labelled 'Oranges'",
         "Cannot be determined"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q08",
@@ -240,7 +247,8 @@
         "92 digits",
         "93 digits"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q09",
@@ -270,7 +278,8 @@
         "2",
         "3"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q10",
@@ -301,7 +310,8 @@
         "R",
         "S"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q11",
@@ -331,7 +341,8 @@
         "571247",
         "136251"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q12",
@@ -362,7 +373,8 @@
         "P -> (ii), Q -> (iv), R -> (iii), S -> (i)",
         "P -> (iii), Q -> (iv), R -> (i), S -> (ii)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q13",
@@ -393,7 +405,8 @@
         "P -> (iii), Q -> (iv), R -> (ii), S -> (i)",
         "P -> (iv), Q -> (iii), R -> (ii), S -> (i)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q14",
@@ -423,7 +436,8 @@
         "II and IV only",
         "I only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q15",
@@ -454,7 +468,8 @@
         "P -> (iii), Q -> (iv), R -> (i), S -> (ii)",
         "P -> (i), Q -> (iv), R -> (ii), S -> (iii)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q16",
@@ -484,7 +499,8 @@
         "III only",
         "II and III only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q17",
@@ -514,7 +530,8 @@
         "IV only",
         "III and IV only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q18",
@@ -544,7 +561,9 @@
         "III only",
         "II and III only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2017_S2_Q19",
@@ -574,7 +593,9 @@
         "I, II and IV only",
         "II, III and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2017_S2_Q20",
@@ -604,7 +625,8 @@
         "4/pi and 0",
         "4/pi and 16/pi"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q21",
@@ -634,7 +656,8 @@
         "(not p and r) or ((p and q) -> not r)",
         "(not p and r) or (r -> (p and q))"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q22",
@@ -664,7 +687,8 @@
         "2.27 * 10^-1",
         "2.27 * 10^1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q23",
@@ -694,7 +718,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q24",
@@ -724,7 +749,8 @@
         "1,0",
         "1,1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q25",
@@ -755,7 +781,8 @@
         "QMNROP",
         "POQNMR"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q26",
@@ -785,7 +812,8 @@
         "$\\{a^m b^n \\mid m > n, n \\ge 0\\}$",
         "$\\{a^m b^n \\mid m > n, n > 0\\}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q27",
@@ -815,7 +843,8 @@
         "Relationship R is many-to-one and the participation of A in R is total.",
         "Relationship R is many-to-one and the participation of A in R is partial."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q28",
@@ -845,7 +874,9 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2017_S2_Q29",
@@ -873,7 +904,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q30",
@@ -900,7 +932,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q31",
@@ -928,7 +961,8 @@
       "natRange": {
         "min": -0.01,
         "max": 0.01
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q32",
@@ -955,7 +989,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q33",
@@ -982,7 +1017,8 @@
       "natRange": {
         "min": 16.0,
         "max": 16.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q34",
@@ -1009,7 +1045,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q35",
@@ -1036,7 +1073,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q36",
@@ -1066,7 +1104,8 @@
         "$\\frac{7}{8}$",
         "$\\frac{11}{12}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q37",
@@ -1096,7 +1135,8 @@
         "$(w\\overline{x}(y + x\\overline{z}) + \\overline{w}\\overline{x})y = x\\overline{y}$",
         "$(w + y)(wxy + wyz) = wxy + wyz$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q38",
@@ -1126,7 +1166,8 @@
         "$f = (w + z)(\\overline{x} + z)$",
         "$f = (w + \\overline{z})(\\overline{x} + z)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q39",
@@ -1156,7 +1197,8 @@
         "0.0892 and 0.1784",
         "0.1784 and 0.0892"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q40",
@@ -1186,7 +1228,8 @@
         "$\\Theta(\\sqrt{n})$",
         "$\\Theta(n)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q41",
@@ -1216,7 +1259,8 @@
         "$N(1 - \\beta)$",
         "Not expressible in terms of $N$ and $\\beta$ alone"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q42",
@@ -1246,7 +1290,8 @@
         "$E \\to TX, X \\to -TX \\mid \\epsilon, T \\to FY, Y \\to +FY \\mid \\epsilon, F \\to (E) \\mid id$",
         "$E \\to TX \\mid (TX), X \\to -TX \\mid +TX \\mid \\epsilon, T \\to id$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q43",
@@ -1277,7 +1322,8 @@
         "Not Safe, Deadlocked",
         "Not Safe, Not Deadlocked"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q44",
@@ -1307,7 +1353,8 @@
         "p=4 and q=1",
         "p=4 and q=2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q45",
@@ -1337,7 +1384,8 @@
         "p=100 and q=50",
         "p=400 and q=50"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q46",
@@ -1367,7 +1415,8 @@
         "7, 2, 6, 8, 9, 10, 20, 17, 19, 15, 16, 12",
         "7, 6, 2, 10, 9, 8, 15, 16, 17, 20, 19, 12"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q47",
@@ -1397,7 +1446,8 @@
         "(q == 0) && (r == x) && (y > 0)",
         "(q == 0) && (y > 0)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q48",
@@ -1427,7 +1477,8 @@
         "$\\Theta(n \\log n)$",
         "$\\Theta(n^2 \\log n)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q49",
@@ -1458,7 +1509,8 @@
         "$\\{q_0, q_1, q_2\\}$",
         "$\\{q_0, q_2, q_3\\}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q50",
@@ -1488,7 +1540,8 @@
         "I and IV only",
         "III and IV only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q51",
@@ -1518,7 +1571,8 @@
         "(C) II, III and IV only",
         "(D) III and IV only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q52",
@@ -1549,7 +1603,8 @@
         "(C) $T_1 = Q_1 + Q_0, \\quad T_0 = \\bar{Q}_1 + \\bar{Q}_0$",
         "(D) $T_1 = \\bar{Q}_1Q_0, \\quad T_0 = Q_1 + Q_0$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q53",
@@ -1576,7 +1631,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q54",
@@ -1603,7 +1659,8 @@
       "natRange": {
         "min": 54.0,
         "max": 54.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q55",
@@ -1631,7 +1688,8 @@
       "natRange": {
         "min": 4.72,
         "max": 4.72
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q56",
@@ -1659,7 +1717,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q57",
@@ -1686,7 +1745,8 @@
       "natRange": {
         "min": 15.0,
         "max": 15.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q58",
@@ -1713,7 +1773,8 @@
       "natRange": {
         "min": 54.0,
         "max": 54.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q59",
@@ -1740,7 +1801,8 @@
       "natRange": {
         "min": 52.0,
         "max": 52.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q60",
@@ -1768,7 +1830,8 @@
       "natRange": {
         "min": 225.0,
         "max": 225.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q61",
@@ -1796,7 +1859,8 @@
       "natRange": {
         "min": 29.0,
         "max": 29.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q62",
@@ -1823,7 +1887,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q63",
@@ -1850,7 +1915,8 @@
       "natRange": {
         "min": 18.0,
         "max": 18.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q64",
@@ -1877,7 +1943,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q65",
@@ -1904,7 +1971,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

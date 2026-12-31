@@ -30,7 +30,8 @@
         "adept in",
         "accept with"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q02",
@@ -60,7 +61,8 @@
         "mediocre",
         "exhilarating"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q03",
@@ -90,7 +92,8 @@
         "He will assume final responsibility",
         "He will resist all enquiries"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q04",
@@ -117,7 +120,8 @@
       "natRange": {
         "min": 96.0,
         "max": 96.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q05",
@@ -147,7 +151,8 @@
         "3 real roots",
         "4 real roots"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q06",
@@ -177,7 +182,8 @@
         "The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala",
         "Higher summer temperatures result in higher rainfall near the Palghat Gap area"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q07",
@@ -207,7 +213,8 @@
         "All human diseases can be traced back to genes and how they are expressed",
         "In the future, genetics will become the only relevant field for identifying psychiatric illnesses"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q08",
@@ -234,7 +241,8 @@
       "natRange": {
         "min": 850.0,
         "max": 850.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q09",
@@ -262,7 +270,8 @@
       "natRange": {
         "min": 48.0,
         "max": 48.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q10",
@@ -289,7 +298,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q11",
@@ -319,7 +329,8 @@
         "$\\exists x: gold (x) \\wedge \\neg glitters (x)$",
         "$\\exists x: glitters (x) \\wedge \\neg gold (x)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q12",
@@ -346,7 +357,8 @@
       "natRange": {
         "min": 0.24,
         "max": 0.27
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q13",
@@ -376,7 +388,8 @@
         "$G_3 = (V, E_3)$ where $E_3 = \\{(u,v) | \\text{there is a path of length } \\le 2 \\text{ from } u \\text{ to } v \\text{ in } E\\}$",
         "$G_4 = (V, E)$ where $V_4 \\text{ is the set of vertices in } G \\text{ which are not isolated}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q14",
@@ -403,7 +416,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q15",
@@ -430,7 +444,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q16",
@@ -460,7 +475,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q17",
@@ -490,7 +506,8 @@
         "$\\bar{P} + \\bar{Q} + \\bar{R} + \\bar{S}$",
         "$\\bar{P}R + \\bar{P}\\bar{R}S + P$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q18",
@@ -517,7 +534,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q19",
@@ -544,7 +562,8 @@
       "natRange": {
         "min": 16383.0,
         "max": 16383.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q20",
@@ -574,7 +593,8 @@
         "On execution, the value printed is 5 more than the address of variable i.",
         "On execution, the value printed is 5 more than the integer value entered."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q21",
@@ -604,7 +624,8 @@
         "$\\Theta(n^2)$",
         "$\\Theta(m^2)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q22",
@@ -631,7 +652,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q23",
@@ -662,7 +684,8 @@
         "Both PSRQ and SPRQ are topological orderings.",
         "PSRQ is the only topological ordering."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q24",
@@ -692,7 +715,8 @@
         "$t_1 > t_2$",
         "$t_1 = t_2$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q25",
@@ -722,7 +746,8 @@
         "The language $L = \\{w \\mid w \\text{ has } 3k + 1 \\text{ } b's \\text{ for some } k \\in N \\text{ with } \\Sigma = \\{a, b\\}\\}$ is regular.",
         "The language $L = \\{ww \\mid w \\in \\Sigma^* \\text{ with } \\Sigma = \\{0,1\\}\\}$ is regular."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q26",
@@ -753,7 +778,8 @@
         "{q0, q1, q2, q3}",
         "{q3}"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q27",
@@ -783,7 +809,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q28",
@@ -813,7 +840,9 @@
         "(C) 1-d, 2-b, 3-a, 4-c",
         "(D) 1-c, 2-a, 3-b, 4-d"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S1_Q29",
@@ -840,7 +869,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q30",
@@ -870,7 +900,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q31",
@@ -900,7 +931,9 @@
         "(C) {E, F, H, K, L}",
         "(D) {E}"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S1_Q32",
@@ -930,7 +963,8 @@
         "(C) S1 is FALSE and S2 is TRUE.",
         "(D) Both S1 and S2 are FALSE."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q33",
@@ -960,7 +994,8 @@
         "(C) S1 and S2 are true, but S3 is false.",
         "(D) S1 and S3 are true, but S2 is false."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q34",
@@ -990,7 +1025,9 @@
         "(C) Q and S only",
         "(D) R and S only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S1_Q35",
@@ -1020,7 +1057,8 @@
         "(C) 4,1,2,3",
         "(D) 2,4,1,3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q36",
@@ -1047,7 +1085,9 @@
       "natRange": {
         "min": 28.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Networking Protocols (IPv6/Token Ring/ATM/X.25/SONET) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S1_Q37",
@@ -1074,7 +1114,8 @@
       "natRange": {
         "min": 1100.0,
         "max": 1300.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q38",
@@ -1101,7 +1142,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q39",
@@ -1131,7 +1173,8 @@
         "(C) $r_3(x) ; r_2(x) ; r_1(x) ; w_2(x) ; w_1(x)$",
         "(D) $r_2(x) ; w_2(x) ; r_3(x) ; r_1(x) ; w_1(x)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q40",
@@ -1161,7 +1204,8 @@
         "(C) S1 is FALSE and S2 is TRUE.",
         "(D) Both S1 and S2 are FALSE."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q41",
@@ -1192,7 +1236,8 @@
         "(C) Both REQ1 and REQ2 can be permitted.",
         "(D) Neither REQ1 nor REQ2 can be permitted."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q42",
@@ -1220,7 +1265,8 @@
       "natRange": {
         "min": 7.2,
         "max": 7.2
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q43",
@@ -1247,7 +1293,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q44",
@@ -1277,7 +1324,8 @@
         "(C) a reduce-reduce conflict but not a shift-reduce conflict.",
         "(D) neither a shift-reduce nor a reduce-reduce conflict."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q45",
@@ -1307,7 +1355,8 @@
         "(C) Both $L$ and $\\bar{L}$ are r.e. but not recursive.",
         "(D) Both $L$ and $\\bar{L}$ are recursive."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q46",
@@ -1338,7 +1387,8 @@
         "(C) II and III only",
         "(D) I, II, and III"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q47",
@@ -1365,7 +1415,8 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q48",
@@ -1396,7 +1447,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q49",
@@ -1423,7 +1475,8 @@
       "natRange": {
         "min": 147.1,
         "max": 148.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q50",
@@ -1453,7 +1506,8 @@
         "(C) 4, 0, and 1",
         "(D) 3, 0, and 2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q51",
@@ -1483,7 +1537,8 @@
         "(C) sum of the maximum elements in all possible sub-arrays of array E.",
         "(D) the sum of all the elements in the array E."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q52",
@@ -1513,7 +1568,8 @@
         "(C) One-sixth of the product of the 3 consecutive integers.",
         "(D) None of the above."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q53",
@@ -1540,7 +1596,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q54",
@@ -1570,7 +1627,8 @@
         "(C) 1/A",
         "(D) k/n"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q55",
@@ -1601,7 +1659,8 @@
         "(C) $\\bar{P}QR + \\bar{P}Q\\bar{R} + Q\\bar{R} + P\\bar{Q}R$",
         "(D) $PQ\\bar{R}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q56",
@@ -1628,7 +1687,8 @@
       "natRange": {
         "min": -2.0,
         "max": -2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q57",
@@ -1658,7 +1718,8 @@
         "(C) The maximum value of the function in the interval (0,2) is 1",
         "(D) There exists a y in the interval (0,1) such that $f(y) = -f(2 - y)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q58",
@@ -1685,7 +1746,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q59",
@@ -1712,7 +1774,8 @@
       "natRange": {
         "min": 88.9,
         "max": 89.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q60",
@@ -1739,7 +1802,8 @@
       "natRange": {
         "min": 16.0,
         "max": 16.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q61",
@@ -1766,7 +1830,8 @@
       "natRange": {
         "min": 506.0,
         "max": 506.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q62",
@@ -1796,7 +1861,8 @@
         "(3, 3, 3, 1, 0, 0)",
         "(3, 2, 1, 1, 1, 0)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q63",
@@ -1826,7 +1892,8 @@
         "$(p \\to q) \\land r) \\lor (p \\land q \\land \\sim r)$",
         "$(\\sim (p \\leftrightarrow q) \\land r) \\land (p \\land q \\land \\sim r)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q64",
@@ -1856,7 +1923,8 @@
         "It generates an error because of pairwise comparison.",
         "It generates an error because the GROUP BY clause cannot be used with table joins in a sub-query."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q65",
@@ -1883,7 +1951,8 @@
       "natRange": {
         "min": 1.6,
         "max": 1.6
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

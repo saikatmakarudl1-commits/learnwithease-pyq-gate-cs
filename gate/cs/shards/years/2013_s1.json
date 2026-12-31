@@ -30,7 +30,8 @@
         "Medium",
         "Integration"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q02",
@@ -60,7 +61,8 @@
         "generality",
         "adaptation"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q03",
@@ -90,7 +92,8 @@
         "506",
         "500"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q04",
@@ -120,7 +123,8 @@
         "should fly",
         "shall have flown"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q05",
@@ -150,7 +154,8 @@
         "She is an European.",
         "They migrated from India to Australia."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q06",
@@ -180,7 +185,8 @@
         "9",
         "10"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q07",
@@ -210,7 +216,8 @@
         "78/90",
         "77/90"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q08",
@@ -240,7 +247,8 @@
         "Life begins and ends with adventures.",
         "No adversity justifies giving up hope."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q09",
@@ -270,7 +278,8 @@
         "$24$",
         "$18$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q10",
@@ -300,7 +309,8 @@
         "$11{,}000$",
         "$10{,}120$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q11",
@@ -330,7 +340,8 @@
         "Associative but not commutative",
         "Neither commutative nor associative"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q12",
@@ -360,7 +371,8 @@
         "17/(2e^3)",
         "26/(2e^3)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q13",
@@ -391,7 +403,8 @@
         "$\\begin{vmatrix} 0 & x-y & x^2-y^2 \\\\ 0 & y-z & y^2-z^2 \\\\ 1 & z & z^2 \\end{vmatrix}$",
         "$\\begin{vmatrix} 2 & x+y & x^2+y^2 \\\\ 2 & y+z & y^2+z^2 \\\\ 1 & z & z^2 \\end{vmatrix}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q14",
@@ -421,7 +434,8 @@
         "-127",
         "0"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q15",
@@ -452,7 +466,8 @@
         "Multiplexer",
         "Demultiplexer"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q16",
@@ -482,7 +497,8 @@
         "O(n log n)",
         "O(n^2)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q17",
@@ -512,7 +528,8 @@
         "O(n)",
         "O(n log n)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q18",
@@ -542,7 +559,8 @@
         "a*",
         "{\\epsilon, a}"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q19",
@@ -572,7 +590,8 @@
         "2n-1",
         "2^n"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q20",
@@ -602,7 +621,8 @@
         "This algorithm is equivalent to the shortest-job-first algorithm.",
         "This algorithm is equivalent to the shortest-remaining-time-first algorithm."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q21",
@@ -633,7 +653,8 @@
         "P-3, Q-1, R-4, S-2",
         "P-4, Q-3, R-2, S-1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q22",
@@ -663,7 +684,9 @@
         "UDP, TCP, UDP and TCP",
         "TCP, UDP, TCP and UDP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2013_S1_Q23",
@@ -693,7 +716,9 @@
         "Encryption: X's public key followed by Y's public key; Decryption: X's private key followed by Y's private key",
         "Encryption: X's private key followed by Y's public key; Decryption: X's private key followed by Y's private key"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2013_S1_Q24",
@@ -724,7 +749,8 @@
         "Network layer – 4 times and Data link layer – 6 times",
         "Network layer – 2 times and Data link layer – 6 times"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q25",
@@ -754,7 +780,8 @@
         "the data records of the file are organized in the same order as the data entries of the index.",
         "the data records of the file are organized not in the same order as the data entries of the index."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q26",
@@ -784,7 +811,8 @@
         "X: P(b)P(a)P(c) Y: P(c)P(b)P(d) Z: P(a)P(c)P(d)",
         "X: P(a)P(b)P(c) Y: P(c)P(b)P(d) Z: P(c)P(d)P(a)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q27",
@@ -814,7 +842,8 @@
         "2 only",
         "3 only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q28",
@@ -844,7 +873,8 @@
         "2 and 3 only",
         "1 and 3 only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q29",
@@ -874,7 +904,8 @@
         "$\\Theta(n^3)$",
         "$\\Theta(n^3 \\log n)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q30",
@@ -904,7 +935,8 @@
         "$(j \\mod k)$ to $(j \\mod k) + (v-1)$",
         "$(j \\mod k) * v$ to $(j \\mod k) * v + (v-1)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q31",
@@ -934,7 +966,8 @@
         "$x' \\oplus y$",
         "$x' \\oplus y'$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q32",
@@ -964,7 +997,8 @@
         "$f(x) = \\begin{cases} x+3, & \\text{if } x \\le 3 \\\\ x-4, & \\text{if } x>3 \\end{cases}$",
         "$f(x) = \\frac{1}{x^3-27}, \\text{if } x \\neq 3$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q33",
@@ -995,7 +1029,9 @@
         "9.017",
         "9.045"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2013_S1_Q34",
@@ -1025,7 +1061,8 @@
         "7",
         "8"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q35",
@@ -1055,7 +1092,8 @@
         "Both P and Q",
         "Neither P nor Q"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q36",
@@ -1085,7 +1123,8 @@
         "R only",
         "P, Q and S only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q37",
@@ -1115,7 +1154,8 @@
         "$\\exists x (\\neg F(x) \\land \\neg P(x))$",
         "$\\neg \\exists x (F(x) \\land P(x))$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q38",
@@ -1145,7 +1185,8 @@
         "Conditional branch",
         "Initiation of interrupt service"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q39",
@@ -1175,7 +1216,8 @@
         "1283",
         "1284"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q40",
@@ -1205,7 +1247,8 @@
         "$\\Theta(\\frac{\\log n}{\\log \\log n})$",
         "$\\Theta(\\log n)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q41",
@@ -1235,7 +1278,8 @@
         "$\\Theta(n^3)$",
         "$\\Theta(n^3 \\log n)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q42",
@@ -1265,7 +1309,8 @@
         "Complement of $L_2$ is recursive.",
         "Complement of $L_1$ is context-free but not regular."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q43",
@@ -1296,7 +1341,8 @@
         "2 and 3 only",
         "3 and 4 only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q44",
@@ -1326,7 +1372,8 @@
         "$1$",
         "$2$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q45",
@@ -1356,7 +1403,8 @@
         "I, II and IV only",
         "II, III and IV only"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q46",
@@ -1386,7 +1434,8 @@
         "2.5",
         "5"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q47",
@@ -1416,7 +1465,8 @@
         "Last fragment, 2400 and 2759",
         "Middle fragment, 300 and 689"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q48",
@@ -1447,7 +1497,9 @@
         "Average cohesion goes down and coupling also reduces.",
         "Average cohesion and coupling increase."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2013_S1_Q49",
@@ -1477,7 +1529,8 @@
         "ExitX: P(S), V(R); EntryY: V(S), P(R)",
         "ExitX: V(R), P(S); EntryY: V(S), P(R)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q50",
@@ -1507,7 +1560,8 @@
         "1 and 4 only",
         "1, 2, 3 and 4"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q51",
@@ -1537,7 +1591,8 @@
         "1, 2 and 3 only",
         "2 and 3 only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q52",
@@ -1568,7 +1623,8 @@
         "161051"
       ],
       "isMarksToAll": true,
-      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study."
+      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q53",
@@ -1598,7 +1654,8 @@
         "15, 20, 10, 23, 25, 42, 35, 39, 30",
         "15, 10, 23, 25, 20, 35, 42, 39, 30"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q54",
@@ -1628,7 +1685,8 @@
         "$\\Theta(nk)$",
         "$\\Theta(n^2)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q55",
@@ -1658,7 +1716,8 @@
         "176",
         "328"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q56",
@@ -1688,7 +1747,8 @@
         "6",
         "7"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q57",
@@ -1720,7 +1780,8 @@
       ],
       "isMarksToAll": true,
       "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
-      "closestCorrectIndex": 1
+      "closestCorrectIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q58",
@@ -1750,7 +1811,8 @@
         "2",
         "3"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q59",
@@ -1780,7 +1842,8 @@
         "5",
         "6"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q60",
@@ -1810,7 +1873,8 @@
         "Only three",
         "All four"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q61",
@@ -1840,7 +1904,8 @@
         "3 and 4 only",
         "4 only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q62",
@@ -1870,7 +1935,8 @@
         "8",
         "16"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q63",
@@ -1900,7 +1966,8 @@
         "8",
         "16"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q64",
@@ -1930,7 +1997,8 @@
         "5",
         "6"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q65",
@@ -1960,7 +2028,8 @@
         "in 3NF, but not in BCNF.",
         "in BCNF."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     }
   ]
 }

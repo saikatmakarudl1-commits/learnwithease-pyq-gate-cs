@@ -30,7 +30,8 @@
         "resolve",
         "revolve"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q02",
@@ -60,7 +61,8 @@
         "Hive",
         "Lair"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q03",
@@ -90,7 +92,8 @@
         "P = 1; Q = -1",
         "\\frac{P}{Q} = 0"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q04",
@@ -121,7 +124,8 @@
         "Figure C",
         "Figure D"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q05",
@@ -151,7 +155,8 @@
         "$p_1 + p_2 + 1$ is a prime number.",
         "$p_1 p_2 + 1$ is a prime number."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q06",
@@ -181,7 +186,8 @@
         "Ramya and Josephine were once close friends; but now, they are not.",
         "Josephine was in the hospital due to an injury to her leg."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q07",
@@ -211,7 +217,8 @@
         "JGIBC",
         "IBCEC"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q08",
@@ -242,7 +249,8 @@
         "$X(i) = X(i - 1)I(i); \\quad Y(i) = Y(i - 1)I(i); \\quad i > 0$",
         "$X(i) = X(i - 1) + I(i); \\quad Y(i) = Y(i - 1)I(i - 1); \\quad i > 0$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q09",
@@ -273,7 +281,8 @@
         "8",
         "4"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q10",
@@ -304,7 +313,8 @@
         "Bridges on Q, R, T, and V",
         "Bridges on P, Q, S, U, and V"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q11",
@@ -334,7 +344,8 @@
         "$\\begin{pmatrix} 625 & 0 \\\\ 0 & 625 \\end{pmatrix}$",
         "$\\begin{pmatrix} 3125 & 0 \\\\ 0 & 3125 \\end{pmatrix}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q12",
@@ -364,7 +375,8 @@
         "$e^2$",
         "$e-1$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q13",
@@ -394,7 +406,8 @@
         "$\\frac{n}{2}$",
         "$\\frac{n+1}{2}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q14",
@@ -424,7 +437,8 @@
         "2",
         "3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q15",
@@ -454,7 +468,8 @@
         "$(P(1000) \\land (\\forall x [P(x) \\Rightarrow P(x - 1)])) \\Rightarrow (\\forall x P(x))$",
         "$(P(1000) \\land (\\forall x [P(x) \\Rightarrow P(x + 1)])) \\Rightarrow (\\forall x P(x))$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q16",
@@ -484,7 +499,9 @@
         "(i) is FALSE and (ii) is TRUE",
         "Both (i) and (ii) are FALSE"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S2_Q17",
@@ -515,7 +532,8 @@
         "(i) – (b) and (ii) – (a)",
         "(i) – (b) and (ii) – (b)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q18",
@@ -545,7 +563,9 @@
         "Open Shortest Path First (OSPF)",
         "Routing Information Protocol (RIP)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S2_Q19",
@@ -575,7 +595,8 @@
         "ello World!",
         "Hello World!d!"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q20",
@@ -605,7 +626,8 @@
         "$N$",
         "$2N - 1$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q21",
@@ -635,7 +657,8 @@
         "Both (I) and (II) are correct.",
         "Neither (I) nor (II) is correct."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q22",
@@ -665,7 +688,8 @@
         "Rule 1 is neither S-attributed nor L-attributed; Rule 2 is not S-attributed and is L-attributed; Rule 3 is S-attributed and L-attributed",
         "Rule 1 is S-attributed and not L-attributed; Rule 2 is not S-attributed and is L-attributed; Rule 3 is S-attributed and L-attributed"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q23",
@@ -695,7 +719,9 @@
         "6 fragments, 108 bytes",
         "6 fragments, 116 bytes"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S2_Q24",
@@ -725,7 +751,8 @@
         "Any language accepted by a non-deterministic pushdown automaton.",
         "Any decidable language."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q25",
@@ -755,7 +782,8 @@
         "Is $L(G_1) = L(R)$?",
         "Is $L(G_1) = \\emptyset$?"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q26",
@@ -785,7 +813,8 @@
         "37",
         "19"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q27",
@@ -818,7 +847,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q28",
@@ -850,7 +880,8 @@
       ],
       "correctIndices": [
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q29",
@@ -884,7 +915,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q30",
@@ -918,7 +950,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q31",
@@ -952,7 +985,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q32",
@@ -979,7 +1013,8 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q33",
@@ -1006,7 +1041,8 @@
       "natRange": {
         "min": 21.0,
         "max": 21.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q34",
@@ -1033,7 +1069,8 @@
       "natRange": {
         "min": 250.0,
         "max": 250.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q35",
@@ -1060,7 +1097,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q36",
@@ -1090,7 +1128,8 @@
         "$85.44$",
         "$66.67$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q37",
@@ -1120,7 +1159,8 @@
         "Every MST remains an MST, and SPs need not remain SPs.",
         "MSTs need not remain MSTs, and SPs need not remain SPs."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q38",
@@ -1150,7 +1190,8 @@
         "P: $\\Theta(n)$, Q: $\\Theta(n \\log n)$, R: $\\Theta(n^2)$",
         "P: $\\Theta(1)$, Q: $\\Theta(n)$, R: $\\Theta(n \\log n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q39",
@@ -1180,7 +1221,8 @@
         "64 KB and 8 KB",
         "128 KB and 6 KB"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q40",
@@ -1210,7 +1252,8 @@
         "$G$ is LALR(1), not SLR(1)",
         "$G$ is LALR(1), also SLR(1)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q41",
@@ -1240,7 +1283,8 @@
         "$\\Theta(\\log^2 n)$",
         "$\\Theta(\\log n)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q42",
@@ -1273,7 +1317,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q43",
@@ -1307,7 +1352,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q44",
@@ -1341,7 +1387,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q45",
@@ -1373,7 +1420,8 @@
       ],
       "correctIndices": [
         0
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q46",
@@ -1406,7 +1454,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q47",
@@ -1439,7 +1488,8 @@
       ],
       "correctIndices": [
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q48",
@@ -1472,7 +1522,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q49",
@@ -1506,7 +1557,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q50",
@@ -1540,7 +1592,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q51",
@@ -1573,7 +1626,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q52",
@@ -1606,7 +1660,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q53",
@@ -1639,7 +1694,8 @@
       ],
       "correctIndices": [
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q54",
@@ -1673,7 +1729,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q55",
@@ -1700,7 +1757,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q56",
@@ -1727,7 +1785,8 @@
       "natRange": {
         "min": 260.2,
         "max": 261.2
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q57",
@@ -1754,7 +1813,8 @@
       "natRange": {
         "min": 33.0,
         "max": 33.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q58",
@@ -1781,7 +1841,8 @@
       "natRange": {
         "min": 11.0,
         "max": 11.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q59",
@@ -1809,7 +1870,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q60",
@@ -1829,14 +1891,15 @@
       "topicSlug": "finite-automata",
       "topicName": "Finite Automata",
       "difficulty": "hard",
-      "question": "Let $\\Sigma = \\{1,2,3,4\\}$. For $x \\in \\Sigma^*$, let $prod(x)$ be the product of symbols in $x$ modulo 7. We take $prod(\\epsilon) = 1$, where $\\epsilon$ is the null string.\nFor example, $prod(124) = (1 \\times 2 \\times 4) \\mod 7 = 1$.\nDefine $L = \\{x \\in \\Sigma^* | prod(x) = 2\\}$.\nThe number of states in a minimum state DFA for $L$ is ________. (Answer in integer)",
+      "question": "Let $\\Sigma = \\{1,2,3,4\\}$. For $x \\in \\Sigma^*$, let $\\prod(x)$ be the product of symbols in $x$ modulo 7. We take $\\prod(\\epsilon) = 1$, where $\\epsilon$ is the null string.\nFor example, $\\prod(124) = (1 \\times 2 \\times 4) \\mod 7 = 1$.\nDefine $L = \\{x \\in \\Sigma^* | \\prod(x) = 2\\}$.\nThe number of states in a minimum state DFA for $L$ is ________. (Answer in integer)",
       "explanation": "The possible products modulo 7 are {0, 1, 2, 3, 4, 5, 6}. However, since $\\Sigma = \\{1,2,3,4\\}$, the product can never be 0 (as 7 is prime and 7 is not in $\\Sigma$). Thus, the states are {1, 2, 3, 4, 5, 6}. The product 2 is the accepting state. Total 6 states.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q61",
@@ -1864,7 +1927,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q62",
@@ -1891,7 +1955,8 @@
       "natRange": {
         "min": 111.0,
         "max": 111.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q63",
@@ -1918,7 +1983,8 @@
       "natRange": {
         "min": 46.0,
         "max": 46.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q64",
@@ -1945,7 +2011,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q65",
@@ -1972,7 +2039,8 @@
       "natRange": {
         "min": 0.7,
         "max": 0.8
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

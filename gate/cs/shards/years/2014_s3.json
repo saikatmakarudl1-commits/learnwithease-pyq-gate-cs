@@ -30,7 +30,8 @@
         "III",
         "IV"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q02",
@@ -60,7 +61,8 @@
         "had known, could have",
         "should have known, would have"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q03",
@@ -90,7 +92,8 @@
         "rambling",
         "friendly"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q04",
@@ -120,7 +123,8 @@
         "64",
         "26"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q05",
@@ -151,7 +155,8 @@
         "3.02",
         "3.91"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q06",
@@ -181,7 +186,8 @@
         "Students who are not participating should come by 10.00 a.m. and they should not bring their parents. Participating students should come at 9.00 a.m.",
         "Participating students should come before 9.00 a.m. Parents who accompany them should come at 9.00 a.m. All others should come at 10.00 a.m."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q07",
@@ -211,7 +217,8 @@
         "(i) and (iv)",
         "(iv) only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q08",
@@ -241,7 +248,8 @@
         "decreased by 20%",
         "decreased by 11%"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q09",
@@ -272,7 +280,8 @@
         "1.5:1",
         "2.5:1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q10",
@@ -302,7 +311,8 @@
         "3142",
         "3162"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q11",
@@ -332,7 +342,8 @@
         "(C) Only N is TRUE.",
         "(D) L, M and N are TRUE."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q12",
@@ -362,7 +373,8 @@
         "(C) For any subsets $A$ and $B$ of $X$, $|f(A \\cap B)| = \\min \\{|f(A)|, |f(B)|\\}$",
         "(D) For any subsets $S$ and $T$ of $Y$, $f^{-1}(S \\cap T) = f^{-1}(S) \\cap f^{-1}(T)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q13",
@@ -389,7 +401,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q14",
@@ -419,7 +432,8 @@
         "(C) If the determinant of the matrix is positive, all its eigenvalues are positive.",
         "(D) If the product of the trace and determinant of the matrix is positive, all its eigenvalues are positive."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q15",
@@ -446,7 +460,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q16",
@@ -473,7 +488,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q17",
@@ -503,7 +519,8 @@
         "(C) $\\bar{Q}\\bar{R}\\bar{S} + \\bar{Q}R\\bar{S} + Q\\bar{R}S + QRS$",
         "(D) $\\bar{P}\\bar{Q}\\bar{S} + \\bar{P}QS + PQS + P\\bar{Q}\\bar{S}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q18",
@@ -533,7 +550,8 @@
         "(C) Multiplexor",
         "(D) Flip-flop"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q19",
@@ -563,7 +581,8 @@
         "(C) P3",
         "(D) P4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q20",
@@ -593,7 +612,8 @@
         "(C) Adding 100 to the upper diagonal elements and subtracting 100 from lower diagonal elements of A",
         "(D) None of the above"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q21",
@@ -620,7 +640,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q22",
@@ -651,7 +672,8 @@
         "(C) SQPTWUVR",
         "(D) SQPTRUWV"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q23",
@@ -679,7 +701,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q24",
@@ -709,7 +732,8 @@
         "$\\Theta(n \\log n)$",
         "$O(n^3)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q25",
@@ -736,7 +760,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q26",
@@ -766,7 +791,8 @@
         "(C) $2^{\\Sigma^*}$ is uncountable and $\\Sigma^*$ is countable",
         "(D) Both $2^{\\Sigma^*}$ and $\\Sigma^*$ are uncountable"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q27",
@@ -796,7 +822,8 @@
         "(C) increase the chances of reusing the machine-independent code optimizer in other compilers.",
         "(D) improve the register allocation."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q28",
@@ -826,7 +853,8 @@
         "(C) 3 and 4 only",
         "(D) 1 and 3 only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q29",
@@ -856,7 +884,9 @@
         "(C) Low cohesion and high coupling",
         "(D) Low cohesion and low coupling"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S3_Q30",
@@ -883,7 +913,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q31",
@@ -913,7 +944,8 @@
         "(C) $\\pi_{A2}(\\sigma_{F1 \\land F2}(r))$",
         "(D) $\\pi_{A2}(\\sigma_{F1 \\lor F2}(r))$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q32",
@@ -943,7 +975,9 @@
         "(C) in a foreign key of $R$.",
         "(D) only in the primary key of $R$."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S3_Q33",
@@ -973,7 +1007,8 @@
         "(C) Transport layer and End-to-end process communication",
         "(D) Medium Access Control sub-layer and Channel sharing"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q34",
@@ -1003,7 +1038,8 @@
         "(C) 0111111101",
         "(D) 0111111111"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q35",
@@ -1033,7 +1069,8 @@
         "(C) (ii) and (iii) only",
         "(D) (i), (ii) and (iii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q36",
@@ -1061,7 +1098,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q37",
@@ -1088,7 +1126,8 @@
       "natRange": {
         "min": 256.0,
         "max": 256.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q38",
@@ -1118,7 +1157,8 @@
         "MF bit: 1, Datagram Length: 1500; Offset: 370",
         "MF bit: 0, Datagram Length: 1424; Offset: 2960"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q39",
@@ -1148,7 +1188,8 @@
         "Both S1 and S2 are conflict-serializable.",
         "Neither S1 nor S2 is conflict-serializable."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q40",
@@ -1178,7 +1219,8 @@
         "some of his/her dependents.",
         "all of his/her dependents."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q41",
@@ -1205,7 +1247,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q42",
@@ -1233,7 +1276,8 @@
       "natRange": {
         "min": 5.5,
         "max": 5.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q43",
@@ -1260,7 +1304,8 @@
       "natRange": {
         "min": 122.0,
         "max": 122.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q44",
@@ -1290,7 +1335,8 @@
         "9 and 12",
         "4 and 4"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q45",
@@ -1320,7 +1366,8 @@
         "Deciding if the language generated by a given context-free grammar is empty.",
         "Deciding if the language generated by a given context-free grammar is finite."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q46",
@@ -1350,7 +1397,8 @@
         "Only $L_1$ and $L_2$",
         "All the three languages"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q47",
@@ -1377,7 +1425,8 @@
       "natRange": {
         "min": 150.0,
         "max": 150.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q48",
@@ -1407,7 +1456,8 @@
         "solvable in constant time since any input instance is satisfiable.",
         "NP-hard, but not NP-complete."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q49",
@@ -1434,7 +1484,8 @@
       "natRange": {
         "min": 110.0,
         "max": 110.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q50",
@@ -1464,7 +1515,8 @@
         "(97 \\times 96 \\times 95)/100^3",
         "(97 \\times 96 \\times 95)/(3! \\times 100^3)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q51",
@@ -1494,7 +1546,8 @@
         "number of nodes without a right sibling in the tree.",
         "number of leaf nodes in the tree."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q52",
@@ -1524,7 +1577,8 @@
         "It will always find the maximum element in listA.",
         "It will return -1 even when x is present in listA."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q53",
@@ -1551,7 +1605,8 @@
       "natRange": {
         "min": 1.5,
         "max": 1.6
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q54",
@@ -1578,7 +1633,8 @@
       "natRange": {
         "min": 1.68,
         "max": 1.68
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q55",
@@ -1609,7 +1665,8 @@
         "100, 110, 111",
         "100, 011, 001"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q56",
@@ -1639,7 +1696,9 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S3_Q57",
@@ -1669,7 +1728,8 @@
         "$-\\pi$",
         "$2\\pi$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q58",
@@ -1696,7 +1756,8 @@
       "natRange": {
         "min": 0.25,
         "max": 0.25
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q59",
@@ -1726,7 +1787,8 @@
         "Only $P$ and $Q$ are true",
         "Only $R$ is true"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q60",
@@ -1753,7 +1815,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q61",
@@ -1783,7 +1846,8 @@
         "$n - k$",
         "$n - k + 1$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q62",
@@ -1813,7 +1877,8 @@
         "There is a planar embedding in which the number of faces is less than $\\frac{n}{2} + 2$",
         "There is a planar embedding in which the number of faces is at most $\\frac{n}{\\delta+1}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q63",
@@ -1843,7 +1908,8 @@
         "$\\exists d (\\neg Rainy(d) \\to Cold(d))$",
         "$\\exists d (Rainy(d) \\land \\neg Cold(d))$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q64",
@@ -1873,7 +1939,8 @@
         "Names of all the employees with none of their customers having a 'GOOD' rating.",
         "Names of all the employees with all their customers having a 'GOOD' rating."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q65",
@@ -1903,7 +1970,8 @@
         "$P \\oplus Q$",
         "$\\overline{P \\oplus Q}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     }
   ]
 }

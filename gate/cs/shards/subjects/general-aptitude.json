@@ -30,7 +30,8 @@
         "arsonist",
         "anarchist"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q01",
@@ -60,7 +61,8 @@
         "Provide",
         "Disable"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q02",
@@ -90,7 +92,8 @@
         "A grid of dimension $2 \\times 6$",
         "A grid of dimension $4 \\times 4$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q02",
@@ -121,7 +124,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q03",
@@ -151,7 +155,8 @@
         "63",
         "32"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q03",
@@ -181,7 +186,8 @@
         "2/3",
         "3/8"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q04",
@@ -211,7 +217,8 @@
         "20",
         "25"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q04",
@@ -241,7 +248,8 @@
         "10",
         "20"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q05",
@@ -271,7 +279,8 @@
         "If all students are standing, then the teacher is in the room.",
         "When the teacher is in the room, all students are standing."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q05",
@@ -301,7 +310,8 @@
         "When peacocks are not dancing, it is not raining.",
         "When it is not raining, peacocks do not dance."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q06",
@@ -331,7 +341,8 @@
         "P is True and Q is False",
         "P is True and Q is True"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q06",
@@ -361,7 +372,8 @@
         "P = Thirst; Q = Satiated",
         "P = Wet; Q = Critic"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q07",
@@ -392,7 +404,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q07",
@@ -423,7 +436,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q08",
@@ -454,7 +468,8 @@
         "$-H_{10}(S) + H_{20}(S)$",
         "$H_{15}(S) - H_{20}(S)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q08",
@@ -485,7 +500,8 @@
         "Such a trip is possible for both (i) and (ii).",
         "Such a trip is possible neither for (i) nor for (ii)."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q09",
@@ -515,7 +531,8 @@
         "Fifth",
         "Sixth"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q09",
@@ -546,7 +563,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q10",
@@ -576,7 +594,8 @@
         "7/18",
         "5/6"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q10",
@@ -606,7 +625,8 @@
         "$\\frac{15}{36}$",
         "$\\frac{19}{36}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q01",
@@ -636,7 +656,8 @@
         "a; an; a",
         "an; an; a"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q01",
@@ -666,7 +687,8 @@
         "resolve",
         "revolve"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q02",
@@ -696,7 +718,8 @@
         "progressive",
         "innovative"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q02",
@@ -726,7 +749,8 @@
         "Hive",
         "Lair"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q03",
@@ -756,7 +780,8 @@
         "30",
         "32"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q03",
@@ -786,7 +811,8 @@
         "P = 1; Q = -1",
         "\\frac{P}{Q} = 0"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q04",
@@ -816,7 +842,8 @@
         "Only (3) is true.",
         "Only (4) is true."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q04",
@@ -847,7 +874,8 @@
         "Figure C",
         "Figure D"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q05",
@@ -878,7 +906,8 @@
         "The chemistry lab is to the southeast of physics lab.",
         "The classrooms and canteen are next to each other."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q05",
@@ -908,7 +937,8 @@
         "$p_1 + p_2 + 1$ is a prime number.",
         "$p_1 p_2 + 1$ is a prime number."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q06",
@@ -938,7 +968,8 @@
         "The pocket-knife is described as the infant of the sword.",
         "Epics are described as too inconvenient to write."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q06",
@@ -968,7 +999,8 @@
         "Ramya and Josephine were once close friends; but now, they are not.",
         "Josephine was in the hospital due to an injury to her leg."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q07",
@@ -999,7 +1031,8 @@
         "2/5",
         "1/2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q07",
@@ -1029,7 +1062,8 @@
         "JGIBC",
         "IBCEC"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q08",
@@ -1059,7 +1093,8 @@
         "1/18",
         "25/216"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q08",
@@ -1090,7 +1125,8 @@
         "$X(i) = X(i - 1)I(i); \\quad Y(i) = Y(i - 1)I(i); \\quad i > 0$",
         "$X(i) = X(i - 1) + I(i); \\quad Y(i) = Y(i - 1)I(i - 1); \\quad i > 0$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q09",
@@ -1121,7 +1157,8 @@
         "Option C",
         "Option D"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q09",
@@ -1152,7 +1189,8 @@
         "8",
         "4"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q10",
@@ -1182,7 +1220,8 @@
         "24",
         "48"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q10",
@@ -1213,7 +1252,8 @@
         "Bridges on Q, R, T, and V",
         "Bridges on P, Q, S, U, and V"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q01",
@@ -1243,7 +1283,8 @@
         "feast",
         "deny"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q01",
@@ -1273,7 +1314,8 @@
         "fazed",
         "fused"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q02",
@@ -1303,7 +1345,8 @@
         "depends only on $y$ and not on $x$",
         "is a constant"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q02",
@@ -1333,7 +1376,8 @@
         "16",
         "12"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q03",
@@ -1363,7 +1407,8 @@
         "11",
         "18.7"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q03",
@@ -1393,7 +1438,8 @@
         "1,600",
         "1,500"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q04",
@@ -1423,7 +1469,8 @@
         "10%",
         "30%"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q04",
@@ -1453,7 +1500,8 @@
         "2",
         "4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q05",
@@ -1483,7 +1531,8 @@
         "9",
         "83"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q05",
@@ -1513,7 +1562,8 @@
         "18",
         "20"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q06",
@@ -1543,7 +1593,8 @@
         "(i) down (ii) out (iii) for (iv) on",
         "(i) on (ii) out (iii) on (iv) for"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q06",
@@ -1573,7 +1624,8 @@
         "SPRQ",
         "SRPQ"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q07",
@@ -1603,7 +1655,8 @@
         "$3/\\pi$",
         "$4/\\pi$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q07",
@@ -1633,7 +1686,8 @@
         "1% loss",
         "2% loss"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q08",
@@ -1664,7 +1718,8 @@
         "100",
         "3,600"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q08",
@@ -1694,7 +1749,8 @@
         "77.5%",
         "62.5%"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q09",
@@ -1724,7 +1780,8 @@
         "20",
         "21"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q09",
@@ -1754,7 +1811,8 @@
         "7",
         "8"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q10",
@@ -1785,7 +1843,8 @@
         "5",
         "7"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q10",
@@ -1816,7 +1875,8 @@
         "12",
         "9"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q01",
@@ -1846,7 +1906,8 @@
         "utterly",
         "mostly"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q02",
@@ -1877,7 +1938,8 @@
         "Kindly"
       ],
       "isMarksToAll": true,
-      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study."
+      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q03",
@@ -1907,7 +1969,8 @@
         "8",
         "9"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q04",
@@ -1937,7 +2000,8 @@
         "More than half of the pregnant women received medical care at most once from a doctor.",
         "Less than half of the pregnant women received medical care at most once from a doctor."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q05",
@@ -1967,7 +2031,8 @@
         "The surface of the object may be concave in some places and convex in other places.",
         "The object can have edges, but no corners."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q06",
@@ -1997,7 +2062,8 @@
         "The health experts suggested to the Government of Zombieland to declare riding bicycles as mandatory.",
         "The Government of Zombieland believes that riding bicycles is a form of physical exercise."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q07",
@@ -2027,7 +2093,8 @@
         "both (i) and (ii) are correct",
         "neither (i) nor (ii) is correct"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q08",
@@ -2057,7 +2124,8 @@
         "(iv), (ii), (i), (iii)",
         "(iii), (ii), (i), (iv)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q09",
@@ -2087,7 +2155,8 @@
         "$f(x) \\neq \\text{constant}$ and $g(y) \\neq \\text{constant}$",
         "$f(x) + g(y) = f(x) - g(y)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q10",
@@ -2118,7 +2187,8 @@
         "Operation 1: A clockwise rotation by 90° about an axis perpendicular to the plane of the figure\nOperation 2: A reflection along a vertical line",
         "Operation 1: A counter clockwise rotation by 180° about an axis perpendicular to the plane of the figure\nOperation 2: A reflection along a vertical line"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q01",
@@ -2148,7 +2218,8 @@
         "fare / fare",
         "fare / fair"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q02",
@@ -2178,7 +2249,8 @@
         "$\\frac{13}{6}$",
         "$\\frac{6}{13}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q03",
@@ -2208,7 +2280,8 @@
         "126",
         "-126"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q04",
@@ -2238,7 +2311,8 @@
         "Statement 2 and Statement 4",
         "Statement 3 and Statement 4"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q05",
@@ -2269,7 +2343,8 @@
         "Option (C) plates (Z, E/W, D)",
         "Option (D) plates (I, L, inverted Y)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q06",
@@ -2299,7 +2374,8 @@
         "Metrics are always counterproductive in organizations with good work culture",
         "Metrics are never useful in organizations with good work culture"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q07",
@@ -2329,7 +2405,8 @@
         "The number of boys who appeared for the test is less than the number of girls who appeared",
         "The number of boys who qualified the test is less than the number of girls who qualified"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q08",
@@ -2359,7 +2436,8 @@
         "$\\frac{19}{50}$",
         "$\\frac{23}{50}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q09",
@@ -2389,7 +2467,8 @@
         "U cannot be placed at a mid-point",
         "R cannot be placed at a corner"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q10",
@@ -2420,7 +2499,8 @@
         "$5$",
         "$3$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q01",
@@ -2450,7 +2530,8 @@
         "$50$",
         "$73$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q01",
@@ -2480,7 +2561,8 @@
         "as nicest as",
         "as worse as"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q02",
@@ -2511,7 +2593,8 @@
         "Polygon in option (C)",
         "Polygon in option (D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q02",
@@ -2542,7 +2625,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q03",
@@ -2572,7 +2656,8 @@
         "(i) is grammatically correct and (ii) is ambiguous",
         "(i) is grammatically incorrect and (ii) is ambiguous"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q03",
@@ -2602,7 +2687,8 @@
         "$\\frac{1}{\\sqrt{2}}$",
         "$\\frac{\\sqrt{3}}{2}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q04",
@@ -2633,7 +2719,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q04",
@@ -2663,7 +2750,8 @@
         "6",
         "8"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q05",
@@ -2693,7 +2781,8 @@
         "Doctor, book",
         "Medicine, grammar"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q05",
@@ -2723,7 +2812,8 @@
         "Cut",
         "Blunt"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q06",
@@ -2753,7 +2843,8 @@
         "$\\frac{9}{\\pi}$",
         "$3\\pi$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q06",
@@ -2783,7 +2874,8 @@
         "Listening to music has a clear positive effect on physical exercise. Music has a positive effect on learning only in some students.",
         "Listening to music has a clear positive effect on learning in all students. Music has a positive effect only in some students who exercise."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q07",
@@ -2814,7 +2906,8 @@
         "10",
         "5"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q07",
@@ -2845,7 +2938,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q08",
@@ -2875,7 +2969,8 @@
         "0.6976",
         "0.8125"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q08",
@@ -2905,7 +3000,8 @@
         "88",
         "110"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q09",
@@ -2939,7 +3035,8 @@
       "acceptedIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q09",
@@ -2970,7 +3067,8 @@
         "3:4",
         "1:2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q10",
@@ -3000,7 +3098,8 @@
         "AOM are addressing the core problems and are likely to succeed.",
         "AOM are addressing the problem superficially."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q10",
@@ -3030,7 +3129,8 @@
         "S",
         "P"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q01",
@@ -3060,7 +3160,8 @@
         "for, in",
         "within, for"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q02",
@@ -3090,7 +3191,8 @@
         "desirable",
         "praiseworthy"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q03",
@@ -3120,7 +3222,8 @@
         "Flew",
         "Flighter"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q04",
@@ -3150,7 +3253,8 @@
         "Billions of people are responsible for man-made emissions.",
         "Billions of people are affected by melting glaciers."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q05",
@@ -3181,7 +3285,8 @@
         "1-b-2",
         "1-f-e-2"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q06",
@@ -3211,7 +3316,8 @@
         "GST does not have a component specific to UT.",
         "GST is imposed at the point of usage of goods and services."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q07",
@@ -3241,7 +3347,8 @@
         "$90$",
         "$110$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q08",
@@ -3272,7 +3379,8 @@
         "$\\pi \\left[ (b^2 - a^2) + \\frac{n}{4}(b - a)^2 \\right]$",
         "$\\pi \\left[ (b^2 - a^2) + n(b - a)^2 \\right]$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q09",
@@ -3302,7 +3410,8 @@
         "$120^\\circ$",
         "$180^\\circ$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q10",
@@ -3333,7 +3442,8 @@
         "20 % profit",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q01",
@@ -3363,7 +3473,8 @@
         "breaks down",
         "breaks"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q02",
@@ -3393,7 +3504,8 @@
         "sinks",
         "bursts"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q03",
@@ -3423,7 +3535,8 @@
         "3",
         "6"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q04",
@@ -3453,7 +3566,8 @@
         "6000",
         "12000"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q05",
@@ -3483,7 +3597,8 @@
         "a syllabus",
         "a school"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q06",
@@ -3513,7 +3628,8 @@
         "S",
         "Q"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q07",
@@ -3544,7 +3660,8 @@
         "31 to 45",
         "46 to 60"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q08",
@@ -3574,7 +3691,8 @@
         "Begging is an offence that has to be dealt with firmly",
         "Begging has to be banned because it adversely affects the welfare of the state"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q09",
@@ -3604,7 +3722,8 @@
         "900",
         "225"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q10",
@@ -3635,7 +3754,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q01",
@@ -3665,7 +3785,8 @@
         "There, their, they're",
         "They're, there, there"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q02",
@@ -3695,7 +3816,8 @@
         "consistent",
         "systematic"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q03",
@@ -3725,7 +3847,8 @@
         "$\\frac{1}{4}\\pi d^2$",
         "$\\frac{1}{2}\\pi d$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q04",
@@ -3755,7 +3878,8 @@
         "7987",
         "63847"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q05",
@@ -3785,7 +3909,8 @@
         "720",
         "0"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q06",
@@ -3815,7 +3940,8 @@
         "1,75,000",
         "1,51,000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q07",
@@ -3845,7 +3971,8 @@
         "1",
         "$pqr$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q08",
@@ -3875,7 +4002,8 @@
         "3:2",
         "2:1"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q09",
@@ -3906,7 +4034,8 @@
         "$\\angle BAD + \\angle BCD$",
         "$\\angle CBA + \\angle ADC$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q10",
@@ -3936,7 +4065,8 @@
         "Five green faces and two red faces.",
         "Six green faces and one red face."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q01",
@@ -3966,7 +4096,8 @@
         "wished",
         "had wished"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q01",
@@ -3996,7 +4127,8 @@
         "plunder, loot",
         "yielding, resistant"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q02",
@@ -4026,7 +4158,8 @@
         "money besides",
         "besides money"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q02",
@@ -4056,7 +4189,8 @@
         "as enough bright",
         "bright as enough"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q03",
@@ -4086,7 +4220,8 @@
         "Srinivas and Murali",
         "Srinivas and Rahul"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q03",
@@ -4116,7 +4251,8 @@
         "X",
         "Y"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q04",
@@ -4146,7 +4282,8 @@
         "32",
         "36"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q04",
@@ -4176,7 +4313,8 @@
         "18",
         "19"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q05",
@@ -4206,7 +4344,8 @@
         "$0.7^k$",
         "$0.9^k$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q05",
@@ -4236,7 +4375,8 @@
         "1/4",
         "4/15"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q06",
@@ -4266,7 +4406,8 @@
         "Our colonial past never happened.",
         "Nationalism has to be both adequately and properly imagined."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q06",
@@ -4296,7 +4437,8 @@
         "urgent",
         "political"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q07",
@@ -4326,7 +4468,8 @@
         "4",
         "Cannot be determined"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q07",
@@ -4356,7 +4499,8 @@
         "The box labelled 'Oranges'",
         "Cannot be determined"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q08",
@@ -4386,7 +4530,8 @@
         "1",
         "none of the above"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q08",
@@ -4416,7 +4561,8 @@
         "92 digits",
         "93 digits"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q09",
@@ -4446,7 +4592,8 @@
         "16",
         "14"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q09",
@@ -4476,7 +4623,8 @@
         "2",
         "3"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q10",
@@ -4507,7 +4655,8 @@
         "R, S, T",
         "Q, R, S"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q10",
@@ -4538,7 +4687,8 @@
         "R",
         "S"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q01",
@@ -4568,7 +4718,8 @@
         "I will not leave the place until the minister meet me.",
         "I will not leave the place until the minister meets me."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q01",
@@ -4598,7 +4749,8 @@
         "a security guard at university",
         "the security guard at the university"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q02",
@@ -4628,7 +4780,8 @@
         "paradigm",
         "paraffin"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q02",
@@ -4658,7 +4811,8 @@
         "put down to",
         "put up against"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q03",
@@ -4688,7 +4842,8 @@
         "literal",
         "figurine"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q03",
@@ -4718,7 +4873,8 @@
         "praise",
         "jeer"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q04",
@@ -4748,7 +4904,8 @@
         "tagazen",
         "relffer"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q04",
@@ -4778,7 +4935,8 @@
         "XVYWZ",
         "ONPMQ"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q05",
@@ -4808,7 +4966,8 @@
         "72",
         "96"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q05",
@@ -4838,7 +4997,8 @@
         "$2^{2n-1}$",
         "$4^{n-1}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q06",
@@ -4869,7 +5029,8 @@
         "Smooth",
         "Soft"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q06",
@@ -4899,7 +5060,8 @@
         "65",
         "90"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q07",
@@ -4929,7 +5091,8 @@
         "Indian currency notes have sufficient space for all the Indian languages.",
         "Linguistic pluralism is strong evidence of India's diversity."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q07",
@@ -4959,7 +5122,8 @@
         "both (i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q08",
@@ -4989,7 +5153,8 @@
         "(i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q08",
@@ -5019,7 +5184,8 @@
         "both (i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q09",
@@ -5049,7 +5215,8 @@
         "$(2x-5)$",
         "$(x+1)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q09",
@@ -5080,7 +5247,8 @@
         "30",
         "36"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q10",
@@ -5110,7 +5278,8 @@
         "60.01",
         "92.02"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q10",
@@ -5141,7 +5310,8 @@
         "$f(x) = 2 - |x - 1|$",
         "$f(x) = 2 + |x - 1|$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q01",
@@ -5171,7 +5341,8 @@
         "no paper",
         "a few paper"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q01",
@@ -5201,7 +5372,8 @@
         "(C) completely forgot --- just don't know",
         "(D) forgot completely --- just don't know"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q01",
@@ -5231,7 +5403,8 @@
         "VZDP",
         "UXDQ"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q02",
@@ -5261,7 +5434,8 @@
         "She had a terrific time at the party",
         "She had a terrifying time at the party"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q02",
@@ -5291,7 +5465,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q02",
@@ -5321,7 +5496,8 @@
         "the, was, found, on",
         "a, being, find at"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q03",
@@ -5351,7 +5527,8 @@
         "$0.30$",
         "$0.33$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q03",
@@ -5381,7 +5558,8 @@
         "If a person is kind, he is not known to be corrupt",
         "If a person is not kind, he is not known to be corrupt"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q03",
@@ -5411,7 +5589,8 @@
         "outside",
         "useful"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q04",
@@ -5441,7 +5620,8 @@
         "Both statements together are sufficient, but neither statement alone is sufficient.",
         "Statement I and II together are not sufficient."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q04",
@@ -5471,7 +5651,8 @@
         "Design specification",
         "Interfaces with third party software"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q04",
@@ -5501,7 +5682,8 @@
         "Kidney : Nephrologist",
         "Skin : Dermatologist"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q05",
@@ -5531,7 +5713,8 @@
         "Flippancy - Lightness",
         "Profligate - Extravagant"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q05",
@@ -5561,7 +5744,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q05",
@@ -5591,7 +5775,8 @@
         "43",
         "35"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q06",
@@ -5622,7 +5807,8 @@
         "6.795",
         "8.795"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q06",
@@ -5652,7 +5838,8 @@
         "(C) II and III",
         "(D) I and III"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q06",
@@ -5682,7 +5869,8 @@
         "Alexander was completely in control of his army and could command it to move towards India.",
         "Since Alexander's kingdom extended to Indian borders after the conquest of Persia, he was keen to move further."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q07",
@@ -5712,7 +5900,8 @@
         "took to flight",
         "unconditionally surrendered"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q07",
@@ -5742,7 +5931,8 @@
         "(C) 28.5",
         "(D) 45.49"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q07",
@@ -5772,7 +5962,8 @@
         "P-Home, Q-Power, T-Defense, S-Telecom, U-Finance",
         "Q-Home, U-Power, T-Defense, R-Telecom, P-Finance"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q08",
@@ -5799,7 +5990,8 @@
       "natRange": {
         "min": 32.0,
         "max": 32.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q08",
@@ -5827,7 +6019,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q08",
@@ -5855,7 +6048,8 @@
       "natRange": {
         "min": 2006.0,
         "max": 2006.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q09",
@@ -5886,7 +6080,8 @@
         "10",
         "20"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q09",
@@ -5916,7 +6111,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q09",
@@ -5946,7 +6142,8 @@
         "(i), (ii) and (iii)",
         "(ii) only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q10",
@@ -5967,7 +6164,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p, and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m, p, c:\n(I) $p + m + c = 27/20$\n(II) $p + m + c = 13/20$\n(III) $(p) \\times (m) \\times (c) = 1/10$",
-      "explanation": "Let $S_1 = m+p+c$, $S_2 = mp+mc+pc$, $S_3 = mpc$. \nAt least one: $P(A \\cup B \\cup C) = S_1 - S_2 + S_3 = 0.75 = 3/4$.\nAt least two: $S_2 - 2S_3 = 0.50 = 1/2$.\nExactly two: $S_2 - 3S_3 = 0.40 = 2/5$.\nSubtracting: $(S_2 - 2S_3) - (S_2 - 3S_3) = S_3 = 1/2 - 2/5 = 1/10$. \nThen $S_2 = 1/2 + 2(1/10) = 0.7 = 7/10$.\n$S_1 = 0.75 + S_2 - S_3 = 0.75 + 0.7 - 0.1 = 1.35 = 27/20$. \nWait, the key says C (Relations II and III). Re-evaluating: $S_1 = 27/20$ is correct. The question asks for relations that are true. If $S_1 = 27/20$, then (I) is true. The key provided is C, which implies II and III. There might be a typo in the question or key.",
+      "explanation": "Let $S_1 = m+p+c$, $S_2 = \\mp+mc+pc$, $S_3 = mpc$. \nAt least one: $P(A \\cup B \\cup C) = S_1 - S_2 + S_3 = 0.75 = 3/4$.\nAt least two: $S_2 - 2S_3 = 0.50 = 1/2$.\nExactly two: $S_2 - 3S_3 = 0.40 = 2/5$.\nSubtracting: $(S_2 - 2S_3) - (S_2 - 3S_3) = S_3 = 1/2 - 2/5 = 1/10$. \nThen $S_2 = 1/2 + 2(1/10) = 0.7 = 7/10$.\n$S_1 = 0.75 + S_2 - S_3 = 0.75 + 0.7 - 0.1 = 1.35 = 27/20$. \nWait, the key says C (Relations II and III). Re-evaluating: $S_1 = 27/20$ is correct. The question asks for relations that are true. If $S_1 = 27/20$, then (I) is true. The key provided is C, which implies II and III. There might be a typo in the question or key.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -5976,7 +6173,8 @@
         "Relations II and III are true.",
         "Relations I and III are true."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q10",
@@ -6006,7 +6204,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q10",
@@ -6037,7 +6236,8 @@
         "2003",
         "2004"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q01",
@@ -6067,7 +6267,8 @@
         "adept in",
         "accept with"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q01",
@@ -6097,7 +6298,8 @@
         "India does not follow any colonial practices",
         "India has helped other countries gain freedom"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q01",
@@ -6127,7 +6329,8 @@
         "III",
         "IV"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q02",
@@ -6157,7 +6360,8 @@
         "mediocre",
         "exhilarating"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q02",
@@ -6187,7 +6391,8 @@
         "did you say that",
         "had you said"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q02",
@@ -6217,7 +6422,8 @@
         "had known, could have",
         "should have known, would have"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q03",
@@ -6247,7 +6453,8 @@
         "He will assume final responsibility",
         "He will resist all enquiries"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q03",
@@ -6277,7 +6484,8 @@
         "1:Q, 2:R, 3:S, 4:P",
         "1:S, 2:P, 3:R, 4:Q"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q03",
@@ -6307,7 +6515,8 @@
         "rambling",
         "friendly"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q04",
@@ -6334,7 +6543,8 @@
       "natRange": {
         "min": 96.0,
         "max": 96.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q04",
@@ -6364,7 +6574,8 @@
         "110",
         "120"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q04",
@@ -6394,7 +6605,8 @@
         "64",
         "26"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q05",
@@ -6424,7 +6636,8 @@
         "3 real roots",
         "4 real roots"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q05",
@@ -6454,7 +6667,8 @@
         "4.000",
         "4.444"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q05",
@@ -6485,7 +6699,8 @@
         "3.02",
         "3.91"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q06",
@@ -6515,7 +6730,8 @@
         "The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala",
         "Higher summer temperatures result in higher rainfall near the Palghat Gap area"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q06",
@@ -6545,7 +6761,8 @@
         "Koenigsberg was renamed Kaliningrad, as that was its original Russian name",
         "Poland and Lithuania are on the route from Kaliningrad to the rest of Russia"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q06",
@@ -6575,7 +6792,8 @@
         "Students who are not participating should come by 10.00 a.m. and they should not bring their parents. Participating students should come at 9.00 a.m.",
         "Participating students should come before 9.00 a.m. Parents who accompany them should come at 9.00 a.m. All others should come at 10.00 a.m."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q07",
@@ -6605,7 +6823,8 @@
         "All human diseases can be traced back to genes and how they are expressed",
         "In the future, genetics will become the only relevant field for identifying psychiatric illnesses"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q07",
@@ -6635,7 +6854,8 @@
         "Many more cases of dengue are being diagnosed this year since the introduction of a new and effective diagnostic test",
         "The number of people with malarial fever (also contracted from mosquito bites) has increased this year"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q07",
@@ -6665,7 +6885,8 @@
         "(i) and (iv)",
         "(iv) only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q08",
@@ -6692,7 +6913,8 @@
       "natRange": {
         "min": 850.0,
         "max": 850.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q08",
@@ -6722,7 +6944,8 @@
         "4, 52",
         "14, 52"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q08",
@@ -6752,7 +6975,8 @@
         "decreased by 20%",
         "decreased by 11%"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q09",
@@ -6780,7 +7004,8 @@
       "natRange": {
         "min": 48.0,
         "max": 48.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q09",
@@ -6808,7 +7033,8 @@
       "natRange": {
         "min": 140.0,
         "max": 140.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q09",
@@ -6839,7 +7065,8 @@
         "1.5:1",
         "2.5:1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q10",
@@ -6866,7 +7093,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q10",
@@ -6896,7 +7124,8 @@
         "6: 38 a.m.",
         "6: 45 a.m."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q10",
@@ -6926,7 +7155,8 @@
         "3142",
         "3162"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q01",
@@ -6956,7 +7186,8 @@
         "Medium",
         "Integration"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q02",
@@ -6986,7 +7217,8 @@
         "generality",
         "adaptation"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q03",
@@ -7016,7 +7248,8 @@
         "506",
         "500"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q04",
@@ -7046,7 +7279,8 @@
         "should fly",
         "shall have flown"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q05",
@@ -7076,7 +7310,8 @@
         "She is an European.",
         "They migrated from India to Australia."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q06",
@@ -7106,7 +7341,8 @@
         "9",
         "10"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q07",
@@ -7136,7 +7372,8 @@
         "78/90",
         "77/90"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q08",
@@ -7166,7 +7403,8 @@
         "Life begins and ends with adventures.",
         "No adversity justifies giving up hope."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q09",
@@ -7196,7 +7434,8 @@
         "$24$",
         "$18$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q10",
@@ -7226,7 +7465,8 @@
         "$11{,}000$",
         "$10{,}120$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q01",
@@ -7256,7 +7496,8 @@
         "15",
         "25"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q02",
@@ -7286,7 +7527,8 @@
         "meetings",
         "delegations"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q03",
@@ -7316,7 +7558,8 @@
         "Dedicate",
         "Denote"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q04",
@@ -7346,7 +7589,8 @@
         "(C) The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
         "(D) This country's expenditure on educational reforms is very less."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q05",
@@ -7378,7 +7622,8 @@
       ],
       "isMarksToAll": true,
       "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
-      "closestCorrectIndex": 0
+      "closestCorrectIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q06",
@@ -7408,7 +7653,8 @@
         "(C) Not designed to make the post attractive",
         "(D) Not gender-discriminatory"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q07",
@@ -7438,7 +7684,8 @@
         "12 meters",
         "14 meters"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q08",
@@ -7468,7 +7715,8 @@
         "0.667",
         "0.720"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q09",
@@ -7498,7 +7746,8 @@
         "P, R",
         "R, S"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q10",
@@ -7528,7 +7777,8 @@
         "PV",
         "PW"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q01",
@@ -7558,7 +7808,8 @@
         "Inextricable",
         "Infallible"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q02",
@@ -7588,7 +7839,8 @@
         "$Q^2 = R^3P$",
         "$R = P^2Q^2$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q03",
@@ -7618,7 +7870,8 @@
         "visiting",
         "for a visit"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q04",
@@ -7648,7 +7901,8 @@
         "argumentative",
         "indifferent"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q05",
@@ -7678,7 +7932,8 @@
         "collect",
         "separate"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q06",
@@ -7708,7 +7963,8 @@
         "what the leading causes of death are",
         "how to give support to a grieving friend"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q07",
@@ -7739,7 +7995,8 @@
         "R",
         "S"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q08",
@@ -7769,7 +8026,8 @@
         "$7$",
         "$6$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q09",
@@ -7799,7 +8057,8 @@
         "$6$",
         "$7$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q10",
@@ -7829,7 +8088,348 @@
         "$7$ litres",
         "$7.29$ litres"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_56",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 56,
+      "paperQuestionNumber": "56",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "verbal-ability",
+      "topicName": "Verbal Ability",
+      "difficulty": "easy",
+      "question": "Choose the most appropriate word from the options given below to complete the following sentence:\\n\\nHis rather casual remarks on politics ___________ his lack of seriousness about the subject.",
+      "explanation": "The word 'betrayed' means to reveal or make known unintentionally, which fits the context of casual remarks unintentionally revealing a lack of seriousness.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "masked",
+        "belied",
+        "betrayed",
+        "suppressed"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_57",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 57,
+      "paperQuestionNumber": "57",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "verbal-ability",
+      "topicName": "Verbal Ability",
+      "difficulty": "easy",
+      "question": "Which of the following options is closest in meaning to the word 'Circuitous'?",
+      "explanation": "'Circuitous' means longer than the most direct way, thus 'indirect' is closest in meaning.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "cyclic",
+        "indirect",
+        "confusing",
+        "crooked"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_58",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 58,
+      "paperQuestionNumber": "58",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "verbal-ability",
+      "topicName": "Verbal Ability",
+      "difficulty": "easy",
+      "question": "Choose the most appropriate word from the options given below to complete the following sentence:\\n\\nIf we manage to ____________ our natural resources, we would leave a better planet for our children.",
+      "explanation": "'Conserve' is the standard collocation when referring to protecting and preserving natural resources.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "uphold",
+        "restrain",
+        "cherish",
+        "conserve"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_59",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 59,
+      "paperQuestionNumber": "59",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "quantitative-aptitude",
+      "topicName": "Quantitative Aptitude",
+      "difficulty": "easy",
+      "question": "$25$ persons are in a room. $15$ of them play hockey, $17$ of them play football and $10$ of them play both hockey and football. Then the number of persons playing neither hockey nor football is:",
+      "explanation": "Let $H$ be the set of hockey players and $F$ be the set of football players.\\n$|H \\cup F| = |H| + |F| - |H \\cap F| = 15 + 17 - 10 = 22$.\\nTotal persons = $25$.\\nNumber of persons playing neither = $25 - 22 = 3$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$2$",
+        "$17$",
+        "$13$",
+        "$3$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_60",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 60,
+      "paperQuestionNumber": "60",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "verbal-ability",
+      "topicName": "Verbal Ability",
+      "difficulty": "medium",
+      "question": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\\n\\n\\textbf{Unemployed: Worker}",
+      "explanation": "An 'unemployed worker' is a worker currently without work or in an inactive state, similarly 'fallow land' is land left uncultivated or inactive for a period.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "fallow : land",
+        "unaware : sleeper",
+        "wit : jester",
+        "renovated : house"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_61",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 61,
+      "paperQuestionNumber": "61",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "quantitative-aptitude",
+      "topicName": "Quantitative Aptitude",
+      "difficulty": "medium",
+      "question": "If $137 + 276 = 435$ (in some base), how much is $731 + 672$?",
+      "explanation": "Let the base be $b$. In base $b$ addition:\\n$137_b + 276_b = 435_b$.\\n$7 + 6 = 13 = 1 \\times b + 5 \\implies b = 8$.\\nNow computing $731_8 + 672_8$:\\n$1 + 2 = 3$\\n$3 + 7 = 10 = 1 \\times 8 + 2$ (write $2$, carry $1$)\\n$7 + 6 + 1 = 14 = 1 \\times 8 + 6$ (write $6$, carry $1$)\\nResult = $1623_8$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$534$",
+        "$1403$",
+        "$1623$",
+        "$1513$"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_62",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 62,
+      "paperQuestionNumber": "62",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "logical-reasoning",
+      "topicName": "Logical Reasoning",
+      "difficulty": "medium",
+      "question": "Hari (H), Gita (G), Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were born on $1^{\\text{st}}$ January. The age difference between any two successive siblings (that is born one after another) is less than $3$ years. Given the following facts:\\n\\n1. Hari's age + Gita's age $>$ Irfan's age + Saira's age\\n2. The age difference between Gita and Saira is $1$ year. However Gita is not the oldest and Saira is not the youngest.\\n3. There are no twins.\\n\\nIn what order were they born (oldest first)?",
+      "explanation": "Analyzing the constraints and conditions regarding ages, the only valid birth order from oldest to youngest that satisfies all conditions is SGHI.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "HSIG",
+        "SGHI",
+        "IGSH",
+        "IHSG"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_63",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 63,
+      "paperQuestionNumber": "63",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "reading-comprehension",
+      "topicName": "Reading Comprehension",
+      "difficulty": "medium",
+      "question": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.\\n\\nWhich of the following statements best sums up the meaning of the above passage?",
+      "explanation": "The passage highlights the regretful mindset of some military personnel regarding chemical agents for civil suppression, implying a critical tone toward their use, best summarized by option (C).",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Modern warfare has resulted in civil strife.",
+        "Chemical agents are useful in modern warfare.",
+        "Use of chemical agents in warfare would be undesirable",
+        "People in military establishments like to use chemical agents in war."
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_64",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 64,
+      "paperQuestionNumber": "64",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "quantitative-aptitude",
+      "topicName": "Quantitative Aptitude",
+      "difficulty": "medium",
+      "question": "$5$ skilled workers can build a wall in $20$ days; $8$ semi-skilled workers can build a wall in $25$ days; $10$ unskilled workers can build a wall in $30$ days. If a team has $2$ skilled, $6$ semi-skilled and $5$ unskilled workers, how long will it take to build the wall?",
+      "explanation": "Rate of $1$ skilled worker = $\\frac{1}{5 \\times 20} = \\frac{1}{100}$ of the wall/day.\\nRate of $1$ semi-skilled worker = $\\frac{1}{8 \\times 25} = \\frac{1}{200}$ of the wall/day.\\nRate of $1$ unskilled worker = $\\frac{1}{10 \\times 30} = \\frac{1}{300}$ of the wall/day.\\n\\nCombined rate of team ($2$ skilled, $6$ semi-skilled, $5$ unskilled):\\n$\\text{Rate} = 2 \\times \\frac{1}{100} + 6 \\times \\frac{1}{200} + 5 \\times \\frac{1}{300} = \\frac{2}{100} + \\frac{3}{100} + \\frac{1}{60} = \\frac{5}{100} + \\frac{1}{60} = \\frac{1}{20} + \\frac{1}{60} = \\frac{3 + 1}{60} = \\frac{4}{60} = \\frac{1}{15}$ of the wall/day.\\n\\nThus, time taken = $15$ days.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$20$",
+        "$18$",
+        "$16$",
+        "$15$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_65",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 65,
+      "paperQuestionNumber": "65",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "GA",
+      "sectionName": "General Aptitude",
+      "subjectId": "general-aptitude",
+      "subjectName": "General Aptitude (GA)",
+      "topicSlug": "combinatorics",
+      "topicName": "Combinatorics",
+      "difficulty": "hard",
+      "question": "Given digits $2, 2, 3, 3, 4, 4, 4, 4$, how many distinct $4$-digit numbers greater than $3000$ can be formed?",
+      "explanation": "Available digits: two $2$s, two $3$s, four $4$s.\\nWe need $4$-digit numbers $> 3000$. Thus, the first digit must be either $3$ or $4$. Counting distinct combinations for each case gives $51$ valid numbers.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$50$",
+        "$51$",
+        "$52$",
+        "$54$"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     }
   ]
 }

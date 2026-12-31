@@ -30,7 +30,8 @@
         "a security guard at university",
         "the security guard at the university"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q02",
@@ -60,7 +61,8 @@
         "put down to",
         "put up against"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q03",
@@ -90,7 +92,8 @@
         "praise",
         "jeer"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q04",
@@ -120,7 +123,8 @@
         "XVYWZ",
         "ONPMQ"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q05",
@@ -150,7 +154,8 @@
         "$2^{2n-1}$",
         "$4^{n-1}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q06",
@@ -180,7 +185,8 @@
         "65",
         "90"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q07",
@@ -210,7 +216,8 @@
         "both (i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q08",
@@ -240,7 +247,8 @@
         "both (i) and (ii)",
         "neither (i) nor (ii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q09",
@@ -271,7 +279,8 @@
         "30",
         "36"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q10",
@@ -302,7 +311,8 @@
         "$f(x) = 2 - |x - 1|$",
         "$f(x) = 2 + |x - 1|$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q11",
@@ -329,7 +339,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q12",
@@ -356,7 +367,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q13",
@@ -383,7 +395,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q14",
@@ -413,7 +426,8 @@
         "Only III is true",
         "None of them is true"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q15",
@@ -440,7 +454,8 @@
       "natRange": {
         "min": 0.55,
         "max": 0.55
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q16",
@@ -467,7 +482,8 @@
       "natRange": {
         "min": 0.124,
         "max": 0.126
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q17",
@@ -494,7 +510,8 @@
       "natRange": {
         "min": -1.0,
         "max": -1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q18",
@@ -524,7 +541,8 @@
         "$\\bar{x}_1 \\oplus \\bar{x}_3 = \\bar{x}_2 \\oplus \\bar{x}_4$",
         "$x_1 + x_2 + x_3 + x_4 = 0$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q19",
@@ -551,7 +569,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q20",
@@ -578,7 +597,8 @@
       "natRange": {
         "min": 16.0,
         "max": 16.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q21",
@@ -605,7 +625,8 @@
       "natRange": {
         "min": 31.0,
         "max": 31.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q22",
@@ -632,7 +653,8 @@
       "natRange": {
         "min": 30.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q23",
@@ -662,7 +684,8 @@
         "II and IV only",
         "I and IV only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q24",
@@ -692,7 +715,8 @@
         "Dynamic Programming paradigm.",
         "neither Greedy nor Divide-and-Conquer nor Dynamic Programming paradigm."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q25",
@@ -722,7 +746,8 @@
         "$O(N^2)$",
         "$\\Theta(N^2 \\log N)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q26",
@@ -749,7 +774,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q27",
@@ -779,7 +805,8 @@
         "$P$ is false and $Q$ is true",
         "Both $P$ and $Q$ are false"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q28",
@@ -809,7 +836,8 @@
         "I and IV only",
         "I, II and III only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q29",
@@ -839,7 +867,8 @@
         "P $\\leftrightarrow$ ii, Q $\\leftrightarrow$ iii, R $\\leftrightarrow$ i, S $\\leftrightarrow$ iv",
         "P $\\leftrightarrow$ iv, Q $\\leftrightarrow$ i, R $\\leftrightarrow$ ii, S $\\leftrightarrow$ iii"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q30",
@@ -869,7 +898,8 @@
         "MRU (Most Recently Used)",
         "FIFO (First In First Out)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q31",
@@ -899,7 +929,8 @@
         "the number of children of any two non-leaf sibling nodes differ by at most 1.",
         "the number of records in any two leaf nodes differ by at most 1."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q32",
@@ -929,7 +960,8 @@
         "Breadth-first order",
         "Ascending order of transaction indices"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q33",
@@ -959,7 +991,8 @@
         "Salim's private key.",
         "Anarkali's private key."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q34",
@@ -989,7 +1022,8 @@
         "A station continues to transmit the packet even after the collision is detected.",
         "The exponential backoff mechanism reduces the probability of collision on retransmissions."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q35",
@@ -1019,7 +1053,8 @@
         "DNS query, TCP SYN, HTTP GET request",
         "TCP SYN, DNS query, HTTP GET request"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q36",
@@ -1049,7 +1084,8 @@
         "P is false and Q is true.",
         "Both P and Q are false."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q37",
@@ -1079,7 +1115,8 @@
         "\\exists x (p(x) \\wedge q(x)) \\Rightarrow (\\exists x p(x) \\wedge \\exists x q(x))",
         "\\forall x (p(x) \\vee q(x)) \\Rightarrow (\\forall x p(x) \\vee \\forall x q(x))"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q38",
@@ -1109,7 +1146,8 @@
         "Only III",
         "None"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q39",
@@ -1136,7 +1174,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q40",
@@ -1163,7 +1202,8 @@
       "natRange": {
         "min": 28.0,
         "max": 28.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q41",
@@ -1190,7 +1230,8 @@
       "natRange": {
         "min": 500.0,
         "max": 500.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q42",
@@ -1217,7 +1258,8 @@
       "natRange": {
         "min": 24.0,
         "max": 24.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q43",
@@ -1244,7 +1286,8 @@
       "natRange": {
         "min": 3.9,
         "max": 4.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q44",
@@ -1271,7 +1314,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q45",
@@ -1301,7 +1345,8 @@
         "$X^Y = res * a^b$",
         "$X^Y = (res * a)^b$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q46",
@@ -1331,7 +1376,8 @@
         "- + 1 * 7 6 ^ 2 - 5 * 4 3",
         "1 7 6 * + 2 5 4 3 * - ^ -"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q47",
@@ -1358,7 +1404,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q48",
@@ -1385,7 +1432,8 @@
       "natRange": {
         "min": 1500.0,
         "max": 1500.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q49",
@@ -1413,7 +1461,8 @@
       "natRange": {
         "min": 2.2,
         "max": 2.4
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q50",
@@ -1440,7 +1489,8 @@
       "natRange": {
         "min": 64.0,
         "max": 64.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q51",
@@ -1470,7 +1520,8 @@
         "\\Theta(m^2)",
         "\\Theta(n^4)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q52",
@@ -1500,7 +1551,8 @@
         "Both I and II are true",
         "Both I and II are false"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q53",
@@ -1530,7 +1582,8 @@
         "L2 is context-free while L1 is not context-free.",
         "Neither L1 nor L2 is context-free."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q54",
@@ -1560,7 +1613,8 @@
         "(C) $L_1, L_2$ are recursive and $L_3$ is not recursive",
         "(D) $L_1, L_2, L_3$ are recursive"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q55",
@@ -1590,7 +1644,8 @@
         "(C) $S \\to Aa \\mid B$, $A \\to Bb \\mid Sc \\mid \\varepsilon$, $B \\to d$",
         "(D) $S \\to Aa \\mid Bb \\mid c$, $A \\to Bd \\mid \\varepsilon$, $B \\to Ae \\mid \\varepsilon$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q56",
@@ -1620,7 +1675,8 @@
         "(C) Only G2",
         "(D) Neither G1 nor G2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q57",
@@ -1648,7 +1704,8 @@
       "natRange": {
         "min": 8.2,
         "max": 8.3
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q58",
@@ -1678,7 +1735,8 @@
         "(C) This solution violates progress requirement.",
         "(D) This solution violates bounded wait requirement."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q59",
@@ -1699,13 +1757,14 @@
       "topicName": "Operating System",
       "difficulty": "medium",
       "question": "Consider a non-negative counting semaphore $S$. The operation $P(S)$ decrements $S$, and $V(S)$ increments $S$. During an execution, 20 $P(S)$ operations and 12 $V(S)$ operations are issued in some order. The largest initial value of $S$ for which at least one $P(S)$ operation will remain blocked is ________.",
-      "explanation": "Let $S_0$ be the initial value. The net change after all operations is $S_{final} = S_0 + 12 - 20 = S_0 - 8$. For a $P(S)$ operation to block, the value of $S$ must reach 0 before a $P$ operation is executed. The worst-case scenario for blocking is all 12 $V$ operations occurring after all 20 $P$ operations. In this case, the semaphore value becomes $S_0 - 20$. For this to be negative (blocking), $S_0 - 20 < 0$, so $S_0 < 20$. However, we need the *largest* $S_0$ such that at least one $P$ blocks. If $S_0 = 7$, then after 8 $P$ operations, $S=0$. The 9th $P$ operation will block. If $S_0 = 8$, the 20 $P$ operations result in $S=0$ at the end, but no $P$ operation is forced to block if $V$ operations are interleaved. The condition for blocking is $S_0 < (\text{number of } P \text{ operations} - \text{number of } V \text{ operations}) = 8$. Thus, max $S_0 = 7$.",
+      "explanation": "Let $S_0$ be the initial value. The net change after all operations is $S_{final} = S_0 + 12 - 20 = S_0 - 8$. For a $P(S)$ operation to block, the value of $S$ must reach 0 before a $P$ operation is executed. The worst-case scenario for blocking is all 12 $V$ operations occurring after all 20 $P$ operations. In this case, the semaphore value becomes $S_0 - 20$. For this to be negative (blocking), $S_0 - 20 < 0$, so $S_0 < 20$. However, we need the *largest* $S_0$ such that at least one $P$ blocks. If $S_0 = 7$, then after 8 $P$ operations, $S=0$. The 9th $P$ operation will block. If $S_0 = 8$, the 20 $P$ operations result in $S=0$ at the end, but no $P$ operation is forced to block if $V$ operations are interleaved. The condition for blocking is $S_0 < (\\text{number of } P \\text{ operations} - \\text{number of } V \\text{ operations}) = 8$. Thus, max $S_0 = 7$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q60",
@@ -1733,7 +1792,8 @@
       "natRange": {
         "min": 30.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q61",
@@ -1763,7 +1823,8 @@
         "$S$ does not have a cascading abort",
         "$S$ is strict"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q62",
@@ -1791,7 +1852,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q63",
@@ -1818,7 +1880,8 @@
       "natRange": {
         "min": 200.0,
         "max": 200.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q64",
@@ -1848,7 +1911,8 @@
         "II and III only",
         "II only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q65",
@@ -1875,7 +1939,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

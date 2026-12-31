@@ -30,7 +30,8 @@
         "Inextricable",
         "Infallible"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q02",
@@ -60,7 +61,8 @@
         "$Q^2 = R^3P$",
         "$R = P^2Q^2$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q03",
@@ -90,7 +92,8 @@
         "visiting",
         "for a visit"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q04",
@@ -120,7 +123,8 @@
         "argumentative",
         "indifferent"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q05",
@@ -150,7 +154,8 @@
         "collect",
         "separate"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q06",
@@ -180,7 +185,8 @@
         "what the leading causes of death are",
         "how to give support to a grieving friend"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q07",
@@ -211,7 +217,8 @@
         "R",
         "S"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q08",
@@ -241,7 +248,8 @@
         "$7$",
         "$6$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q09",
@@ -271,7 +279,8 @@
         "$6$",
         "$7$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q10",
@@ -301,7 +310,8 @@
         "$7$ litres",
         "$7.29$ litres"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q11",
@@ -331,7 +341,8 @@
         "the lexical analysis of the program",
         "dataflow analysis"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q12",
@@ -361,7 +372,9 @@
         "stop incoming traffic from a specific IP address but allow outgoing traffic to the same IP address",
         "block TCP traffic from a specific user on a multi-user system during 9:00PM and 5:00AM"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2011_S1_Q13",
@@ -391,7 +404,8 @@
         "1/2",
         "2/3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q14",
@@ -421,7 +435,9 @@
         "m1: SMTP m2: POP m3: HTTP",
         "m1: POP m2: SMTP m3: IMAP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2011_S1_Q15",
@@ -452,7 +468,9 @@
         "4333",
         "4667"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2011_S1_Q16",
@@ -482,7 +500,8 @@
         "$t_1 < t_2$",
         "nothing can be said about the relation between $t_1$ and $t_2$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q17",
@@ -512,7 +531,9 @@
         "$287.80$",
         "$122.40$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2011_S1_Q18",
@@ -542,7 +563,8 @@
         "Deterministic single-tape Turing machine and Non-deterministic single-tape Turing machine",
         "Single-tape Turing machine and multi-tape Turing machine"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q19",
@@ -572,7 +594,9 @@
         "Automatically redirect to another page upon download",
         "Display the client time as part of the page"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2011_S1_Q20",
@@ -602,7 +626,8 @@
         "Goals of Implementation",
         "Algorithms for Software Implementation"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q21",
@@ -632,7 +657,8 @@
         "Interrupt from Keyboard",
         "Interrupt from CPU temperature sensor"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q22",
@@ -662,7 +688,8 @@
         "UID is a candidate key if all students are from the same country",
         "If S is a superkey such that $S \\cap UID$ is NULL then $S \\cup UID$ is also a superkey"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q23",
@@ -693,7 +720,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q24",
@@ -723,7 +751,8 @@
         "$(\\overline{P}.Q+R)$",
         "$(P.Q+R)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q25",
@@ -753,7 +782,8 @@
         "512",
         "258"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q26",
@@ -783,7 +813,8 @@
         "On per-thread basis, the OS does not maintain virtual memory state",
         "On per-thread basis, the OS maintains only scheduling and accounting information"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q27",
@@ -814,7 +845,8 @@
         "(C) $Q_3$ is planar while $K_3$ is not",
         "(D) Neither $K_4$ nor $Q_3$ is planar"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q28",
@@ -844,7 +876,8 @@
         "(C) $R \\ge 0$",
         "(D) $R > 0$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q29",
@@ -874,7 +907,8 @@
         "(C) Non-deterministic pushdown automata",
         "(D) Turing machine"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q30",
@@ -904,7 +938,8 @@
         "(C) $23\\text{ ns}$",
         "(D) $35\\text{ ns}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q31",
@@ -934,7 +969,8 @@
         "(C) Register Indirect Scaled Addressing",
         "(D) Base Indexed Addressing"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q32",
@@ -964,7 +1000,8 @@
         "(C) 2011",
         "(D) 011"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q33",
@@ -995,7 +1032,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q34",
@@ -1025,7 +1063,8 @@
         "(C) $\\Sigma^* - P$",
         "(D) $\\Sigma^* - Q$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q35",
@@ -1055,7 +1094,8 @@
         "(C) The algorithm has a non-linear polynomial complexity and uses branch and bound paradigm",
         "(D) The algorithm uses divide and conquer paradigm"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q36",
@@ -1085,7 +1125,8 @@
         "(C) All the three languages are context free",
         "(D) Turing machines can be used to recognize all the languages"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q37",
@@ -1116,7 +1157,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q38",
@@ -1146,7 +1188,8 @@
         "$5.1$",
         "$6.7$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q39",
@@ -1176,7 +1219,8 @@
         "$n!$",
         "$\\frac{1}{n+1} \\cdot {}^{2n}C_n$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q40",
@@ -1206,7 +1250,8 @@
         "$P(x)$ is always true irrespective of the value of $x$",
         "$P(x)$ being true means that $x$ has exactly two factors other than $1$ and $x$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q41",
@@ -1236,7 +1281,8 @@
         "$-i$",
         "$i$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q42",
@@ -1266,7 +1312,8 @@
         "129",
         "257"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q43",
@@ -1296,7 +1343,8 @@
         "$\\mu_y = a\\mu_x + b$",
         "$\\sigma_y = a\\sigma_x + b$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q44",
@@ -1326,7 +1374,8 @@
         "1/4",
         "2/5"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q45",
@@ -1357,7 +1406,8 @@
         "6.33 ms",
         "7.33 ms"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q46",
@@ -1388,7 +1438,8 @@
         "$5$",
         "$3$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q47",
@@ -1418,7 +1469,8 @@
         "$f_2, f_3, f_1, f_4$",
         "$f_2, f_3, f_4, f_1$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q48",
@@ -1448,7 +1500,8 @@
         "$19000$",
         "$25000$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q49",
@@ -1478,7 +1531,8 @@
         "Hashing will outperform ordered indexing on Q1, but not on Q2",
         "Hashing will outperform ordered indexing on Q2, but not on Q1"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q50",
@@ -1508,7 +1562,8 @@
         "7, 3, 2",
         "1, 2, 3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q51",
@@ -1539,7 +1594,8 @@
         "1.1",
         "3.0"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q52",
@@ -1569,7 +1625,8 @@
         "$2^{n+1}$",
         "$2^{k+1}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q53",
@@ -1599,7 +1656,8 @@
         "6656 bits",
         "5376 bits"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q54",
@@ -1629,7 +1687,8 @@
         "1.25 s",
         "1.00 s"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q55",
@@ -1660,7 +1719,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q56",
@@ -1691,7 +1751,8 @@
         "5",
         "6"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q57",
@@ -1721,7 +1782,9 @@
         "(C) T2, T4, T5, T6",
         "(D) T2, T3, T4, T5"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2011_S1_Q58",
@@ -1751,7 +1814,8 @@
         "(C) 5",
         "(D) 3"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q59",
@@ -1781,7 +1845,8 @@
         "(C) 5",
         "(D) 2"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q60",
@@ -1811,7 +1876,8 @@
         "(C) 010",
         "(D) 011"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q61",
@@ -1841,7 +1907,8 @@
         "(C) 5",
         "(D) 6"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q62",
@@ -1872,7 +1939,8 @@
         "(7, 2, 0, 2, 5)",
         "(7, 2, 0, 2, 6)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q63",
@@ -1902,7 +1970,8 @@
         "10",
         "\\infty"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q64",
@@ -1933,7 +2002,8 @@
         "$6n - 11$",
         "$2n + 1$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q65",
@@ -1963,7 +2033,8 @@
         "31",
         "41"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     }
   ]
 }

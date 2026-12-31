@@ -30,7 +30,8 @@
         "Provide",
         "Disable"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q02",
@@ -61,7 +62,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q03",
@@ -91,7 +93,8 @@
         "2/3",
         "3/8"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q04",
@@ -121,7 +124,8 @@
         "10",
         "20"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q05",
@@ -151,7 +155,8 @@
         "When peacocks are not dancing, it is not raining.",
         "When it is not raining, peacocks do not dance."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q06",
@@ -181,7 +186,8 @@
         "P = Thirst; Q = Satiated",
         "P = Wet; Q = Critic"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q07",
@@ -212,7 +218,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q08",
@@ -243,7 +250,8 @@
         "Such a trip is possible for both (i) and (ii).",
         "Such a trip is possible neither for (i) nor for (ii)."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q09",
@@ -274,7 +282,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q10",
@@ -304,7 +313,8 @@
         "$\\frac{15}{36}$",
         "$\\frac{19}{36}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q11",
@@ -334,7 +344,8 @@
         "$(\\exists y)(\\exists x) ((x \\neq y) \\to (M(x, y) \\land \\neg M(y, x)))$",
         "$(\\forall y)(\\forall x) ((x \\neq y) \\to (M(x, y) \\land \\neg M(y, x)))$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q12",
@@ -365,7 +376,8 @@
         "I - N, II - M, III - L",
         "I - L, II - N, III - M"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q13",
@@ -395,7 +407,8 @@
         "Turing machine $M$ rejects all input strings in $\\{0,1\\}^* - L$",
         "Turing machine $M$ accepts all input strings in $L$ and rejects all input strings in $\\{0,1\\}^* - L$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q14",
@@ -425,7 +438,8 @@
         "$X$ is a Poisson random variable",
         "$X$ is a uniform random variable"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q15",
@@ -456,7 +470,8 @@
         "I – N, II – M, III – L",
         "I – N, II – L, III – M"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q16",
@@ -486,7 +501,8 @@
         "$a + a' = 1$",
         "$a . b = b . a$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q17",
@@ -516,7 +532,8 @@
         "A dynamically allocated array of integers created using malloc() function call",
         "Return address of a function"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q18",
@@ -546,7 +563,8 @@
         "S1 is true and S2 is false",
         "S1 is false and S2 is true"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q19",
@@ -577,7 +595,8 @@
         "Only P3 will compile without any error",
         "All three programs P1, P2, and P3 will compile without any error"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q20",
@@ -607,7 +626,8 @@
         "$T1$ writes $A$ and $T2$ reads $A$",
         "Both $T1$ and $T2$ write $A$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q21",
@@ -637,7 +657,8 @@
         "8",
         "16"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q22",
@@ -667,7 +688,9 @@
         "DHCP",
         "HTTP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2026_S2_Q23",
@@ -697,7 +720,8 @@
         "Round Robin Scheduling",
         "Priority Scheduling"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q24",
@@ -727,7 +751,8 @@
         "$\\log(n)$ , $n^{1/3}$ , $\\log(n!)$ , $2^{\\log(n)}$",
         "$2^{\\log(n)}$ , $n^{1/3}$ , $\\log(n)$ , $\\log(n!)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q25",
@@ -760,7 +785,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q26",
@@ -794,7 +820,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q27",
@@ -827,7 +854,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q28",
@@ -860,7 +888,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q29",
@@ -893,7 +922,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q30",
@@ -920,7 +950,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q31",
@@ -947,7 +978,8 @@
       "natRange": {
         "min": 24.0,
         "max": 24.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q32",
@@ -974,7 +1006,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q33",
@@ -1001,7 +1034,8 @@
       "natRange": {
         "min": 4094.0,
         "max": 4094.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q34",
@@ -1028,7 +1062,8 @@
       "natRange": {
         "min": -60.25,
         "max": -60.25
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q35",
@@ -1055,7 +1090,8 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q36",
@@ -1085,7 +1121,8 @@
         "0",
         "$\\frac{1}{n - 1}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q37",
@@ -1115,7 +1152,8 @@
         "$\\Theta(nm)$",
         "$\\Theta(n^3)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q38",
@@ -1145,7 +1183,8 @@
         "$\\Theta(n \\log(n))$",
         "$\\Theta(n^2)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q39",
@@ -1175,7 +1214,8 @@
         "Algorithm $B_2$ is correct, but algorithm $B_1$ is incorrect",
         "Both algorithms $B_1$ and $B_2$ are incorrect"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q40",
@@ -1205,7 +1245,8 @@
         "$A'.B' + A.B$",
         "$A'$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q41",
@@ -1235,7 +1276,8 @@
         "4",
         "5"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q42",
@@ -1265,7 +1307,8 @@
         "Transitivity",
         "Augmentation and Transitivity"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q43",
@@ -1295,7 +1338,8 @@
         "000",
         "100"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q44",
@@ -1325,7 +1369,8 @@
         "64",
         "16"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q45",
@@ -1356,7 +1401,8 @@
         "B1:{a, b, c, e, f}, B2:{d, e}, B3:{c, e, f}, B4:∅",
         "B1:∅, B2:{d, e, f}, B3:{a, b, c, e, f}, B4:∅"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q46",
@@ -1386,7 +1432,8 @@
         "S1 is true and S2 is false",
         "S1 is false and S2 is true"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q47",
@@ -1420,7 +1467,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q48",
@@ -1454,7 +1502,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q49",
@@ -1487,7 +1536,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q50",
@@ -1520,7 +1570,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q51",
@@ -1554,7 +1605,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q52",
@@ -1587,7 +1639,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q53",
@@ -1614,7 +1667,8 @@
       "natRange": {
         "min": 16417.0,
         "max": 16417.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q54",
@@ -1641,7 +1695,8 @@
       "natRange": {
         "min": 1536.0,
         "max": 1536.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q55",
@@ -1668,7 +1723,9 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2026_S2_Q56",
@@ -1695,7 +1752,8 @@
       "natRange": {
         "min": 128.0,
         "max": 128.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q57",
@@ -1722,7 +1780,8 @@
       "natRange": {
         "min": 2.3,
         "max": 2.4
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q58",
@@ -1749,7 +1808,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q59",
@@ -1777,7 +1837,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q60",
@@ -1804,7 +1865,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q61",
@@ -1831,7 +1893,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q62",
@@ -1858,7 +1921,8 @@
       "natRange": {
         "min": 48.0,
         "max": 48.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q63",
@@ -1885,7 +1949,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q64",
@@ -1912,7 +1977,8 @@
       "natRange": {
         "min": 40.0,
         "max": 40.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q65",
@@ -1939,7 +2005,8 @@
       "natRange": {
         "min": 30.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

@@ -30,7 +30,8 @@
         "fare / fare",
         "fare / fair"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q02",
@@ -60,7 +61,8 @@
         "$\\frac{13}{6}$",
         "$\\frac{6}{13}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q03",
@@ -90,7 +92,8 @@
         "126",
         "-126"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q04",
@@ -120,7 +123,8 @@
         "Statement 2 and Statement 4",
         "Statement 3 and Statement 4"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q05",
@@ -151,7 +155,8 @@
         "Option (C) plates (Z, E/W, D)",
         "Option (D) plates (I, L, inverted Y)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q06",
@@ -181,7 +186,8 @@
         "Metrics are always counterproductive in organizations with good work culture",
         "Metrics are never useful in organizations with good work culture"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q07",
@@ -211,7 +217,8 @@
         "The number of boys who appeared for the test is less than the number of girls who appeared",
         "The number of boys who qualified the test is less than the number of girls who qualified"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q08",
@@ -241,7 +248,8 @@
         "$\\frac{19}{50}$",
         "$\\frac{23}{50}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q09",
@@ -271,7 +279,8 @@
         "U cannot be placed at a mid-point",
         "R cannot be placed at a corner"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q10",
@@ -302,7 +311,8 @@
         "$5$",
         "$3$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q11",
@@ -332,7 +342,8 @@
         "$f(n^2) = O(f(n)^2)$, when $f(n)$ is an exponential function",
         "$f(n^2) = \\Omega(f(n)^2)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q12",
@@ -363,7 +374,8 @@
         "$(ab^*b + ba^*a)^* (a^* + b^*)$",
         "$(ba^*a + ab^*b)^* (ab^* + ba^*)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q13",
@@ -393,7 +405,8 @@
         "Data flow analysis is necessary for run-time memory management.",
         "LR(1) parsing is sufficient for deterministic context-free languages."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q14",
@@ -423,7 +436,8 @@
         "Every relation has at least one non-prime attribute.",
         "BCNF decompositions preserve functional dependencies."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q15",
@@ -454,7 +468,8 @@
         "The best algorithm for the problem takes $\\theta(n^2)$ time in the worst case.",
         "It is not possible to reverse a singly linked list in $O(1)$ space."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q16",
@@ -484,7 +499,9 @@
         "$\\frac{2n}{m}$",
         "$\\frac{n}{2m}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2022_S1_Q17",
@@ -514,7 +531,8 @@
         "Polling based I/O transfer",
         "Programmed I/O transfer"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q18",
@@ -544,7 +562,8 @@
         "R1 = 0011 and R2 = 0100",
         "R1 = 1001 and R2 = 1111"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q19",
@@ -575,7 +594,8 @@
         "$S_1 = 1; S_2 = 0; S_3 = 0$",
         "$S_1 = 0; S_2 = 1; S_3 = 1$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q20",
@@ -605,7 +625,8 @@
         "Both Statement 1 and Statement 2 are correct.",
         "Both Statement 1 and Statement 2 are wrong."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q21",
@@ -635,7 +656,8 @@
         "10, 14, 11",
         "10, 10, 14"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q22",
@@ -666,7 +688,9 @@
         "6",
         "8"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2022_S1_Q23",
@@ -700,7 +724,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q24",
@@ -734,7 +759,8 @@
         0,
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q25",
@@ -767,7 +793,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q26",
@@ -800,7 +827,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q27",
@@ -834,7 +862,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q28",
@@ -861,7 +890,8 @@
       "natRange": {
         "min": 509.0,
         "max": 509.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q29",
@@ -888,7 +918,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q30",
@@ -915,7 +946,8 @@
       "natRange": {
         "min": 36.0,
         "max": 36.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q31",
@@ -942,7 +974,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q32",
@@ -969,7 +1002,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q33",
@@ -996,7 +1030,8 @@
       "natRange": {
         "min": 0.85,
         "max": 0.85
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q34",
@@ -1024,7 +1059,8 @@
       "natRange": {
         "min": -0.5,
         "max": -0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q35",
@@ -1051,7 +1087,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q36",
@@ -1081,7 +1118,8 @@
         "$\\frac{2x}{(1-x^2)^2} + \\frac{1}{1-x}$",
         "$\\frac{x}{(1-x^2)^2} + \\frac{1}{1-x}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q37",
@@ -1111,7 +1149,8 @@
         "$A^3$ divided by 3",
         "$A^3$ divided by 6"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q38",
@@ -1141,7 +1180,8 @@
         "The memory access time using a given inverted page table is always same for all incoming virtual addresses.",
         "In a system that uses hashed page tables, if two distinct virtual addresses V1 and V2 map to the same value while hashing, then the memory access time of these addresses will not be the same."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q39",
@@ -1171,7 +1211,8 @@
         "$T_4 \\to T_1 \\to T_3 \\to T_2$",
         "$T_3 \\to T_1 \\to T_4 \\to T_2$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q40",
@@ -1202,7 +1243,8 @@
         "P is 10:2^{10} decoder; Q is 5:2^5 decoder; T is 2:1 multiplexer",
         "P is 1:10 de-multiplexer; Q is 1:5 de-multiplexer; T is 2:1 multiplexer"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q41",
@@ -1232,7 +1274,8 @@
         "$B = 3C$",
         "$(B - C) > 0$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q42",
@@ -1262,7 +1305,8 @@
         "P = 4, Q = 12, R = 5, S = 4",
         "P = 3, Q = 7, R = 7, S = 3"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q43",
@@ -1292,7 +1336,8 @@
         "1 2 3\n4 5 6\n7 8 9",
         "1 2 3\n13 14 15\n25 26 27"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q44",
@@ -1323,7 +1368,8 @@
         "* - +",
         "P x +"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q45",
@@ -1353,7 +1399,8 @@
         "$L_{32} = -\\frac{1}{2}, U_{33} = 2, x_1 = 0$",
         "$L_{32} = -\\frac{1}{2}, U_{33} = -\\frac{1}{2}, x_1 = 0$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q46",
@@ -1387,7 +1434,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q47",
@@ -1421,7 +1469,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q48",
@@ -1455,7 +1504,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q49",
@@ -1489,7 +1539,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q50",
@@ -1524,7 +1575,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q51",
@@ -1558,7 +1610,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q52",
@@ -1590,7 +1643,8 @@
       ],
       "correctIndices": [
         0
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q53",
@@ -1625,7 +1679,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q54",
@@ -1659,7 +1714,8 @@
         0,
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q55",
@@ -1693,7 +1749,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q56",
@@ -1721,7 +1778,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q57",
@@ -1749,7 +1807,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q58",
@@ -1776,7 +1835,8 @@
       "natRange": {
         "min": 24.0,
         "max": 24.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q59",
@@ -1803,7 +1863,8 @@
       "natRange": {
         "min": 7.07,
         "max": 7.09
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q60",
@@ -1830,7 +1891,8 @@
       "natRange": {
         "min": 33.0,
         "max": 33.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q61",
@@ -1857,7 +1919,8 @@
       "natRange": {
         "min": 1.42,
         "max": 1.45
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q62",
@@ -1885,7 +1948,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q63",
@@ -1912,7 +1976,8 @@
       "natRange": {
         "min": 153.0,
         "max": 153.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q64",
@@ -1939,7 +2004,8 @@
       "natRange": {
         "min": 0.6,
         "max": 0.6
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q65",
@@ -1966,7 +2032,9 @@
       "natRange": {
         "min": 80.0,
         "max": 80.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     }
   ]
 }

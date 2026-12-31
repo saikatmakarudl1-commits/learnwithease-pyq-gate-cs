@@ -30,7 +30,8 @@
         "feast",
         "deny"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q02",
@@ -60,7 +61,8 @@
         "depends only on $y$ and not on $x$",
         "is a constant"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q03",
@@ -90,7 +92,8 @@
         "11",
         "18.7"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q04",
@@ -120,7 +123,8 @@
         "10%",
         "30%"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q05",
@@ -150,7 +154,8 @@
         "9",
         "83"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q06",
@@ -180,7 +185,8 @@
         "(i) down (ii) out (iii) for (iv) on",
         "(i) on (ii) out (iii) on (iv) for"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q07",
@@ -210,7 +216,8 @@
         "$3/\\pi$",
         "$4/\\pi$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q08",
@@ -241,7 +248,8 @@
         "100",
         "3,600"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q09",
@@ -271,7 +279,8 @@
         "20",
         "21"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q10",
@@ -302,7 +311,8 @@
         "5",
         "7"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q11",
@@ -332,7 +342,8 @@
         "\\{0, 1\\}",
         "\\{-1, 0, 1\\}"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q12",
@@ -362,7 +373,8 @@
         "1",
         "2"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q13",
@@ -392,7 +404,8 @@
         "$B - A$",
         "$2 * B$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q14",
@@ -422,7 +435,8 @@
         "Either event $X$ or $Y$ must occur",
         "Event $X$ is more likely than event $Y$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q15",
@@ -452,7 +466,8 @@
         "Programmed I/O mechanism has a better CPU utilization than the interrupt driven I/O mechanism",
         "The CPU can start executing an interrupt service routine faster with vectored interrupts than with non-vectored interrupts"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q16",
@@ -482,7 +497,8 @@
         "(ii), (iv), (i), (iii)",
         "(iv), (ii), (i), (iii)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q17",
@@ -512,7 +528,8 @@
         "Ω(N) but not O(N)",
         "neither O(N) nor Ω(N)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q18",
@@ -542,7 +559,8 @@
         "The program gets stuck in an infinite loop",
         "The program prints 6 as output"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q19",
@@ -572,7 +590,8 @@
         "The program will terminate with 4321 as output",
         "The program will terminate with 1234 as output"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q20",
@@ -603,7 +622,8 @@
         "(iii)",
         "(iv)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q21",
@@ -633,7 +653,8 @@
         "All internal nodes",
         "Only the leftmost leaf node"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q22",
@@ -666,7 +687,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q23",
@@ -699,7 +721,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q24",
@@ -731,7 +754,8 @@
       ],
       "correctIndices": [
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q25",
@@ -764,7 +788,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q26",
@@ -797,7 +822,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q27",
@@ -830,7 +856,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q28",
@@ -864,7 +891,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q29",
@@ -897,7 +925,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q30",
@@ -931,7 +960,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q31",
@@ -964,7 +994,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q32",
@@ -991,7 +1022,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q33",
@@ -1019,7 +1051,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q34",
@@ -1046,7 +1079,8 @@
       "natRange": {
         "min": 16.0,
         "max": 16.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q35",
@@ -1074,7 +1108,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q36",
@@ -1104,7 +1139,8 @@
         "15.992",
         "16.000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q37",
@@ -1135,7 +1171,8 @@
         "55",
         "65"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q38",
@@ -1166,7 +1203,8 @@
         "(1) $S \\to fR$ (2) $T \\to cT$ (3) $R \\to cR$",
         "(1) $S \\to Rf$ (2) $T \\to cT$ (3) $R \\to cR$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q39",
@@ -1196,7 +1234,8 @@
         "7 and 7",
         "7 and 6"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q40",
@@ -1226,7 +1265,8 @@
         "(a = 4, b = 4);(a = 4, b = 3);(a = 3, b = 4)",
         "(a = 2, b = 2);(a = 2, b = 3);(a = 3, b = 4)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q41",
@@ -1256,7 +1296,8 @@
         "131, 11, 93",
         "131, 111, 90"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q42",
@@ -1286,7 +1327,8 @@
         "$T(n) = \\Theta(n^2 \\log n)$",
         "$T(n) = \\Theta(n^2 \\log \\log n)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q43",
@@ -1316,7 +1358,8 @@
         "27",
         "1"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q44",
@@ -1350,7 +1393,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q45",
@@ -1382,7 +1426,8 @@
       ],
       "correctIndices": [
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q46",
@@ -1416,7 +1461,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q47",
@@ -1449,7 +1495,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q48",
@@ -1482,7 +1529,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q49",
@@ -1514,7 +1562,8 @@
       ],
       "correctIndices": [
         0
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q50",
@@ -1548,7 +1597,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q51",
@@ -1581,7 +1631,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q52",
@@ -1614,7 +1665,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q53",
@@ -1647,7 +1699,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q54",
@@ -1674,7 +1727,9 @@
       "natRange": {
         "min": 4096.0,
         "max": 4096.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 COA Syllabus (Magnetic Disk / Secondary Storage dropped)"
     },
     {
       "id": "GATE_CS_2024_S1_Q55",
@@ -1701,7 +1756,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q56",
@@ -1728,7 +1784,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q57",
@@ -1755,7 +1812,8 @@
       "natRange": {
         "min": 14.0,
         "max": 14.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q58",
@@ -1783,7 +1841,8 @@
       "natRange": {
         "min": 40.0,
         "max": 40.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q59",
@@ -1810,7 +1869,8 @@
       "natRange": {
         "min": 179.0,
         "max": 179.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q60",
@@ -1837,7 +1897,8 @@
       "natRange": {
         "min": 60.0,
         "max": 60.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q61",
@@ -1864,7 +1925,8 @@
       "natRange": {
         "min": 44.0,
         "max": 44.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q62",
@@ -1891,7 +1953,8 @@
       "natRange": {
         "min": 6596.0,
         "max": 6596.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q63",
@@ -1918,7 +1981,8 @@
       "natRange": {
         "min": 0.37,
         "max": 0.38
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q64",
@@ -1946,7 +2010,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q65",
@@ -1973,7 +2038,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

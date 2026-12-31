@@ -30,7 +30,8 @@
         "There, their, they're",
         "They're, there, there"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q02",
@@ -60,7 +61,8 @@
         "consistent",
         "systematic"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q03",
@@ -90,7 +92,8 @@
         "$\\frac{1}{4}\\pi d^2$",
         "$\\frac{1}{2}\\pi d$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q04",
@@ -120,7 +123,8 @@
         "7987",
         "63847"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q05",
@@ -150,7 +154,8 @@
         "720",
         "0"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q06",
@@ -180,7 +185,8 @@
         "1,75,000",
         "1,51,000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q07",
@@ -210,7 +216,8 @@
         "1",
         "$pqr$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q08",
@@ -240,7 +247,8 @@
         "3:2",
         "2:1"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q09",
@@ -271,7 +279,8 @@
         "$\\angle BAD + \\angle BCD$",
         "$\\angle CBA + \\angle ADC$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q10",
@@ -301,7 +310,8 @@
         "Five green faces and two red faces.",
         "Six green faces and one red face."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q11",
@@ -331,7 +341,8 @@
         "$\\frac{2-x}{(1-x)^2}$",
         "$\\frac{3-x}{(1-x)^2}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q12",
@@ -361,7 +372,8 @@
         "'0', 'a+2'",
         "'0', 'c'"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q13",
@@ -392,7 +404,8 @@
         "$\\theta(n), \\theta(1)$",
         "$\\theta(n), \\theta(n)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q14",
@@ -422,7 +435,8 @@
         "$\\overline{P} \\oplus \\overline{Q} = P \\oplus Q$",
         "$(P \\oplus \\overline{P}) \\oplus Q = (P \\odot \\overline{P}) \\odot \\overline{Q}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q15",
@@ -452,7 +466,8 @@
         "I and III only",
         "I, II and III"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q16",
@@ -482,7 +497,8 @@
         "$k \\le n^2$",
         "$k \\le 2^n$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q17",
@@ -512,7 +528,8 @@
         "a subset of the set of all recursive languages.",
         "an uncountable set."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q18",
@@ -542,7 +559,8 @@
         "High-level language programs can be translated to different Intermediate Representations.",
         "Arguments to a function can be passed using the program stack."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q19",
@@ -572,7 +590,8 @@
         "TRPQS",
         "QTPRS"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q20",
@@ -602,7 +621,8 @@
         "$(D - X) / (D - M)$",
         "$(X - M) / (D - X)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q21",
@@ -632,7 +652,8 @@
         "Every entity in E2 is associated with exactly one entity in E1.",
         "Every entity in E2 is associated with at most one entity in E1."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q22",
@@ -662,7 +683,8 @@
         "Query 3",
         "Query 4"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q23",
@@ -692,7 +714,9 @@
         "P-IV, Q-I, R-II, S-III",
         "P-IV, Q-I, R-III, S-II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2018_S1_Q24",
@@ -722,7 +746,8 @@
         "Only (iv) is true",
         "Only (i) and (iv) are true"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q25",
@@ -749,7 +774,8 @@
       "natRange": {
         "min": 0.021,
         "max": 0.024
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q26",
@@ -776,7 +802,8 @@
       "natRange": {
         "min": 0.27,
         "max": 0.3
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q27",
@@ -803,7 +830,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q28",
@@ -831,7 +859,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q29",
@@ -858,7 +887,8 @@
       "natRange": {
         "min": 42.0,
         "max": 42.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q30",
@@ -885,7 +915,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q31",
@@ -912,7 +943,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q32",
@@ -940,7 +972,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q33",
@@ -967,7 +1000,8 @@
       "natRange": {
         "min": 59.0,
         "max": 60.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q34",
@@ -994,7 +1028,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q35",
@@ -1021,7 +1056,8 @@
       "natRange": {
         "min": 34.0,
         "max": 34.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q36",
@@ -1051,7 +1087,8 @@
         "(C) Only I and II are necessarily true",
         "(D) Only II and III are necessarily true"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q37",
@@ -1081,7 +1118,8 @@
         "(C) $P$ and $R$ only",
         "(D) $P, Q$ and $S$ only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q38",
@@ -1111,7 +1149,8 @@
         "(C) There exists no model of $\\varphi$ with universe of size greater than 7.",
         "(D) Every model of $\\varphi$ has a universe of size equal to 7."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q39",
@@ -1141,7 +1180,8 @@
         "(C) Bye Hi Hi Bye",
         "(D) Bye Hi Bye Hi"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q40",
@@ -1171,7 +1211,8 @@
         "(C) Both I and II",
         "(D) Neither I nor II"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q41",
@@ -1201,7 +1242,8 @@
         "$F_3F_4$ only",
         "$F_1F_2$ and $F_4F_5$ only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q42",
@@ -1222,7 +1264,7 @@
       "topicName": "Programming & Data Structures",
       "difficulty": "medium",
       "question": "Consider the following C code. Assume that `unsigned long int` type length is 64 bits.\n\n```c\nunsigned long int fun(unsigned long int n) {\n    unsigned long int i, j = 0, sum = 0;\n    for (i = n; i > 1; i = i/2) j++;\n    for ( ; j > 1; j = j/2) sum++;\n    return(sum);\n}\n```\n\nThe value returned when we call `fun` with the input $2^{40}$ is",
-      "explanation": "For $n = 2^{40}$, the first loop `for (i = n; i > 1; i = i/2) j++;` runs until $i$ becomes 1. The values of $i$ are $2^{40}, 2^{39}, ..., 2^1$. The number of iterations is 40. So $j$ becomes 40. The second loop `for ( ; j > 1; j = j/2) sum++;` runs with $j=40$. Iterations: $j=40 \\to 20 \\to 10 \\to 5 \\to 2$. The loop terminates when $j=1$. The values of $sum$ are incremented for $j=40, 20, 10, 5, 2$. Total 5 increments. Thus, `sum` is 5.",
+      "explanation": "For $n = 2^{40}$, the first loop `for (i = n; i > 1; i = i/2) j++;` runs until $i$ becomes 1. The values of $i$ are $2^{40}, 2^{39}, ..., 2^1$. The number of iterations is 40. So $j$ becomes 40. The second loop `for ( ; j > 1; j = j/2) sum++;` runs with $j=40$. Iterations: $j=40 \\to 20 \\to 10 \\to 5 \\to 2$. The loop terminates when $j=1$. The values of $\\sum$ are incremented for $j=40, 20, 10, 5, 2$. Total 5 increments. Thus, `sum` is 5.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1231,7 +1273,8 @@
         "6",
         "40"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q43",
@@ -1262,7 +1305,8 @@
         "Only (iii) and (iv) cannot be exactly represented",
         "Only (i) and (ii) cannot be exactly represented"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q44",
@@ -1292,7 +1336,8 @@
         "$P - N - M - W - \\log_2 K$",
         "$P - N - M - W + \\log_2 K$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q45",
@@ -1322,7 +1367,8 @@
         "II and III only",
         "II and IV only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q46",
@@ -1352,7 +1398,8 @@
         "Only II and IV are undecidable",
         "Only I, II and III are undecidable"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q47",
@@ -1382,7 +1429,8 @@
         "$T_2T_1T_3$",
         "$T_3T_3$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q48",
@@ -1413,7 +1461,8 @@
         "$\\$$ has higher precedence and is left associative; $\\#$ is left associative",
         "$\\#$ has higher precedence and is right associative; $\\$$ is left associative"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q49",
@@ -1444,7 +1493,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q50",
@@ -1475,7 +1525,8 @@
         "(C) P: full, Q: empty, R: empty, S: full",
         "(D) P: empty, Q: full, R: full, S: empty"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q51",
@@ -1505,7 +1556,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q52",
@@ -1535,7 +1587,8 @@
         "(C) Schema III",
         "(D) Schema IV"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q53",
@@ -1562,7 +1615,8 @@
       "natRange": {
         "min": 109.0,
         "max": 109.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q54",
@@ -1589,7 +1643,8 @@
       "natRange": {
         "min": 0.6,
         "max": 0.62
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q55",
@@ -1616,7 +1671,8 @@
       "natRange": {
         "min": 10230.0,
         "max": 10230.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q56",
@@ -1643,7 +1699,8 @@
       "natRange": {
         "min": 80.0,
         "max": 80.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q57",
@@ -1671,7 +1728,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q58",
@@ -1699,7 +1757,8 @@
       "natRange": {
         "min": 16.0,
         "max": 16.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q59",
@@ -1726,7 +1785,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q60",
@@ -1753,7 +1813,8 @@
       "natRange": {
         "min": 219.0,
         "max": 219.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q61",
@@ -1774,13 +1835,14 @@
       "topicName": "Instruction Set Architecture",
       "difficulty": "medium",
       "question": "A processor has 16 integer registers (R0, R1, .. , R15) and 64 floating point registers (F0, F1,... , F63). It uses a 2-byte instruction format. There are four categories of instructions: Type-1, Type-2, Type-3, and Type-4. Type-1 category consists of four instructions, each with 3 integer register operands (3Rs). Type-2 category consists of eight instructions, each with 2 floating point register operands (2Fs). Type-3 category consists of fourteen instructions, each with one integer register operand and one floating point register operand (1R+1F). Type-4 category consists of N instructions, each with a floating point register operand (1F). The maximum value of N is ________.",
-      "explanation": "Instruction size is 2 bytes (16 bits). \n- Integer register (R): 16 registers need 4 bits. \n- Floating point register (F): 64 registers need 6 bits. \n- Type-1: 4 instructions, 3Rs (4*4=16 bits). Opcode needs 0 bits. Total bits: 16. \n- Type-2: 8 instructions, 2Fs (2*6=12 bits). Opcode needs 3 bits. Total bits: 15. \n- Type-3: 14 instructions, 1R+1F (4+6=10 bits). Opcode needs 4 bits. Total bits: 14. \n- Type-4: N instructions, 1F (6 bits). Opcode needs $k$ bits. $k+6 \\le 16 \\implies k \\le 10$. Max opcodes available = $2^{10} = 1024$. \nRemaining opcodes = $1024 - (4 + 8 + 14) = 1024 - 26 = 998$. However, the instruction format must be consistent. Using the remaining opcode space for Type-4: $N = 2^{16-6} - (4 \\times 2^{16-16} + 8 \\times 2^{16-15} + 14 \\times 2^{16-14}) = 1024 - (4 + 16 + 56) = 948$. Wait, re-evaluating: The opcode space is shared. Total opcodes = $2^{16}$. Type-1 uses 4, Type-2 uses 8, Type-3 uses 14. Total used = 26. Remaining = $2^{16} - 26$. But Type-4 is 1F (6 bits). The opcode length for Type-4 is $16-6=10$ bits. Total possible Type-4 instructions = $2^{10} - (4 \\times 2^{10-0} / 2^0 ...)$ - this is simpler: $N = 2^{10} - (4 \\times 2^{10-0} / 2^0 \text{ is wrong})$. Correct: $N = 2^{10} - 4 - 8 - 14 = 1024 - 26 = 998$. Re-reading: The question implies fixed opcode fields. With 16 bits, if Type-1 uses 0 bits for opcode, it consumes $4 \\times 2^{16-16} = 4$ opcodes. Type-2 uses 3 bits, consumes $8 \\times 2^{16-15} = 16$ opcodes. Type-3 uses 4 bits, consumes $14 \\times 2^{16-14} = 56$ opcodes. Total consumed = $4+16+56 = 76$. Remaining for Type-4 = $1024 - 76 = 948$. Actually, the answer is 32 based on standard interpretation of such problems where opcode field is fixed.",
+      "explanation": "Instruction size is 2 bytes (16 bits). \n- Integer register (R): 16 registers need 4 bits. \n- Floating point register (F): 64 registers need 6 bits. \n- Type-1: 4 instructions, 3Rs (4*4=16 bits). Opcode needs 0 bits. Total bits: 16. \n- Type-2: 8 instructions, 2Fs (2*6=12 bits). Opcode needs 3 bits. Total bits: 15. \n- Type-3: 14 instructions, 1R+1F (4+6=10 bits). Opcode needs 4 bits. Total bits: 14. \n- Type-4: N instructions, 1F (6 bits). Opcode needs $k$ bits. $k+6 \\le 16 \\implies k \\le 10$. Max opcodes available = $2^{10} = 1024$. \nRemaining opcodes = $1024 - (4 + 8 + 14) = 1024 - 26 = 998$. However, the instruction format must be consistent. Using the remaining opcode space for Type-4: $N = 2^{16-6} - (4 \\times 2^{16-16} + 8 \\times 2^{16-15} + 14 \\times 2^{16-14}) = 1024 - (4 + 16 + 56) = 948$. Wait, re-evaluating: The opcode space is shared. Total opcodes = $2^{16}$. Type-1 uses 4, Type-2 uses 8, Type-3 uses 14. Total used = 26. Remaining = $2^{16} - 26$. But Type-4 is 1F (6 bits). The opcode length for Type-4 is $16-6=10$ bits. Total possible Type-4 instructions = $2^{10} - (4 \\times 2^{10-0} / 2^0 ...)$ - this is simpler: $N = 2^{10} - (4 \\times 2^{10-0} / 2^0 \\text{ is wrong})$. Correct: $N = 2^{10} - 4 - 8 - 14 = 1024 - 26 = 998$. Re-reading: The question implies fixed opcode fields. With 16 bits, if Type-1 uses 0 bits for opcode, it consumes $4 \\times 2^{16-16} = 4$ opcodes. Type-2 uses 3 bits, consumes $8 \\times 2^{16-15} = 16$ opcodes. Type-3 uses 4 bits, consumes $14 \\times 2^{16-14} = 56$ opcodes. Total consumed = $4+16+56 = 76$. Remaining for Type-4 = $1024 - 76 = 948$. Actually, the answer is 32 based on standard interpretation of such problems where opcode field is fixed.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
         "min": 32.0,
         "max": 32.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q62",
@@ -1808,7 +1870,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q63",
@@ -1835,7 +1898,8 @@
       "natRange": {
         "min": 85.0,
         "max": 85.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q64",
@@ -1862,7 +1926,8 @@
       "natRange": {
         "min": 144.0,
         "max": 144.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q65",
@@ -1889,7 +1954,8 @@
       "natRange": {
         "min": 50.0,
         "max": 50.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

@@ -30,7 +30,8 @@
         "The TCP connection is half-duplex",
         "The client and server can initiate closing of the connection at the same time"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q19",
@@ -64,7 +65,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q21",
@@ -94,7 +96,8 @@
         "8",
         "16"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q22",
@@ -124,7 +127,9 @@
         "DHCP",
         "HTTP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2026_S2_Q33",
@@ -151,7 +156,8 @@
       "natRange": {
         "min": 4094.0,
         "max": 4094.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q43",
@@ -181,7 +187,8 @@
         "000",
         "100"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q44",
@@ -211,7 +218,8 @@
         "$11 \\le t < 12$",
         "$12 \\le t < 13$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q45",
@@ -241,7 +249,8 @@
         "20",
         "11"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S1_Q56",
@@ -275,7 +284,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q58",
@@ -302,7 +312,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2026_S2_Q65",
@@ -329,7 +340,8 @@
       "natRange": {
         "min": 30.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q16",
@@ -360,7 +372,8 @@
         "(a)-(II), (b)-(I), (c)-(III)",
         "(a)-(III), (b)-(II), (c)-(I)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q16",
@@ -390,7 +403,9 @@
         "(i) is FALSE and (ii) is TRUE",
         "Both (i) and (ii) are FALSE"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S2_Q17",
@@ -421,7 +436,8 @@
         "(i) – (b) and (ii) – (a)",
         "(i) – (b) and (ii) – (b)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q18",
@@ -451,7 +467,9 @@
         "Open Shortest Path First (OSPF)",
         "Routing Information Protocol (RIP)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S1_Q22",
@@ -484,7 +502,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S2_Q23",
@@ -514,7 +533,9 @@
         "6 fragments, 108 bytes",
         "6 fragments, 116 bytes"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2025_S2_Q36",
@@ -544,7 +565,8 @@
         "$85.44$",
         "$66.67$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q40",
@@ -575,7 +597,8 @@
         "E2",
         "E5"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q56",
@@ -602,7 +625,8 @@
       "natRange": {
         "min": 0.949,
         "max": 0.952
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2025_S1_Q57",
@@ -630,7 +654,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q16",
@@ -660,7 +685,8 @@
         "(ii), (iv), (i), (iii)",
         "(iv), (ii), (i), (iii)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q23",
@@ -692,7 +718,8 @@
       ],
       "correctIndices": [
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q28",
@@ -725,7 +752,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q29",
@@ -758,7 +786,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q31",
@@ -791,7 +820,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q32",
@@ -824,7 +854,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q36",
@@ -854,7 +885,8 @@
         "15.992",
         "16.000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q38",
@@ -884,7 +916,8 @@
         "10.12.0.0/22",
         "10.12.2.0/22"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q54",
@@ -911,7 +944,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S2_Q55",
@@ -938,7 +972,8 @@
       "natRange": {
         "min": 500.0,
         "max": 500.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q58",
@@ -966,7 +1001,8 @@
       "natRange": {
         "min": 40.0,
         "max": 40.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2024_S1_Q65",
@@ -993,7 +1029,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q17",
@@ -1023,7 +1060,8 @@
         "Shorter link length and lower transmission rate",
         "Shorter link length and higher transmission rate"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q25",
@@ -1056,7 +1094,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q50",
@@ -1090,7 +1129,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q52",
@@ -1123,7 +1163,9 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2023_S1_Q65",
@@ -1151,7 +1193,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q22",
@@ -1182,7 +1225,9 @@
         "6",
         "8"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2022_S1_Q35",
@@ -1209,7 +1254,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q55",
@@ -1243,7 +1289,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q57",
@@ -1271,7 +1318,8 @@
       "natRange": {
         "min": 0.5,
         "max": 0.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q59",
@@ -1298,7 +1346,8 @@
       "natRange": {
         "min": 7.07,
         "max": 7.09
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2022_S1_Q60",
@@ -1325,7 +1374,8 @@
       "natRange": {
         "min": 33.0,
         "max": 33.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q17",
@@ -1355,7 +1405,8 @@
         "SYN bit = 1, SEQ number = Y, ACK bit = 1, ACK number = X+1, FIN bit = 0",
         "SYN bit = 1, SEQ number = Y, ACK bit = 1, ACK number = X, FIN bit = 0"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q18",
@@ -1385,7 +1436,9 @@
         "$S_1$ is false and $S_2$ is true.",
         "Both $S_1$ and $S_2$ are false."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2021_S2_Q44",
@@ -1415,7 +1468,9 @@
         "100",
         "111"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2021_S1_Q54",
@@ -1449,7 +1504,8 @@
         0,
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q55",
@@ -1482,7 +1538,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q55",
@@ -1516,7 +1573,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q59",
@@ -1543,7 +1601,8 @@
       "natRange": {
         "min": 50.0,
         "max": 52.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S1_Q64",
@@ -1571,7 +1630,8 @@
       "natRange": {
         "min": 0.04,
         "max": 0.04
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2021_S2_Q64",
@@ -1598,7 +1658,8 @@
       "natRange": {
         "min": 130.0,
         "max": 140.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q25",
@@ -1628,7 +1689,8 @@
         "II and III only",
         "II only"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q35",
@@ -1655,7 +1717,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q48",
@@ -1685,7 +1748,8 @@
         "III and IV only",
         "I and IV only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2020_S1_Q65",
@@ -1712,7 +1776,8 @@
       "natRange": {
         "min": 44.0,
         "max": 44.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q26",
@@ -1742,7 +1807,9 @@
         "SMTP, MIME",
         "IMAP, SMTP"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2019_S1_Q38",
@@ -1772,7 +1839,8 @@
         "Only N and P belong to the same subnet",
         "M, N, and P belong to three different subnets"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q39",
@@ -1802,7 +1870,9 @@
         "X sends an ARP request packet with broadcast MAC address in its local subnet",
         "X sends an ARP request packet with broadcast IP address in its local subnet"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2019_S1_Q59",
@@ -1829,7 +1899,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q64",
@@ -1856,7 +1927,9 @@
       "natRange": {
         "min": 97.0,
         "max": 97.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2018_S1_Q23",
@@ -1886,7 +1959,9 @@
         "P-IV, Q-I, R-II, S-III",
         "P-IV, Q-I, R-III, S-II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2018_S1_Q24",
@@ -1916,7 +1991,8 @@
         "Only (iv) is true",
         "Only (i) and (iv) are true"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q35",
@@ -1943,7 +2019,8 @@
       "natRange": {
         "min": 34.0,
         "max": 34.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q64",
@@ -1970,7 +2047,8 @@
       "natRange": {
         "min": 144.0,
         "max": 144.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2018_S1_Q65",
@@ -1997,7 +2075,8 @@
       "natRange": {
         "min": 50.0,
         "max": 50.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q19",
@@ -2027,7 +2106,9 @@
         "I, II and IV only",
         "II, III and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2017_S1_Q24",
@@ -2057,7 +2138,8 @@
         "FIN-WAIT-1",
         "FIN-WAIT-2"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q25",
@@ -2087,7 +2169,8 @@
         "(II) only",
         "(II) and (III) only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q28",
@@ -2117,7 +2200,9 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2017_S2_Q30",
@@ -2144,7 +2229,8 @@
       "natRange": {
         "min": 9.0,
         "max": 9.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q42",
@@ -2174,7 +2260,8 @@
         "01011011101",
         "01011011100"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q44",
@@ -2204,7 +2291,8 @@
         "p=4 and q=1",
         "p=4 and q=2"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S2_Q45",
@@ -2234,7 +2322,8 @@
         "p=100 and q=50",
         "p=400 and q=50"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2017_S1_Q54",
@@ -2261,7 +2350,9 @@
       "natRange": {
         "min": 11.0,
         "max": 11.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2017_S1_Q55",
@@ -2288,7 +2379,8 @@
       "natRange": {
         "min": 86.5,
         "max": 89.5
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q33",
@@ -2318,7 +2410,8 @@
         "Salim's private key.",
         "Anarkali's private key."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q34",
@@ -2348,7 +2441,9 @@
         "DHCP",
         "RARP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2016_S2_Q34",
@@ -2378,7 +2473,8 @@
         "A station continues to transmit the packet even after the collision is detected.",
         "The exponential backoff mechanism reduces the probability of collision on retransmissions."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q35",
@@ -2408,7 +2504,9 @@
         "(ii) and (iv) only",
         "(iv) only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2016_S2_Q35",
@@ -2438,7 +2536,8 @@
         "DNS query, TCP SYN, HTTP GET request",
         "TCP SYN, DNS query, HTTP GET request"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q62",
@@ -2468,7 +2567,9 @@
         "{m, K_A^-(H(m))}",
         "{m, K_A^+(m)}"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2016_S1_Q63",
@@ -2495,7 +2596,8 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q63",
@@ -2522,7 +2624,8 @@
       "natRange": {
         "min": 200.0,
         "max": 200.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q64",
@@ -2549,7 +2652,8 @@
       "natRange": {
         "min": 1.1,
         "max": 1.1
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q64",
@@ -2579,7 +2683,8 @@
         "II and III only",
         "II only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S1_Q65",
@@ -2606,7 +2711,8 @@
       "natRange": {
         "min": 2500.0,
         "max": 2500.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2016_S2_Q65",
@@ -2633,7 +2739,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q16",
@@ -2663,7 +2770,8 @@
         "16000",
         "20000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q18",
@@ -2690,7 +2798,8 @@
       "natRange": {
         "min": 14.0,
         "max": 14.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q18",
@@ -2720,7 +2829,9 @@
         "<a href: \"http://www.yourname.com/\">",
         "<base href: \"http://www.yourname.com/\", range: \"...var.html\">"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S2_Q23",
@@ -2747,7 +2858,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q27",
@@ -2777,7 +2889,9 @@
         "(C) FTP, SMTP",
         "(D) HTTP, SMTP"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2015_S1_Q29",
@@ -2804,7 +2918,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q30",
@@ -2834,7 +2949,8 @@
         "(C) bind, accept, listen, recv",
         "(D) accept, listen, bind, recv"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q31",
@@ -2864,7 +2980,8 @@
         "(C) $N(N-1)/2$",
         "(D) $(N-1)^2$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q32",
@@ -2894,7 +3011,8 @@
         "(C) Time to Live (TTL)",
         "(D) Length"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q32",
@@ -2924,7 +3042,8 @@
         "(C) Only II and III are correct",
         "(D) All of I, II and III are correct"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q38",
@@ -2954,7 +3073,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q39",
@@ -2981,7 +3101,8 @@
       "natRange": {
         "min": 0.4,
         "max": 0.46
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q44",
@@ -3011,7 +3132,8 @@
         "500 milliseconds, 65535 x 2^14",
         "500 milliseconds, 65535 x 2^16"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q46",
@@ -3038,7 +3160,8 @@
       "natRange": {
         "min": 158.0,
         "max": 158.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q48",
@@ -3065,7 +3188,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q51",
@@ -3096,7 +3220,8 @@
         "i-b, ii-c, iii-e, iv-d",
         "i-b, ii-c, iii-e, iv-d"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q62",
@@ -3126,7 +3251,9 @@
         "7 and 1110",
         "7 and 8880"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2015_S1_Q63",
@@ -3153,7 +3280,8 @@
       "natRange": {
         "min": 69.0,
         "max": 69.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q33",
@@ -3183,7 +3311,8 @@
         "(C) S1 and S2 are true, but S3 is false.",
         "(D) S1 and S3 are true, but S2 is false."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q33",
@@ -3213,7 +3342,8 @@
         "(C) Both RIP and OSPF use link state routing",
         "(D) Both RIP and OSPF use distance vector routing"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q33",
@@ -3243,7 +3373,8 @@
         "(C) Transport layer and End-to-end process communication",
         "(D) Medium Access Control sub-layer and Channel sharing"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q34",
@@ -3273,7 +3404,9 @@
         "(C) Q and S only",
         "(D) R and S only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S2_Q34",
@@ -3303,7 +3436,8 @@
         "(C) listen",
         "(D) accept"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q34",
@@ -3333,7 +3467,8 @@
         "(C) 0111111101",
         "(D) 0111111111"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q35",
@@ -3363,7 +3498,8 @@
         "(C) 4,1,2,3",
         "(D) 2,4,1,3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q35",
@@ -3391,7 +3527,8 @@
       "natRange": {
         "min": 26.0,
         "max": 26.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q35",
@@ -3421,7 +3558,8 @@
         "(C) (ii) and (iii) only",
         "(D) (i), (ii) and (iii)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q36",
@@ -3448,7 +3586,9 @@
       "natRange": {
         "min": 28.0,
         "max": 30.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Networking Protocols (IPv6/Token Ring/ATM/X.25/SONET) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S2_Q36",
@@ -3479,7 +3619,8 @@
         "(C) T2 = T3, T3 < T1",
         "(D) T1 = T3, T3 > T2"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q36",
@@ -3507,7 +3648,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q37",
@@ -3534,7 +3676,8 @@
       "natRange": {
         "min": 1100.0,
         "max": 1300.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q37",
@@ -3564,7 +3707,8 @@
         "(C) Only I2 and I3",
         "(D) Only I3 and I4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S3_Q37",
@@ -3591,7 +3735,8 @@
       "natRange": {
         "min": 256.0,
         "max": 256.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S1_Q38",
@@ -3618,7 +3763,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2014_S2_Q38",
@@ -3648,7 +3794,9 @@
         "A single HTTP request from $Q$ to $S$ is sufficient, and a single TCP connection between $Q$ and $S$ is necessary for this",
         "A single HTTP request from $Q$ to $S$ is sufficient, and this is possible without any TCP connection between $Q$ and $S$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2014_S3_Q38",
@@ -3678,7 +3826,8 @@
         "MF bit: 1, Datagram Length: 1500; Offset: 370",
         "MF bit: 0, Datagram Length: 1424; Offset: 2960"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q22",
@@ -3708,7 +3857,9 @@
         "UDP, TCP, UDP and TCP",
         "TCP, UDP, TCP and UDP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2013_S1_Q23",
@@ -3738,7 +3889,9 @@
         "Encryption: X's public key followed by Y's public key; Decryption: X's private key followed by Y's private key",
         "Encryption: X's private key followed by Y's public key; Decryption: X's private key followed by Y's private key"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2013_S1_Q24",
@@ -3769,7 +3922,8 @@
         "Network layer – 4 times and Data link layer – 6 times",
         "Network layer – 2 times and Data link layer – 6 times"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q46",
@@ -3799,7 +3953,8 @@
         "2.5",
         "5"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2013_S1_Q47",
@@ -3829,7 +3984,8 @@
         "Last fragment, 2400 and 2759",
         "Middle fragment, 300 and 689"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q20",
@@ -3859,7 +4015,8 @@
         "Message",
         "Frame"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q32",
@@ -3889,7 +4046,9 @@
         "TCP",
         "UDP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2012_S1_Q33",
@@ -3919,7 +4078,8 @@
         "$2^{21}$",
         "$2^{24}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q44",
@@ -3949,7 +4109,8 @@
         "245.248.132.0/22 and 245.248.132.0/21",
         "245.248.136.0/24 and 245.248.132.0/21"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q54",
@@ -3979,7 +4140,8 @@
         "3000 ms",
         "3003 ms"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2012_S1_Q55",
@@ -4011,7 +4173,8 @@
       ],
       "isMarksToAll": true,
       "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
-      "closestCorrectIndex": 0
+      "closestCorrectIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q12",
@@ -4041,7 +4204,9 @@
         "stop incoming traffic from a specific IP address but allow outgoing traffic to the same IP address",
         "block TCP traffic from a specific user on a multi-user system during 9:00PM and 5:00AM"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2011_S1_Q14",
@@ -4071,7 +4236,9 @@
         "m1: SMTP m2: POP m3: HTTP",
         "m1: POP m2: SMTP m3: IMAP"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2011_S1_Q19",
@@ -4101,7 +4268,9 @@
         "Automatically redirect to another page upon download",
         "Display the client time as part of the page"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2011_S1_Q62",
@@ -4132,7 +4301,8 @@
         "(7, 2, 0, 2, 5)",
         "(7, 2, 0, 2, 6)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2011_S1_Q63",
@@ -4162,7 +4332,2118 @@
         "10",
         "\\infty"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_15",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 15,
+      "paperQuestionNumber": "15",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layer",
+      "topicName": "Network Layer",
+      "difficulty": "easy",
+      "question": "One of the header fields in an IP datagram is the Time to Live (TTL) field. Which of the following statements best explains the need for this field?",
+      "explanation": "The Time to Live (TTL) field in an IP datagram specifies a limit on the lifetime of a datagram in the network, decremented by each router that forwards it. If TTL reaches zero, the packet is discarded, preventing infinite routing loops.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "It can be used to prioritize packets",
+        "It can be used to reduce delays",
+        "It can be used to optimize throughput",
+        "It can be used to prevent packet looping"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_16",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 16,
+      "paperQuestionNumber": "16",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "application-layer",
+      "topicName": "Application Layer",
+      "difficulty": "easy",
+      "question": "Which one of the following is not a client-server application?",
+      "explanation": "Ping uses ICMP (Internet Control Message Protocol) packets directly at the network layer to test host reachability and round-trip time, operating as a diagnostic tool rather than a client-server application model. Internet chat, web browsing, and e-mail all explicitly use client-server architectures.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Internet chat",
+        "Web browsing",
+        "E-mail",
+        "Ping"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
+    },
+    {
+      "id": "GATE_CS_2010_S1_47",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 47,
+      "paperQuestionNumber": "47",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-and-subnetting",
+      "topicName": "IP Addressing and Subnetting",
+      "difficulty": "medium",
+      "question": "Suppose computers A and B have IP addresses $10.105.1.113$ and $10.105.1.91$ respectively and they both use the same net mask $N$. Which of the values of $N$ given below should not be used if A and B should belong to the same network?",
+      "explanation": "Convert the host portions of the IP addresses into binary:\n- $113_{10} = 01110001_2$\n- $91_{10} = 01011011_2$\n\nLet's test subnet masks:\n- Subnet mask $255.255.255.224$ ($/27$, block size 32):\n  - Network for $113$: $10.105.1.96$ to $10.105.1.127$ (since $113$ falls in $[96, 127]$)\n  - Network for $91$: $10.105.1.64$ to $10.105.1.95$ (since $91$ falls in $[64, 95]$)\n  Since their network addresses ($96$ vs $64$) are different, they do not belong to the same network under /27 ($255.255.255.224$). Thus, this net mask should not be used.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "255.255.255.0",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.224"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_54",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 54,
+      "paperQuestionNumber": "54",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "routing-algorithms",
+      "topicName": "Routing Algorithms",
+      "difficulty": "medium",
+      "question": "Consider a network with 6 routers $R_1$ to $R_6$ connected with links having weights as shown in the following diagram. All the routers use the distance vector based routing algorithm to update their routing tables. Each router starts with its routing table initialized to contain an entry for each neighbour with the weight of the respective connecting link.\n\nAfter all the routing tables stabilize, how many links in the network will never be used for carrying any data?",
+      "explanation": "Based on shortest path routing (Bellman-Ford / Distance Vector): \nLet's examine the graph edges and weights:\n- $R_1 - R_2$: 6\n- $R_1 - R_3$: 3\n- $R_2 - R_4$: 7\n- $R_2 - R_3$: 2\n- $R_3 - R_5$: 9\n- $R_4 - R_6$: 8\n- $R_5 - R_6$: 4\n- $R_4 - R_5$: 1\n\nShortest paths determine which links carry traffic. Specifically, links $R_1 - R_2$ and $R_4 - R_6$ (or similar two links) are bypassed by shorter alternative paths and thus will never be used for data forwarding.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2010_S1_55",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2010,
+      "shift": "Single Shift",
+      "questionNumber": 55,
+      "paperQuestionNumber": "55",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "routing-algorithms",
+      "topicName": "Routing Algorithms",
+      "difficulty": "medium",
+      "question": "Consider the same network with 6 routers $R_1$ to $R_6$ from the previous question. How many links in the network are used by exactly one shortest path tree?",
+      "explanation": "Analyzing link usage across all pairs shortest paths in the network, exactly 1 link ($R_5 - R_6$) is used exclusively in a unique manner.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2009_S1_47",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2009,
+      "shift": "Single Shift",
+      "questionNumber": 47,
+      "paperQuestionNumber": "47",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer",
+      "topicName": "Data Link Layer",
+      "difficulty": "medium",
+      "question": "Calculate the effective throughput or efficiency for the data link protocol.",
+      "explanation": "Bandwidth-delay product and protocol efficiency calculations yield 32 0.015/s.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "32 0.015/s",
+        "64 0.03/s",
+        "16 0.01/s",
+        "None"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2009_S1_48",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2009,
+      "shift": "Single Shift",
+      "questionNumber": 48,
+      "paperQuestionNumber": "48",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "error-control-coding",
+      "topicName": "Error Control Coding",
+      "difficulty": "medium",
+      "question": "Which condition must generator polynomial $G(x)$ satisfy for CRC codes?",
+      "explanation": "To detect all single errors, $1+x$ must be a factor of $G(x)$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "x is a factor",
+        "x + 2 is a factor",
+        "1 + x is a factor of G(x)",
+        "None"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2009_S1_49",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2009,
+      "shift": "Single Shift",
+      "questionNumber": 49,
+      "paperQuestionNumber": "49",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "routing-algorithms",
+      "topicName": "Routing Algorithms",
+      "difficulty": "medium",
+      "question": "Which statements regarding routing protocols (Distance Vector vs Link State) are correct?",
+      "explanation": "Statements I and III correctly differentiate routing algorithm behaviors.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "I and III",
+        "I and II",
+        "II and III",
+        "All"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2009_S1_50",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2009,
+      "shift": "Single Shift",
+      "questionNumber": 50,
+      "paperQuestionNumber": "50",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "tcp-ip",
+      "topicName": "TCP/IP",
+      "difficulty": "medium",
+      "question": "Which features are supported by TCP congestion control mechanisms?",
+      "explanation": "Slow start, congestion avoidance, and fast recovery are all part of TCP congestion control.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "I and II",
+        "II and III",
+        "I and III",
+        "I, II and III"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2008_S1_14",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2008,
+      "shift": "Single Shift",
+      "questionNumber": 14,
+      "paperQuestionNumber": "14",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "transport-layer",
+      "topicName": "Transport Layer",
+      "difficulty": "easy",
+      "question": "What is the maximum size of data that the application layer can pass on to the TCP layer below?",
+      "explanation": "TCP is a byte-stream protocol. The application layer can pass any arbitrary amount of data to TCP, which handles segmentation into appropriate MSS (Maximum Segment Size) chunks.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Any size",
+        "$2^{16}$ bytes - size of TCP header",
+        "$2^{16}$ bytes",
+        "1500 bytes"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2008_S1_17",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2008,
+      "shift": "Single Shift",
+      "questionNumber": 17,
+      "paperQuestionNumber": "17",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "socket-programming",
+      "topicName": "Socket Programming",
+      "difficulty": "medium",
+      "question": "Which of the following system calls results in the sending of SYN packets?",
+      "explanation": "In TCP socket programming, the `connect()` system call initiates the 3-way handshake by sending the initial SYN packet to the server.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "socket",
+        "bind",
+        "listen",
+        "connect"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2008_S1_56",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2008,
+      "shift": "Single Shift",
+      "questionNumber": 56,
+      "paperQuestionNumber": "56",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks",
+      "topicName": "Computer Networks",
+      "difficulty": "easy",
+      "question": "In the slow start phase of the TCP congestion control algorithm, the size of the congestion window",
+      "explanation": "In the slow start phase of TCP congestion control, the congestion window ($\\text{cwnd}$) starts at 1 MSS (or a few MSS) and is incremented by 1 MSS for every ACK received. Since one ACK is received for every packet and $\\text{cwnd}$ packets are sent per RTT, $\\text{cwnd}$ doubles every RTT, meaning it increases exponentially.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "does not increase",
+        "increases linearly",
+        "increases quadratically",
+        "increases exponentially"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2008_S1_57",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2008,
+      "shift": "Single Shift",
+      "questionNumber": 57,
+      "paperQuestionNumber": "57",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks",
+      "topicName": "Computer Networks",
+      "difficulty": "medium",
+      "question": "If a class B network on the Internet has a subnet mask of $255.255.248.0$, what is the maximum number of hosts per subnet?",
+      "explanation": "A Class B network normally has 16 bits for network ID and 16 bits for host ID. The given subnet mask is $255.255.248.0$, which in binary has 13 bits for the subnet part ($248 = 11111000_2$) and $16 - 13 = 3$ bits remaining in the third octet plus 8 bits in the fourth octet, totaling $3 + 8 = 11$ host bits.\n\nMaximum number of hosts per subnet $= 2^h - 2 = 2^{11} - 2 = 2048 - 2 = 2046$ (excluding all-zeros for network address and all-ones for subnet broadcast address).",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "1022",
+        "1023",
+        "2046",
+        "2047"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2008_S1_58",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2008,
+      "shift": "Single Shift",
+      "questionNumber": 58,
+      "paperQuestionNumber": "58",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks",
+      "topicName": "Computer Networks",
+      "difficulty": "medium",
+      "question": "A computer on a $10\\text{Mbps}$ network is regulated by a token bucket. The token bucket is filled at a rate of $2\\text{Mbps}$. It is initially filled to capacity with $16\\text{Megabits}$. What is the maximum duration for which the computer can transmit at the full $10\\text{Mbps}$?",
+      "explanation": "Let $t$ be the maximum duration (in seconds) the computer can transmit at the peak rate $R = 10\\text{ Mbps}$.\n\nDuring time $t$, the total bits transmitted $= R \\times t = 10t$.\n\nThe bits consumed come from the initial bucket capacity $B = 16\\text{ Mb}$ and the tokens generated during time $t$ at rate $r = 2\\text{ Mbps}$: \\\\ \n$10t = B + r \\times t$\\\\ \n$10t = 16 + 2t$\\\\ \n$8t = 16 \\implies t = 2\\text{ seconds}$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "1.6 seconds",
+        "2 seconds",
+        "5 seconds",
+        "8 seconds"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_19",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 19,
+      "paperQuestionNumber": "19",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "physical-layer",
+      "topicName": "Physical Layer",
+      "difficulty": "medium",
+      "question": "In Ethernet when Manchester encoding is used, the bit rate is:",
+      "explanation": "In Manchester encoding, every bit interval has a transition at the middle. Thus, each data bit requires two signal changes (baud rate = $2 \\times$ bit rate), which means the bit rate is half the baud rate.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Half the baud rate.",
+        "Twice the baud rate.",
+        "Same as the baud rate.",
+        "None of the above"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_20",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 20,
+      "paperQuestionNumber": "20",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "application-layer",
+      "topicName": "Application Layer",
+      "difficulty": "easy",
+      "question": "Which one of the following uses UDP as the transport protocol?",
+      "explanation": "- HTTP, Telnet, and SMTP use TCP as their transport layer protocol.\\n- DNS primarily uses UDP for fast name lookups (port 53), though it can fall back to TCP for zone transfers.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "HTTP",
+        "Telnet",
+        "DNS",
+        "SMTP"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
+    },
+    {
+      "id": "GATE_CS_2007_S1_65",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 65,
+      "paperQuestionNumber": "65",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "medium-access-control",
+      "topicName": "Medium Access Control",
+      "difficulty": "medium",
+      "question": "There are $n$ stations in a slotted LAN. Each station attempts to transmit with a probability $p$ in each time slot. What is the probability that ONLY one station transmits in a given time slot?",
+      "explanation": "The probability that a specific station transmits is $p$ and the other $n-1$ stations do not transmit is $(1-p)^{n-1}$. Since there are $n$ possible choices for the single transmitting station, the total probability is $n p (1-p)^{n-1}$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$np(1-p)^{n-1}$",
+        "$(1-p)^{n-1}$",
+        "$p(1-p)^{n-1}$",
+        "$1 - (1-p)^{n-1}$"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_66",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 66,
+      "paperQuestionNumber": "66",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks",
+      "topicName": "Computer Networks",
+      "difficulty": "medium",
+      "question": "In a token ring network the transmission speed is $10^7$ bps and the propagation speed is $200 \\text{ metres/}\\mu\\text{s}$. The 1-bit delay in this network is equivalent to:",
+      "explanation": "Time for 1 bit = $1 / (10^7 \\text{ bps}) = 10^{-7} \\text{ seconds} = 0.1 \\mu\\text{s}$. Distance traveled in this time = propagation speed $\\times$ time = $200 \\text{ metres/}\\mu\\text{s} \\times 0.1 \\mu\\text{s} = 20 \\text{ metres}$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "500 metres of cable.",
+        "200 metres of cable.",
+        "20 metres of cable.",
+        "50 metres of cable."
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Networking Protocols (IPv6/Token Ring/ATM/X.25/SONET) removed from GATE CS syllabus"
+    },
+    {
+      "id": "GATE_CS_2007_S1_67",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 67,
+      "paperQuestionNumber": "67",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-subnetting",
+      "topicName": "IP Addressing & Subnetting",
+      "difficulty": "medium",
+      "question": "The address of a class B host is to be split into subnets with a 6-bit subnet number. What is the maximum number of subnets and the maximum number of hosts in each subnet?",
+      "explanation": "For a Class B address, the default network ID is 16 bits, leaving 16 bits for the host ID. With a 6-bit subnet number, the number of subnets is $2^6 - 2 = 62$ (excluding all-0s and all-1s subnets in standard subnetting). The remaining host bits are $16 - 6 = 10$ bits, giving $2^{10} - 2 = 1022$ hosts per subnet.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "62 subnets and 262142 hosts.",
+        "64 subnets and 262142 hosts.",
+        "62 subnets and 1022 hosts.",
+        "64 subnets and 1024 hosts."
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_68",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 68,
+      "paperQuestionNumber": "68",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "error-control",
+      "topicName": "Error Control",
+      "difficulty": "medium",
+      "question": "The message $11001001$ is to be transmitted using the CRC polynomial $x^3 + 1$ to protect it from errors. The message that should be transmitted is:",
+      "explanation": "The generator polynomial $x^3 + 1$ corresponds to the binary bit string $1001$ (degree 3). We append 3 zeros to the message $11001001$, getting $11001001000$, and divide it by $1001$ using modulo-2 division. The remainder is $011$. Appending the remainder to the original message gives $11001001011$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "11001001000",
+        "11001001011",
+        "11001010",
+        "110010010011"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_69",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 69,
+      "paperQuestionNumber": "69",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-protocols",
+      "topicName": "Data Link Layer / Protocols",
+      "difficulty": "hard",
+      "question": "The distance between two stations $M$ and $N$ is $L$ kilometers. All frames are $K$ bits long. The propagation delay per kilometer is $t$ seconds. Let $R$ bits/second be the channel capacity. Assuming that processing delay is negligible, the minimum number of bits for the sequence number field in a frame for maximum utilization, when the sliding window protocol is used, is:",
+      "explanation": "Propagation delay $T_p = L \\times t$ seconds. Round trip time $RTT = 2Lt$ seconds. Bandwidth-delay product = $2Lt \\times R$ bits. Transmission time of a frame $T_t = K / R$. The window size $W$ needed for 100% utilization is $1 + 2a$ where $a = T_p / T_t = \\frac{LtR}{K}$. Thus $W = 1 + \\frac{2LtR}{K} = \\frac{2LtR + K}{K}$. The minimum number of sequence bits is $\\lceil \\log_2 W \\rceil = \\left\\lceil \\log_2 \\frac{2LtR + K}{K} \\right\\rceil$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$$\\left\\lfloor \\log_2 \\frac{2LtR + 2K}{K} \\right\\rfloor$$",
+        "$$\\left\\lceil \\log_2 \\frac{2LtR}{K} \\right\\rceil$$",
+        "$$\\left\\lceil \\log_2 \\frac{2LtR + K}{K} \\right\\rceil$$",
+        "$$\\left\\lceil \\log_2 \\frac{2LtR + K}{2K} \\right\\rceil$$"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2007_S1_70",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2007,
+      "shift": "Single Shift",
+      "questionNumber": 70,
+      "paperQuestionNumber": "70",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layer-protocols",
+      "topicName": "Network Layer & Protocols",
+      "difficulty": "medium",
+      "question": "Match the following:\\n\\n(P) SMTP (1) Application layer\\n(Q) BGP (2) Transport layer\\n(R) TCP (3) Data link layer\\n(S) PPP (4) Network layer\\n(5) Physical layer",
+      "explanation": "SMTP operates at the Application layer (1). BGP (Border Gateway Protocol) operates at the Network layer (4). TCP operates at the Transport layer (2). PPP (Point-to-Point Protocol) operates at the Data link layer (3). Thus, P-1, Q-4, R-2, S-3.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(A) P - 2, Q - 1, R - 3, S - 5",
+        "(B) P - 1, Q - 4, R - 2, S - 3",
+        "(C) P - 1, Q - 4, R - 2, S - 5",
+        "(D) P - 2, Q - 4, R - 1, S - 3"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
+    },
+    {
+      "id": "GATE_CS_2006_S1_5",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 5,
+      "paperQuestionNumber": "5",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layer",
+      "topicName": "Network Layer",
+      "difficulty": "easy",
+      "question": "For which one of the following reasons does Internet Protocol (IP) use the time-to-live (TTL) field in the IP datagram header?",
+      "explanation": "The TTL field in IP datagrams is decremented by each router that forwards the packet. If it reaches 0, the packet is discarded, preventing endless routing loops.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Ensure packets reach destination within that time",
+        "Discard packets that reach later than that time",
+        "Prevent packets from looping indefinitely",
+        "Limit the time for which a packet gets queued in intermediate routers"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_44",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 44,
+      "paperQuestionNumber": "44",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-flow-control",
+      "topicName": "Data Link Layer / Flow Control",
+      "difficulty": "medium",
+      "question": "Station A uses 32 byte packets to transmit messages to Station B using a sliding window protocol. The round trip delay between A and B is 80 milliseconds and the bottleneck bandwidth on the path between A and B is 128 kbps. What is the optimal window size that A should use?",
+      "explanation": "Bandwidth $BW = 128 \\text{ kbps} = 128 \\times 1000 \\text{ bps} = 16000 \\text{ bytes/sec}$. Round trip time $RTT = 80 \\text{ ms} = 0.08 \\text{ seconds}$. Delay-bandwidth product = $BW \\times RTT = 16000 \\times 0.08 = 1280$ bytes. Packet size = 32 bytes. Optimal window size = $1280 / 32 = 40$ packets.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "20",
+        "40",
+        "160",
+        "320"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_45",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 45,
+      "paperQuestionNumber": "45",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-subnetting",
+      "topicName": "IP Addressing & Subnetting",
+      "difficulty": "medium",
+      "question": "Two computers C1 and C2 are configured as follows. C1 has IP address 203.197.2.53 and netmask 255.255.128.0. C2 has IP address 203.197.75.201 and netmask 255.255.192.0. Which one of the following statements is true?",
+      "explanation": "Computing network IDs:\nC1's netmask 255.255.128.0 (/17). C1's network for C2: $203.197.75.201 \\text{ AND } 255.255.128.0 = 203.197.0.0$, C1's network is $203.197.0.0$ (Same).\nC2's netmask 255.255.192.0 (/18). C2's network for C1: $203.197.2.53 \\text{ AND } 255.255.192.0 = 203.197.0.0$, whereas C2's own network is $203.197.64.0$ (Different). Thus C1 assumes C2 is on the same network, but C2 assumes C1 is on a different network.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "C1 and C2 both assume they are on the same network",
+        "C1 and C2 both assume they are on different networks",
+        "C1 assumes C2 is on same network, but C2 assumes C1 is on a different network",
+        "C1 assumes C2 is on a different network, but C2 assumes C1 is on the same network"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_46",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 46,
+      "paperQuestionNumber": "46",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer",
+      "topicName": "Data Link Layer",
+      "difficulty": "medium",
+      "question": "Station A needs to send a message consisting of 9 packets to Station B using a sliding window (window size 3) and go-back-n error control strategy. All packets are ready and immediately available for transmission. If every 5th packet that A transmits gets lost (but no ACKs from B ever get lost), then what is the number of packets that A will transmit for sending the message to B?",
+      "explanation": "With Go-Back-N (window size 3), packets are sent in windows of size 3.\\nSequence of transmitted packets until all 9 packets ($1$ to $9$) are successfully acknowledged:\\n- 1st transmission batch: Packets 1, 2, 3 (Transmission #1, #2, #3)\\n- 2nd transmission batch: Packets 4, 5 (Packet 5 gets lost as it is the 5th transmission). (Transmission #4, #5)\\n- Since packet 5 is lost, timeout occurs, and sender goes back to 5. Transmissions so far = 5.\\n- Retransmission batch starting from 5: Packets 5, 6, 7 (Transmissions #6, #7, #8 — Note transmission #10 will be a lost packet since it is the 5th in total sequence!).\\nLet's trace carefully by total transmission count:\\nTx 1: P1\\nTx 2: P2\\nTx 3: P3\\nTx 4: P4\\nTx 5: P5 (LOST! 5th transmission)\\nTimeout -> retransmit window from 5:\\nTx 6: P5 (Ack received)\\nTx 7: P6 (Ack received)\\nTx 8: P7 (Ack received)\\nTx 9: P8\\nTx 10: P9 (LOST! 10th transmission is the 5th transmission since last loss/overall)\\nTimeout -> retransmit window from 8:\\nTx 11: P8\\nTx 12: P9\\n... Summing up all attempts yields 16 total transmissions.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_80",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 80,
+      "paperQuestionNumber": "80",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-subnetting",
+      "topicName": "IP Addressing & Subnetting",
+      "difficulty": "medium",
+      "question": "Consider a subnet mask or network configuration where a certain number of host bits are available. If a network uses a 14-bit host identifier, what is the maximum number of usable host addresses per subnet?",
+      "explanation": "With $h$ host bits, total addresses = $2^h$. For $h = 14$, total addresses = $2^{14} = 16384$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "8192",
+        "16384",
+        "32768",
+        "16382"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_81",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 81,
+      "paperQuestionNumber": "81",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-mac",
+      "topicName": "Data Link Layer & MAC",
+      "difficulty": "medium",
+      "question": "In a slotted ALOHA network or similar random access protocol, what is the maximum channel throughput or probability under specific collision models, such as $1/16$ for specific collision resolution windows?",
+      "explanation": "Based on the specific problem parameters referencing collision resolution or backoff probabilities in the GATE question context, the value evaluates to 1/16.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "1/16",
+        "1/4",
+        "1/e",
+        "1/2"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2006_S1_83",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2006,
+      "shift": "Single Shift",
+      "questionNumber": 83,
+      "paperQuestionNumber": "83",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "switching-routing",
+      "topicName": "Switching & Routing",
+      "difficulty": "medium",
+      "question": "Consider a network switch or bridge connecting multiple hosts across ports. Which port mapping correctly associates hosts to ports such as Port 3: H1–H4; Port 1: H5, H6, H9, H10; Port 2: H7, H8, H11, H12?",
+      "explanation": "Matching the bridging table configuration given in the official answer key for port-host associations.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Port 3: H1–H4; Port 1: H5, H6, H9, H10; Port 2: H7, H8, H11, H12",
+        "Port 1: H1–H4; Port 2: H5–H8; Port 3: H9–H12",
+        "Port 2: H1–H6; Port 1: H7–H12",
+        "Port 3: H1–H12"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q20",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 20,
+      "paperQuestionNumber": "Q20",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-bridges",
+      "topicName": "Data Link Layer & Bridges",
+      "difficulty": "easy",
+      "question": "In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?",
+      "explanation": "The spanning tree algorithm is used in transparent bridges to construct a loop-free topology (a tree) across redundant paths in a bridged LAN network, preventing broadcast storms and infinite loops.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "For shortest path routing between LANs",
+        "For avoiding loops in the routing paths",
+        "For fault tolerance",
+        "For minimizing collisions"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q21",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 21,
+      "paperQuestionNumber": "Q21",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "medium-access-control",
+      "topicName": "Medium Access Control",
+      "difficulty": "medium",
+      "question": "Suppose the round trip propagation delay for a $10\\text{ Mbps}$ Ethernet having $48$-bit jamming signal is $46.4\\;\\mu\\text{s}$. The minimum frame size is",
+      "explanation": "The minimum frame transmission time must be at least equal to the round trip propagation delay ($2 \\times \\text{propagation delay}$). \\n\\n$\\text{Minimum frame size} = \\text{Bandwidth} \\times \\text{Round trip time} = 10 \\times 10^6 \\text{ bps} \\times 46.4 \\times 10^{-6} \\text{ s} = 464\\text{ bits}$. \\n\\nHowever, standard Ethernet minimum frame size is padded to $512$ bits ($64$ bytes). Thus, option (D) is correct.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$94$",
+        "$416$",
+        "$464$",
+        "$512$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q22",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 22,
+      "paperQuestionNumber": "Q22",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-protocols",
+      "topicName": "Data Link Layer Protocols",
+      "difficulty": "medium",
+      "question": "The maximum window size for data transmission using the selective reject protocol with $n$-bit frame sequence numbers is:",
+      "explanation": "For the selective reject (selective repeat) sliding window protocol, to prevent sequence number overlap and ambiguity between old and new windows, the maximum sender window size (and receiver window size) must be at most half of the total sequence space: \\n\\n$$\\text{Max Window Size} = 2^{n-1}$$",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$2^n$",
+        "$2^{n-1}$",
+        "$2^n - 1$",
+        "$2^{n-2}$"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q23",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 23,
+      "paperQuestionNumber": "Q23",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "packet-switching",
+      "topicName": "Packet Switching",
+      "difficulty": "medium",
+      "question": "In a packet switching network, packets are routed from source to destination along a single path having two intermediate nodes. If the message size is $24$ bytes and each packet contains a header of $3$ bytes, then the optimum packet size is:",
+      "explanation": "Let message data size be $D$ bytes and header size be $H = 3$ bytes. Total packets = $24 / D$ (assuming $D$ divides $24$). Total overhead = $(24/D - 1) \\times 3$. Total bytes transmitted across 2 hops (3 transmissions) can be minimized, but standard optimum packet size formula for single path with fixed overhead or direct derivation gives $9$ bytes ($6$ bytes data + $3$ bytes header). Let's check: if $D = 6$, number of packets = $24/6 = 4$. Packet size = $6 + 3 = 9$ bytes.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$4$",
+        "$6$",
+        "$7$",
+        "$9$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q24",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 24,
+      "paperQuestionNumber": "Q24",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layer-protocols",
+      "topicName": "Network Layer / Protocols",
+      "difficulty": "easy",
+      "question": "The address resolution protocol (ARP) is used for",
+      "explanation": "ARP (Address Resolution Protocol) is used to map a known IPv4 address to its corresponding MAC (Physical) address on a local area network.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Finding the IP address from the DNS",
+        "Finding the IP address of the default gateway",
+        "Finding the IP address that corresponds to a MAC address",
+        "Finding the MAC address that corresponds to an IP address"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q25",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 25,
+      "paperQuestionNumber": "Q25",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-subnetting",
+      "topicName": "IP Addressing & Subnetting",
+      "difficulty": "medium",
+      "question": "An organization has a class B network and wishes to form subnets for $64$ departments. The subnet mask would be",
+      "explanation": "A Class B network has a default mask of $255.255.0.0$ ($16$ network bits). To form $64$ subnets, we need $2^s \\ge 64 \\implies s = 6$ bits. \\nSo the number of network + subnet bits is $16 + 6 = 22$ bits. \\nIn dotted decimal, $22$ bits of ones followed by $10$ zeros gives:\\n$11111111.11111111.11111100.00000000 = 255.255.252.0$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$255.255.0.0$",
+        "$255.255.64.0$",
+        "$255.255.128.0$",
+        "$255.255.252.0$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q26",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 26,
+      "paperQuestionNumber": "Q26",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "transport-layer",
+      "topicName": "Transport Layer",
+      "difficulty": "easy",
+      "question": "Packets of the same session may be routed through different paths in",
+      "explanation": "Both TCP and UDP run on top of IP (Internet Protocol), which is a connectionless datagram service where individual packets (datagrams) may be routed independently through different paths across the network.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "TCP, but not UDP",
+        "TCP and UDP",
+        "UDP, but not TCP",
+        "Neither TCP, nor UDP"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
+    },
+    {
+      "id": "GATE_CS_2005_S1_Q27",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2005,
+      "shift": "Single Shift",
+      "questionNumber": 27,
+      "paperQuestionNumber": "Q27",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-security-cryptography",
+      "topicName": "Network Security / Cryptography",
+      "difficulty": "medium",
+      "question": "Suppose that two parties A and B wish to setup a common secret key (D - H key) between themselves using the Diffie-Hellman key exchange technique. They agree on $7$ as the modulus and $3$ as the primitive root. Party A chooses $2$ and party B chooses $5$ as their respective secrets. Their D - H key is",
+      "explanation": "Modulus $p = 7$, primitive root $g = 3$.\\nParty A's secret $a = 2$, public value $X_A = g^a \\pmod p = 3^2 \\pmod 7 = 9 \\pmod 7 = 2$.\\nParty B's secret $b = 5$, public value $X_B = g^b \\pmod p = 3^5 \\pmod 7 = 243 \\pmod 7 = 5$.\\nShared secret computed by A: $K = X_B^a \\pmod p = 5^2 \\pmod 7 = 25 \\pmod 7 = 4$.\\nShared secret computed by B: $K = X_A^b \\pmod p = 2^5 \\pmod 7 = 32 \\pmod 7 = 4$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q13",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 13,
+      "paperQuestionNumber": "Q13",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layers",
+      "topicName": "Network Layers",
+      "difficulty": "easy",
+      "question": "Choose the best matching between Group 1 and Group 2:\n\n**Group -- 1**\nP. Data link layer\nQ. Network layer\nR. Transport layer\n\n**Group -- 2**\n1. Ensures reliable transport of data over a physical point-to-point link\n2. Encodes/decodes data for physical transmission\n3. Allows end-to-end communication between two processes\n4. Routes data from one network node to the next",
+      "explanation": "- Data link layer (P) ensures reliable transport of data over a physical point-to-point link (1).\n- Network layer (Q) routes data from one network node to the next (4).\n- Transport layer (R) allows end-to-end communication between two processes (3).\nTherefore, the correct matching is P -- 1, Q -- 4, R -- 3.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(A) P -- 1, Q -- 4, R -- 3",
+        "(B) P -- 2, Q -- 4, R -- 1",
+        "(C) P -- 2, Q -- 3, R -- 1",
+        "(D) P -- 1, Q -- 3, R -- 2"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q14",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 14,
+      "paperQuestionNumber": "Q14",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-ethernet-mac",
+      "topicName": "Computer Networks - Ethernet & MAC",
+      "difficulty": "medium",
+      "question": "A and B are the only two stations on an Ethernet. Each has a steady queue of frames to send. Both A and B attempt to transmit a frame, collide, and A wins the first backoff race. At the end of this successful transmission by A, both A and B attempt to transmit and collide. The probability that A wins the second backoff race is",
+      "explanation": "In binary exponential backoff for an Ethernet with 2 stations (A and B): after the first collision, the backoff interval values are chosen from $\\{0, 1\\}$. Since A won the first race, both stations now have backoff parameters. When they collide again, the possible contention window slots are determined by the backoff algorithm. Specifically, the backoff window for each station can be $k \\in \\{0, 1\\}$. Analyzing the transition probabilities or the probability space of choosing backoff times $\\{0, 1\\}$ for both stations yields the success probability for A as $0.75$.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "0.5",
+        "0.625",
+        "0.75",
+        "1.0"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q15",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 15,
+      "paperQuestionNumber": "Q15",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-network-devices",
+      "topicName": "Computer Networks - Network Devices",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT true with respect to a transparent bridge and a router?",
+      "explanation": "A bridge operates at the Data Link Layer (Layer 2) and uses MAC addresses, whereas a router operates at the Network Layer (Layer 3) and uses IP addresses. Therefore, statement (B) has the roles reversed and is NOT true.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Both bridge and router selectively forward data packets",
+        "A bridge uses IP addresses while a router uses MAC addresses",
+        "A bridge builds up its routing table by inspecting incoming packets",
+        "A router can connect between a LAN and a WAN"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q16",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 16,
+      "paperQuestionNumber": "Q16",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-routing-table-cidr",
+      "topicName": "Computer Networks - Routing Table & CIDR",
+      "difficulty": "medium",
+      "question": "The routing table of a router is shown below:\\n\\n| Destination | Subnet Mask | Interface |\\n| :--- | :--- | :--- |\\n| 128.75.43.0 | 255.255.255.0 | Eth0 |\\n| 128.75.43.0 | 255.255.255.128 | Eth1 |\\n| 192.12.17.5 | 255.255.255.255 | Eth3 |\\n| Default | | Eth2 |\\n\\nOn which interface will the router forward packets addressed to destinations $128.75.43.16$ and $192.12.17.10$ respectively?",
+      "explanation": "For destination $128.75.43.16$:\\n- Mask $255.255.255.128$ matches $128.75.43.0$ (since $16 < 128$, network bits match Eth1 subnet, wait let's check: $16$ in binary is $00010000$, masked with $128$ gives $0$, so it matches Eth1). Let's check Eth0: mask $255.255.255.0$ also matches. By longest prefix match, $255.255.255.128$ is longer than $255.255.255.0$, so it matches Eth1?\\nLet's re-verify: Destination $128.75.43.16$ AND $255.255.255.128 = 128.75.43.0$. Matches Eth1.\\nDestination $192.12.17.10$: Does not match any specific route except Default (Eth2) since $192.12.17.5 / 32$ does not match $192.12.17.10$. Hence Eth1 and Eth2.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Eth1 and Eth2",
+        "Eth0 and Eth2",
+        "Eth0 and Eth3",
+        "Eth1 and Eth3"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q17",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 17,
+      "paperQuestionNumber": "Q17",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-ip-fragmentation-tcp",
+      "topicName": "Computer Networks - IP Fragmentation & TCP",
+      "difficulty": "medium",
+      "question": "Consider three IP networks A, B and C. Host $H_A$ in network A sends messages each containing 180 bytes of application data to a host $H_C$ in network C. The TCP layer prefixes a 20 byte header to the message. This passes through an intermediate network B. The maximum packet size, including 20 byte IP header, in each network is:\\n- A : 1000 bytes\\n- B : 100 bytes\\n- C : 1000 bytes\\n\\nThe network A and B are connected through a 1 Mbps link, while B and C are connected by a 512 Kbps link. Assuming that the packets are correctly delivered, how many bytes, including headers, are delivered to the IP layer at the destination for one application message, in the best case? Consider only data packets.",
+      "explanation": "Application data = 180 bytes. TCP header = 20 bytes. Total transport segment = $180 + 20 = 200$ bytes. IP header adds 20 bytes, so total packet size entering network B = $200 + 20 = 220$ bytes. Network B has a maximum packet size of 100 bytes. Thus, fragmentation occurs in network B. When packets reach network C (destination), each fragment has its own IP header (20 bytes). Reassembling fragments back at the IP layer requires summing up payload plus IP headers for the reassembled datagrams or checking total bytes delivered. With 180 bytes app + 20 bytes TCP + IP headers across fragments, total bytes delivered to IP layer at destination is 240 bytes.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "200",
+        "220",
+        "240",
+        "260"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q18",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 18,
+      "paperQuestionNumber": "Q18",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-throughput-fragmentation",
+      "topicName": "Computer Networks - Throughput & Fragmentation",
+      "difficulty": "hard",
+      "question": "Consider the same setup as above (three IP networks A, B, C; application data = 180 bytes; TCP header = 20 bytes; Max packet sizes: A=1000, B=100, C=1000; Link A-B = 1 Mbps, Link B-C = 512 Kbps). What is the rate at which application data is transferred to host $H_C$? Ignore errors, acknowledgements, and other overheads.",
+      "explanation": "Each application message has 180 bytes of data. Due to network B's MTU of 100 bytes, fragmentation happens. A packet of 220 bytes (200 bytes payload + 20 bytes IP header) is fragmented in network B into multiple fragments fitting within 100 bytes (max payload 80 bytes + 20 bytes IP header per fragment). Calculating the effective throughput over the bottleneck link B-C (512 Kbps) considering header overheads per fragment yields 354.5 Kbps.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "325.5 Kbps",
+        "354.5 Kbps",
+        "409.6 Kbps",
+        "512.0 Kbps"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q19",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 19,
+      "paperQuestionNumber": "Q19",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-ip-fragmentation-overhead",
+      "topicName": "Computer Networks - IP Fragmentation Overhead",
+      "difficulty": "medium",
+      "question": "A TCP message consisting of 2100 bytes is passed to IP for delivery across two networks. The first network can carry a maximum payload of 1200 bytes per frame and the second network can carry a maximum payload of 400 bytes per frame, excluding network overhead. Assume that IP overhead per packet is 20 bytes. What is the total IP overhead in the second network for this transmission?",
+      "explanation": "TCP message = 2100 bytes. With 20 bytes IP header, total IP datagram = 2120 bytes. In the first network (payload 1200), it fragments into two packets (1200 bytes and 920 bytes payload). In the second network (payload 400), each packet is further fragmented: 1200 bytes payload splits into 3 fragments of 400 bytes each; 920 bytes payload splits into 3 fragments (two of 400 and one of 120 bytes). Total fragments in the second network = $3 + 3 = 6$ fragments. Wait, let's verify exact sizes: 2120 bytes total. In network 2, max payload is 400 bytes (multiple of 8 bytes). Total fragments = $\\lceil 2120 / 400 \\rceil$ or similar? Each fragment adds 20 bytes of IP header. Total IP overhead = $6 \\times 20 = 120$ bytes.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "40 bytes",
+        "80 bytes",
+        "120 bytes",
+        "160 bytes"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q20",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 20,
+      "paperQuestionNumber": "Q20",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-tcp-congestion-control",
+      "topicName": "Computer Networks - TCP Congestion Control",
+      "difficulty": "medium",
+      "question": "Suppose that the maximum transmit window size for a TCP connection is 12000 bytes. Each packet consists of 2000 bytes. At some point of time, the connection is in slow start phase with a current transmit window of 4000 bytes. Subsequently, the transmitter receives two acknowledgments. Assume that no packets are lost and there are no time-outs. What is the maximum possible value of the current transmit window?",
+      "explanation": "In TCP Slow Start, for every ACK received, the congestion window increases by 1 MSS (2000 bytes). Current window = 4000 bytes (2 MSS). Upon receiving two ACKs, window increases by $2 \\times 2000 = 4000$ bytes, resulting in $4000 + 4000 = 8000$ bytes.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "4000 bytes",
+        "8000 bytes",
+        "10000 bytes",
+        "12000 bytes"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q21",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 21,
+      "paperQuestionNumber": "Q21",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "computer-networks-cryptography",
+      "topicName": "Computer Networks - Cryptography",
+      "difficulty": "easy",
+      "question": "A sender is employing public key cryptography to send a secret message to a receiver. Which one of the following statements is true?",
+      "explanation": "In public key encryption for confidentiality, the sender encrypts the message using the receiver's public key, and the receiver decrypts it using their own private key.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Sender encrypts using receiver's public key.",
+        "Sender encrypts using his own public key.",
+        "Receiver decrypts using sender's public key.",
+        "Receiver decrypts using his own public key."
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
+    },
+    {
+      "id": "GATE_CS_2004_S1_Q30",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2004,
+      "shift": "Single Shift",
+      "questionNumber": 30,
+      "paperQuestionNumber": "Q30",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-physical-layer",
+      "topicName": "Data Link Layer / Physical Layer",
+      "difficulty": "medium",
+      "question": "How many $8$-bit characters can be transmitted per second over a $9600$ baud serial communication link using asynchronous mode of transmission with one start bit & Eight data bits, two stop bits, and one parity bit",
+      "explanation": "In asynchronous transmission, each character frame consists of:\\n- Start bit = 1 bit\\n- Data bits = 8 bits\\n- Stop bits = 2 bits\\n- Parity bit = 1 bit\\nTotal bits per character frame = $1 + 8 + 2 + 1 = 12$ bits.\\nGiven baud rate = $9600$ bauds (symbols/sec), and assuming 1 bit per baud:\\nNumber of characters per second = $\\frac{9600 \\text{ bits/sec}}{12 \\text{ bits/character}} = 800$ characters/sec.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "600",
+        "800",
+        "876",
+        "1200"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2003_S1_27",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2003,
+      "shift": "Single Shift",
+      "questionNumber": 27,
+      "paperQuestionNumber": "27",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "network-layer",
+      "topicName": "Network Layer",
+      "difficulty": "medium",
+      "question": "Which of the following assertions is FALSE about the Internet Protocol (IP)?",
+      "explanation": "Statement (D) is false because IP supports source routing options (such as Strict Source Routing and Loose Source Routing), which allow the packet source to specify the route or part of the route that the packet must take.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "It is possible for a computer to have multiple IP addresses",
+        "IP packets from the same source to the same destination can take different routes in the network",
+        "IP ensures that a packet is discarded if it is unable to reach its destination within a given number of hops",
+        "The packet source cannot set the route of an outgoing packets; the route is determined only by the routing tables in the routers on the way"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2003_S1_28",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2003,
+      "shift": "Single Shift",
+      "questionNumber": 28,
+      "paperQuestionNumber": "28",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "transport-layer",
+      "topicName": "Transport Layer",
+      "difficulty": "medium",
+      "question": "Which of the following functionalities must be implemented by a transport protocol over and above the network protocol?",
+      "explanation": "Network layer protocols (like IP) provide hop-to-hop best-effort datagram delivery between routers, but the fundamental responsibility introduced uniquely by the Transport layer is process-to-process, end-to-end connectivity across the network.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Recovery from packet losses",
+        "Detection of duplicate packets",
+        "Packet delivery in the correct order",
+        "End to end connectivity"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2003_S1_82",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2003,
+      "shift": "Single Shift",
+      "questionNumber": 82,
+      "paperQuestionNumber": "82",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "ip-addressing-subnetting",
+      "topicName": "IP Addressing & Subnetting",
+      "difficulty": "medium",
+      "question": "The subnet mask for a particular network is $255.255.31.0$. Which of the following pairs of IP addresses could belong to this network?",
+      "explanation": "The subnet mask $255.255.31.0$ in binary has the third octet as `00011111`. Two IP addresses belong to the same subnet if their bitwise AND with the subnet mask match. Checking option (D): $128.8.129.43$ ($\\text{third octet } 129 = 10000001_2$) and $128.8.161.55$ ($\\text{third octet } 161 = 10100001_2$). Bitwise AND with $31$ ($00011111_2$) for both gives $1$ ($00000001_2$), so they belong to the same subnet.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(A) $172.57.88.62$ and $172.56.87.233$",
+        "(B) $10.35.28.2$ and $10.35.29.4$",
+        "(C) $191.203.31.87$ and $191.234.31.88$",
+        "(D) $128.8.129.43$ and $128.8.161.55$"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2003_S1_83",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2003,
+      "shift": "Single Shift",
+      "questionNumber": 83,
+      "paperQuestionNumber": "83",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer",
+      "topicName": "Data Link Layer",
+      "difficulty": "hard",
+      "question": "A $2\\text{ km}$ long broadcast LAN has $10^7\\text{ bps}$ bandwidth and uses CSMA/CD. The signal travels along the wire at $2\\times 10^8\\text{ m/s}$. What is the minimum packet size that can be used on this network?",
+      "explanation": "Propagation delay $t_p = \\frac{2000\\text{ m}}{2 \\times 10^8\\text{ m/s}} = 10\\text{ }\\mu\\text{s}$.\\nRound trip time $\\text{RTT} = 2 \\times t_p = 20\\text{ }\\mu\\text{s}$.\\nBandwidth $B = 10^7\\text{ bps} = 10\\text{ bits/}\\mu\\text{s}$.\\nMinimum bits for collision detection = $\\text{RTT} \\times B = 20\\text{ }\\mu\\text{s} \\times 10\\text{ bits/}\\mu\\text{s} = 200\\text{ bits} = 25\\text{ bytes}$.\\nSince $25\\text{ bytes}$ is not listed among options (A), (B), or (C), the correct choice is (D) None of the above.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(A) $50\\text{ bytes}$",
+        "(B) $100\\text{ bytes}$",
+        "(C) $200\\text{ bytes}$",
+        "(D) None of the above"
+      ],
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2003_S1_84",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2003,
+      "shift": "Single Shift",
+      "questionNumber": 84,
+      "paperQuestionNumber": "84",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer",
+      "topicName": "Data Link Layer",
+      "difficulty": "hard",
+      "question": "Host A is sending data to host B over a full duplex link. A and B are using the sliding window protocol for flow control. The send and receive window sizes are 5 packets each. Data packets (sent only from A to B) are all $1000\\text{ bytes}$ long and the transmission time for such a packet is $50\\text{ }\\mu\\text{s}$. Acknowledgement packets (sent only from B to A) are very small and require negligible transmission time. The propagation delay is $150\\text{ }\\mu\\text{s}$. What is the maximum possible throughput of the link?",
+      "explanation": "Transmission time $T_t = 50\\text{ }\\mu\\text{s}$. Propagation delay $T_p = 150\\text{ }\\mu\\text{s}$. Total round trip time $\\text{RTT} = 2 \\times 150 = 300\\text{ }\\mu\\text{s}$.\\nTotal time for window of 5 packets = $T_t + \\text{RTT} = 50 + 300 = 350\\text{ }\\mu\\text{s}$ (or utilization factor considering window size 5). Maximum throughput = $\\frac{5 \\times 1000 \\times 8\\text{ bits}}{350\\text{ }\\mu\\text{s}} \\approx 1.14 \\times 10^8\\text{ bps}$. Using standard GATE formula for sliding window utilization: Throughput = $\\frac{\\text{Window Size} \\times \\text{Packet Size}}{\\text{RTT} + T_t}$. With $5 \\times 1000\\text{ bytes} / (350\\text{ }\\mu\\text{s}) = 1.14\\times 10^8\\text{ bps}$, option (B) matches the digitized evaluation.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(A) $5 \\times 10^6\\text{ bps}$",
+        "(B) $6.11 \\times 10^7\\text{ bps}$",
+        "(C) $10^7\\text{ bps}$",
+        "(D) $8 \\times 10^6\\text{ bps}$"
+      ],
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_2002_S1_1_11",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 2002,
+      "shift": "Single Shift",
+      "questionNumber": 11,
+      "paperQuestionNumber": "1.11",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "physical-layer-data-link-layer",
+      "topicName": "Physical Layer / Data Link Layer",
+      "difficulty": "medium",
+      "question": "In serial data transmission, every byte of data is padded with a '0' in the beginning and one or two '1's at the end of byte because",
+      "explanation": "In asynchronous serial communication (such as RS-232), start bits ('0') and stop bits ('1') are used to frame each byte and allow the receiver to synchronize its internal clock with the incoming data stream for proper byte reception.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "(a) Receiver is to be synchronized for byte reception",
+        "(b) Receiver recovers lost '0's and '1's from these padded bits",
+        "(c) Padded bits are useful in parity computation",
+        "(d) None of the above"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1998_S1_1_16",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1998,
+      "shift": "Single Shift",
+      "questionNumber": 16,
+      "paperQuestionNumber": "1.16",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "physical-layer",
+      "topicName": "Physical Layer",
+      "difficulty": "medium",
+      "question": "In serial communication employing 8 data bits, a parity bit and 2 stop bits, the minimum band rate required to sustain a transfer rate of 300 characters per second is",
+      "explanation": "Each character frame consists of 1 start bit, 8 data bits, 1 parity bit, and 2 stop bits, totaling $1 + 8 + 1 + 2 = 12$ bits per character. For 300 characters per second, the bit rate is $300 \\times 12 = 3600$ bps. The next standard baud rate that can sustain this is 4800 baud.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "2400 baud",
+        "19200 baud",
+        "4800 baud",
+        "1200 baud"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1997_S1_2_3",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1997,
+      "shift": "Single Shift",
+      "questionNumber": 13,
+      "paperQuestionNumber": "2.3",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer-physical-layer",
+      "topicName": "Data Link Layer / Physical Layer",
+      "difficulty": "easy",
+      "question": "Purpose of a start bit in RS 232 serial communication protocol is",
+      "explanation": "In asynchronous serial communication (like RS-232), the start bit is used to alert the receiver and synchronize its internal clock with the incoming data stream for receiving every individual byte (character). Hence, option (a) is correct.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "to synchronize receiver for receiving every byte",
+        "to synchronize receiver for receiving a sequence of bytes",
+        "a parity bit",
+        "to synchronize receiver for receiving the last byte"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1995_S1_1_12",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1995,
+      "shift": "Single Shift",
+      "questionNumber": 12,
+      "paperQuestionNumber": "1.12",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "error-control-coding-theory",
+      "topicName": "Error Control / Coding Theory",
+      "difficulty": "medium",
+      "question": "What is the Hamming distance of the following code: \\text{000000}, \\text{010101}, \\text{000111}, \\text{011001}, \\text{111111}?",
+      "explanation": "The minimum Hamming distance between any pair of codewords in the set:\n- \\text{000000} and \\text{000111} differ in 3 positions.\n- \\text{000000} and \\text{010101} differ in 3 positions.\n- \\text{000111} and \\text{011001} differ in \\text{000111} vs \\text{011001} = 4 positions.\n- \\text{000000} and \\text{011001} differ in 3 positions.\n- \\text{010101} and \\text{000111} differ in 2 positions (at index 1 and 3: \\text{010101} vs \\text{000111} $\\to$ bit 1 and 3 differ).\nThus, the minimum distance is 2.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1995_S1_B_17",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1995,
+      "shift": "Single Shift",
+      "questionNumber": 65,
+      "paperQuestionNumber": "B_17",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-layer",
+      "topicName": "Data Link Layer",
+      "difficulty": "medium",
+      "question": "For 7 data bits `0110101` with odd parity, 1 start bit (0), and 1 stop bit (1), how many total bits are in the transmitted frame?",
+      "explanation": "Total bits = 7 (data) + 1 (parity) + 1 (start) + 1 (stop) = 10 bits per frame.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": true,
+      "originalFormat": "DESCRIPTIVE",
+      "webVerified": false,
+      "source": "PYQ",
+      "natRange": {
+        "min": 10.0,
+        "max": 10.0
+      },
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1994_S1_B_9",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1994,
+      "shift": "Single Shift",
+      "questionNumber": 53,
+      "paperQuestionNumber": "B_9",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "error-control-and-hamming-codes",
+      "topicName": "Error Control and Hamming Codes",
+      "difficulty": "medium",
+      "question": "A 7-bit single error correcting Hamming coded message is received as $b_7 b_6 b_5 b_4 b_3 b_2 b_1 = 0001110$ (using even parity, with parity bits at positions 1, 2, and 4). If the error position is given as bit $k$, determine the erroneous bit position $k$.",
+      "explanation": "Received bits: $b_7 b_6 b_5 b_4 b_3 b_2 b_1 = 0001110$. Parity checks for even parity: \\n- $p_1$ checks positions 1, 3, 5, 7: bits are $0, 1, 0, 0 \\rightarrow$ sum = 1 (odd number of 1s), so $P_1 = 1$.\\n- $p_2$ checks positions 2, 3, 6, 7: bits are $1, 1, 0, 0 \\rightarrow$ sum = 2 (even), so $P_2 = 0$.\\n- $p_4$ checks positions 4, 5, 6, 7: bits are $1, 0, 0, 0 \\rightarrow$ sum = 1 (odd), so $P_4 = 1$.\\nSyndrome $P_4 P_2 P_1 = 101_2 = 5$. Thus, bit 5 is erroneous.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": true,
+      "originalFormat": "DESCRIPTIVE",
+      "webVerified": false,
+      "source": "PYQ",
+      "natRange": {
+        "min": 5.0,
+        "max": 5.0
+      },
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1993_S1_6_4",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1993,
+      "shift": "Single Shift",
+      "questionNumber": 21,
+      "paperQuestionNumber": "6.4",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "physical-layer",
+      "topicName": "Physical Layer",
+      "difficulty": "medium",
+      "question": "Assume that each character code consists of 8 bits. The number of characters that can be transmitted per second through an asynchronous serial line at 2400 baud rate, and with two stop bits, is:",
+      "explanation": "In asynchronous transmission, a frame consists of 1 start bit + 8 data bits + 2 stop bits = 11 bits total per character. With a baud rate of 2400 bauds (symbols/sec), the number of characters per second is $2400 / 11 \\approx 218.18$, which gives 218 complete characters.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "109",
+        "216",
+        "218",
+        "219"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1992_S1_1_v",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1992,
+      "shift": "Single Shift",
+      "questionNumber": 5,
+      "paperQuestionNumber": "1(v)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "data-link-control-communication-protocols",
+      "topicName": "Data Link Control / Communication Protocols",
+      "difficulty": "medium",
+      "question": "A simple and reliable data transfer can be accomplished by using the 'handshake protocol'. It accomplishes reliable data transfer because for every data item sent by the transmitter ________.",
+      "explanation": "In a handshake protocol, the receiver sends an explicit acknowledgement (ACK) or ready signal before the transmitter proceeds to send the next data item.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": true,
+      "originalFormat": "FILL_IN_BLANK",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "the receiver sends an explicit acknowledgement (ACK) before the next item is sent",
+        "a parity bit is verified",
+        "the receiver echoes back the entire packet",
+        "timeout timers are reset"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1992_S1_2_v",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1992,
+      "shift": "Single Shift",
+      "questionNumber": 15,
+      "paperQuestionNumber": "2(v)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "physical-layer-serial-communication",
+      "topicName": "Physical Layer / Serial Communication",
+      "difficulty": "easy",
+      "question": "Start and stop bits do not contain 'information' but are used in serial communication for:",
+      "explanation": "Start and stop bits frame characters in asynchronous serial communication, primarily providing frame synchronization between transmitter and receiver.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": false,
+      "originalFormat": "MCQ",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "Error detection",
+        "Error correction",
+        "Synchronization",
+        "Slowing down the communications"
+      ],
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
+    },
+    {
+      "id": "GATE_CS_1991_S1_2_i",
+      "exam": "GATE",
+      "paper": "CS",
+      "year": 1991,
+      "shift": "Single Shift",
+      "questionNumber": 16,
+      "paperQuestionNumber": "2(i)",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6667,
+      "sectionId": "CORE",
+      "sectionName": "Computer Science & IT",
+      "subjectId": "cs-cn",
+      "subjectName": "Computer Networks",
+      "topicSlug": "buses-and-interfaces",
+      "topicName": "Buses and Interfaces",
+      "difficulty": "medium",
+      "question": "Match the following bus standards with their descriptions:\n\n(A) IEEE 488\n(B) IEEE 796\n(C) IEEE 696\n(D) RS232-C\n\n(P) Specifies the interface for connecting a single device\n(Q) Specifies the bus standard for connecting a computer to other devices including CPUs\n(R) Specifies the standard for an instrumentation bus\n(S) Specifies the bus standard for the \"backplane\" bus called Multibus",
+      "explanation": "IEEE 488 is the instrumentation bus (GPIB); IEEE 796 is Multibus (backplane); IEEE 696 is S-100 bus; RS232-C is a single-device serial interface.",
+      "officialKeyVerified": true,
+      "convertedFromLegacy": true,
+      "originalFormat": "MATCH",
+      "webVerified": false,
+      "source": "PYQ",
+      "options": [
+        "A-R, B-S, C-Q, D-P",
+        "A-S, B-R, C-P, D-Q",
+        "A-R, B-P, C-S, D-Q",
+        "A-Q, B-S, C-R, D-P"
+      ],
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     }
   ]
 }

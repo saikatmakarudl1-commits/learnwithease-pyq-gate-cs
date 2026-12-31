@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-31T20:18:42.235134+00:00",
+  "windowYears": [
+    2022,
+    2026
+  ],
+  "shiftCount": 8,
+  "sampleQuestions": 507,
+  "typeCounts": {
+    "MCQ": 246,
+    "MSQ": 133,
+    "NAT": 128
+  },
+  "subjectMarksAvg": {
+    "general-aptitude": 15.0,
+    "cs-eng-math": 11.62,
+    "cs-digital-logic": 5.5,
+    "cs-coa": 9.5,
+    "cs-pds": 9.25,
+    "cs-algorithms": 10.5,
+    "cs-toc": 7.25,
+    "cs-compiler": 5.75,
+    "cs-os": 8.75,
+    "cs-dbms": 6.88,
+    "cs-cn": 7.5
+  }
+}

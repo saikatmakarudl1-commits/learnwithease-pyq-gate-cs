@@ -30,7 +30,8 @@
         "utterly",
         "mostly"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q02",
@@ -61,7 +62,8 @@
         "Kindly"
       ],
       "isMarksToAll": true,
-      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study."
+      "mtaRemark": "Marks to All (MTA) was awarded by the official GATE committee for this question. Full marks are granted automatically with zero negative marking; the closest intended answer(s) are highlighted for study.",
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q03",
@@ -91,7 +93,8 @@
         "8",
         "9"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q04",
@@ -121,7 +124,8 @@
         "More than half of the pregnant women received medical care at most once from a doctor.",
         "Less than half of the pregnant women received medical care at most once from a doctor."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q05",
@@ -151,7 +155,8 @@
         "The surface of the object may be concave in some places and convex in other places.",
         "The object can have edges, but no corners."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q06",
@@ -181,7 +186,8 @@
         "The health experts suggested to the Government of Zombieland to declare riding bicycles as mandatory.",
         "The Government of Zombieland believes that riding bicycles is a form of physical exercise."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q07",
@@ -211,7 +217,8 @@
         "both (i) and (ii) are correct",
         "neither (i) nor (ii) is correct"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q08",
@@ -241,7 +248,8 @@
         "(iv), (ii), (i), (iii)",
         "(iii), (ii), (i), (iv)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q09",
@@ -271,7 +279,8 @@
         "$f(x) \\neq \\text{constant}$ and $g(y) \\neq \\text{constant}$",
         "$f(x) + g(y) = f(x) - g(y)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q10",
@@ -302,7 +311,8 @@
         "Operation 1: A clockwise rotation by 90° about an axis perpendicular to the plane of the figure\nOperation 2: A reflection along a vertical line",
         "Operation 1: A counter clockwise rotation by 180° about an axis perpendicular to the plane of the figure\nOperation 2: A reflection along a vertical line"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q11",
@@ -332,7 +342,8 @@
         "S1, S2, and S3 are all TRUE.",
         "Only S1 and S3 are TRUE."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q12",
@@ -362,7 +373,8 @@
         "23, 17, 14, 6, 13, 10, 1, 5, 7, 15",
         "23, 14, 17, 1, 10, 13, 16, 12, 7, 5"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q13",
@@ -392,7 +404,8 @@
         "Both SLLdel and DLLdel are $O(1)$",
         "SLLdel is $O(n)$ and DLLdel is $O(1)$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q14",
@@ -423,7 +436,8 @@
         "$1(0 + 11)^*$",
         "$1(110^*)^*$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q15",
@@ -453,7 +467,8 @@
         "$L_n = \\left(\\frac{1 + \\sqrt{5}}{2}\\right)^n + \\left(\\frac{1 - \\sqrt{5}}{3}\\right)^n$",
         "$L_n = \\left(\\frac{1 + \\sqrt{5}}{2}\\right)^n - \\left(\\frac{1 - \\sqrt{5}}{2}\\right)^n$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q16",
@@ -483,7 +498,8 @@
         "Number of entries in the relation.",
         "Number of distinct domains of its relation schema."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q17",
@@ -513,7 +529,8 @@
         "Shorter link length and lower transmission rate",
         "Shorter link length and higher transmission rate"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q18",
@@ -543,7 +560,8 @@
         "$\\det(A) = 0$",
         "$\\det(AB) = \\det(A) + \\det(B)$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q19",
@@ -574,7 +592,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q20",
@@ -604,7 +623,8 @@
         "Universal hashing method.",
         "If $k$ is a prime number, use Division method. Otherwise, use Multiplication method."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q21",
@@ -635,7 +655,8 @@
         "Half-adder",
         "Demultiplexer"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q22",
@@ -669,7 +690,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q23",
@@ -702,7 +724,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q24",
@@ -736,7 +759,8 @@
         0,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q25",
@@ -769,7 +793,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q26",
@@ -802,7 +827,8 @@
       "correctIndices": [
         1,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q27",
@@ -847,7 +873,8 @@
           2,
           3
         ]
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q28",
@@ -880,7 +907,8 @@
       "correctIndices": [
         1,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q29",
@@ -913,7 +941,8 @@
       "correctIndices": [
         0,
         2
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q30",
@@ -951,7 +980,8 @@
           "min": 4.0,
           "max": 4.0
         }
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q31",
@@ -978,7 +1008,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q32",
@@ -1005,7 +1036,8 @@
       "natRange": {
         "min": 110.0,
         "max": 110.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q33",
@@ -1032,7 +1064,8 @@
       "natRange": {
         "min": 2040.0,
         "max": 2040.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q34",
@@ -1059,7 +1092,8 @@
       "natRange": {
         "min": 10.2,
         "max": 10.2
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q35",
@@ -1086,7 +1120,8 @@
       "natRange": {
         "min": 7.0,
         "max": 7.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q36",
@@ -1117,7 +1152,8 @@
         "Activation tree (C)",
         "Activation tree (D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q37",
@@ -1148,7 +1184,8 @@
         "B1: {a, i, j}, B2: {a, i, j}, B3: {a, i}, B4: {a}",
         "B1: {a, i, j}, B2: {a, j}, B3: {a, j}, B4: {a, i, j}"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q38",
@@ -1178,7 +1215,8 @@
         "12, 7",
         "12, 8"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q39",
@@ -1208,7 +1246,8 @@
         "The language generated by $G$ is $a^*b^*(a+b)$",
         "The language generated by $G$ is not a regular language"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q40",
@@ -1239,7 +1278,8 @@
         "$\\{a^m b^n \\mid 0 \\le m \\text{ and } 0 \\le n\\}$",
         "$\\{a^m \\mid 0 \\le m\\} \\cup \\{b^n \\mid 0 \\le n\\}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q41",
@@ -1269,7 +1309,8 @@
         "(8, 1, 1, L02)",
         "(3, 1, 1, L01)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q42",
@@ -1300,7 +1341,8 @@
         "(0, 8, 16, 24)",
         "(0, 0, 0, 0)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q43",
@@ -1331,7 +1373,8 @@
         "(1, 0, 1)",
         "(1, 1, 1)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q44",
@@ -1362,7 +1405,8 @@
         "(1, 1, 0, 1, 1, 1, 0, 0)",
         "(0, 0, 1, 1, 0, 1, 1, 1)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q45",
@@ -1392,7 +1436,8 @@
         "0xC15C2EF4",
         "0xC14C2EF4"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q46",
@@ -1422,7 +1467,8 @@
         "$\\text{EXTRACT-MAX}(A)$ runs in $O(1)$ whereas $\\text{INSERT}(A, key)$ runs in $O(n)$.",
         "$\\text{EXTRACT-MAX}(A)$ runs in $O(1)$ whereas $\\text{INSERT}(A, key)$ runs in $O(\\log(n))$."
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q47",
@@ -1453,7 +1499,8 @@
         "3 8 16 13 24 50",
         "3 16 8 50 24 13"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q48",
@@ -1483,7 +1530,8 @@
         "$\\binom{n}{2k} (n-2k)! (k!)^2$",
         "$2 \\binom{n}{2k} (n-2k)! (k!)^2$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q49",
@@ -1517,7 +1565,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q50",
@@ -1551,7 +1600,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q51",
@@ -1584,7 +1634,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q52",
@@ -1617,7 +1668,9 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2023_S1_Q53",
@@ -1650,7 +1703,8 @@
       "correctIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q54",
@@ -1683,7 +1737,8 @@
       "correctIndices": [
         0,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q55",
@@ -1716,7 +1771,8 @@
       "correctIndices": [
         0,
         1
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q56",
@@ -1743,7 +1799,8 @@
       "natRange": {
         "min": 5040.0,
         "max": 5040.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q57",
@@ -1770,7 +1827,8 @@
       "natRange": {
         "min": 4096.0,
         "max": 4096.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q58",
@@ -1797,7 +1855,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q59",
@@ -1824,7 +1883,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q60",
@@ -1851,7 +1911,9 @@
       "natRange": {
         "min": 2.374,
         "max": 2.376
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2023_S1_Q61",
@@ -1878,7 +1940,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q62",
@@ -1906,7 +1969,9 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Legacy Programming Languages (Pascal/Lisp/Prolog/C++/Java) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2023_S1_Q63",
@@ -1933,7 +1998,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q64",
@@ -1960,7 +2026,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2023_S1_Q65",
@@ -1988,7 +2055,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

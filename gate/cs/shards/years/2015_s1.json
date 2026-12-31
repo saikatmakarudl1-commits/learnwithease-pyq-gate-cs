@@ -30,7 +30,8 @@
         "no paper",
         "a few paper"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q02",
@@ -60,7 +61,8 @@
         "She had a terrific time at the party",
         "She had a terrifying time at the party"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q03",
@@ -90,7 +92,8 @@
         "$0.30$",
         "$0.33$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q04",
@@ -120,7 +123,8 @@
         "Both statements together are sufficient, but neither statement alone is sufficient.",
         "Statement I and II together are not sufficient."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q05",
@@ -150,7 +154,8 @@
         "Flippancy - Lightness",
         "Profligate - Extravagant"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q06",
@@ -181,7 +186,8 @@
         "6.795",
         "8.795"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q07",
@@ -211,7 +217,8 @@
         "took to flight",
         "unconditionally surrendered"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q08",
@@ -238,7 +245,8 @@
       "natRange": {
         "min": 32.0,
         "max": 32.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q09",
@@ -269,7 +277,8 @@
         "10",
         "20"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q10",
@@ -290,7 +299,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p, and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m, p, c:\n(I) $p + m + c = 27/20$\n(II) $p + m + c = 13/20$\n(III) $(p) \\times (m) \\times (c) = 1/10$",
-      "explanation": "Let $S_1 = m+p+c$, $S_2 = mp+mc+pc$, $S_3 = mpc$. \nAt least one: $P(A \\cup B \\cup C) = S_1 - S_2 + S_3 = 0.75 = 3/4$.\nAt least two: $S_2 - 2S_3 = 0.50 = 1/2$.\nExactly two: $S_2 - 3S_3 = 0.40 = 2/5$.\nSubtracting: $(S_2 - 2S_3) - (S_2 - 3S_3) = S_3 = 1/2 - 2/5 = 1/10$. \nThen $S_2 = 1/2 + 2(1/10) = 0.7 = 7/10$.\n$S_1 = 0.75 + S_2 - S_3 = 0.75 + 0.7 - 0.1 = 1.35 = 27/20$. \nWait, the key says C (Relations II and III). Re-evaluating: $S_1 = 27/20$ is correct. The question asks for relations that are true. If $S_1 = 27/20$, then (I) is true. The key provided is C, which implies II and III. There might be a typo in the question or key.",
+      "explanation": "Let $S_1 = m+p+c$, $S_2 = \\mp+mc+pc$, $S_3 = mpc$. \nAt least one: $P(A \\cup B \\cup C) = S_1 - S_2 + S_3 = 0.75 = 3/4$.\nAt least two: $S_2 - 2S_3 = 0.50 = 1/2$.\nExactly two: $S_2 - 3S_3 = 0.40 = 2/5$.\nSubtracting: $(S_2 - 2S_3) - (S_2 - 3S_3) = S_3 = 1/2 - 2/5 = 1/10$. \nThen $S_2 = 1/2 + 2(1/10) = 0.7 = 7/10$.\n$S_1 = 0.75 + S_2 - S_3 = 0.75 + 0.7 - 0.1 = 1.35 = 27/20$. \nWait, the key says C (Relations II and III). Re-evaluating: $S_1 = 27/20$ is correct. The question asks for relations that are true. If $S_1 = 27/20$, then (I) is true. The key provided is C, which implies II and III. There might be a typo in the question or key.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -299,7 +308,8 @@
         "Relations II and III are true.",
         "Relations I and III are true."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q11",
@@ -329,7 +339,9 @@
         "P-iii, Q-i, R-iv, S-ii",
         "P-iii, Q-i, R-ii, S-iv"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S1_Q12",
@@ -359,7 +371,8 @@
         "T(n) = 2T(n - 1) + cn",
         "T(n) = T(n/2) + cn"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q13",
@@ -389,7 +402,8 @@
         "III and IV only",
         "I and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q14",
@@ -419,7 +433,8 @@
         "1",
         "Not defined"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q15",
@@ -449,7 +464,8 @@
         "$\\frac{g(x)}{h(x)}$",
         "$\\frac{x}{(1-x)^2}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q16",
@@ -479,7 +495,8 @@
         "P-ii, Q-iii, R-iv, S-i",
         "P-ii, Q-i, R-iii, S-iv"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q17",
@@ -509,7 +526,8 @@
         "the projection operation in relational algebra",
         "the projection operation in relational algebra, except that SELECT in SQL retains duplicates"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q18",
@@ -539,7 +557,8 @@
         "Only S2 and S3",
         "All of S1, S2 and S3"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q19",
@@ -569,7 +588,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q20",
@@ -599,7 +619,8 @@
         "II and IV only",
         "II only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q21",
@@ -629,7 +650,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q22",
@@ -659,7 +681,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q23",
@@ -689,7 +712,8 @@
         "The stack contains only a set of viable prefixes",
         "The stack never contains viable prefixes"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q24",
@@ -719,7 +743,8 @@
         "$(\\neg p \\land q) \\lor (p \\land \\neg q)$",
         "$(\\neg p \\land \\neg q) \\lor (p \\land q)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q25",
@@ -749,7 +774,9 @@
         "(C) II and IV only",
         "(D) III and IV only"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S1_Q26",
@@ -779,7 +806,8 @@
         "(C) I, II and III only",
         "(D) I, II and IV only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q27",
@@ -809,7 +837,9 @@
         "(C) FTP, SMTP",
         "(D) HTTP, SMTP"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2015_S1_Q28",
@@ -839,7 +869,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q29",
@@ -866,7 +897,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q30",
@@ -893,7 +925,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q31",
@@ -923,7 +956,8 @@
         "(C) $N(N-1)/2$",
         "(D) $(N-1)^2$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q32",
@@ -953,7 +987,8 @@
         "(C) Time to Live (TTL)",
         "(D) Length"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q33",
@@ -980,7 +1015,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q34",
@@ -1007,7 +1043,8 @@
       "natRange": {
         "min": -5.0,
         "max": -5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q35",
@@ -1037,7 +1074,8 @@
         "(C) 32 and 6, respectively",
         "(D) 31 and 5, respectively"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q36",
@@ -1064,7 +1102,8 @@
       "natRange": {
         "min": 160.0,
         "max": 160.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q37",
@@ -1095,7 +1134,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q38",
@@ -1123,7 +1163,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q39",
@@ -1150,7 +1191,8 @@
       "natRange": {
         "min": 0.4,
         "max": 0.46
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q40",
@@ -1180,7 +1222,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q41",
@@ -1207,7 +1250,8 @@
       "natRange": {
         "min": 0.99,
         "max": 0.99
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q42",
@@ -1238,7 +1282,8 @@
         "40, 30, 20, 10, 35, 16, 17, 8, 4, 15",
         "40, 35, 20, 10, 15, 16, 17, 8, 4, 30"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q43",
@@ -1268,7 +1313,8 @@
         "{y = qx + r \\land 0 < r < y}",
         "{q + 1 < r - y \\land y > 0}"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q44",
@@ -1296,7 +1342,8 @@
       "natRange": {
         "min": 24.0,
         "max": 24.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q45",
@@ -1326,7 +1373,8 @@
         "2036, 10, 10",
         "2012, 4, 6"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q46",
@@ -1356,7 +1404,8 @@
         "a = 3, b = 5",
         "a = 5, b = 3"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q47",
@@ -1383,7 +1432,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q48",
@@ -1410,7 +1460,8 @@
       "natRange": {
         "min": 4.0,
         "max": 4.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q49",
@@ -1437,7 +1488,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q50",
@@ -1467,7 +1519,8 @@
         "Sorted array",
         "Sorted doubly linked list"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q51",
@@ -1497,7 +1550,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q52",
@@ -1524,7 +1578,9 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S1_Q53",
@@ -1555,7 +1611,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q54",
@@ -1582,7 +1639,8 @@
       "natRange": {
         "min": 14020.0,
         "max": 14020.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q55",
@@ -1609,7 +1667,8 @@
       "natRange": {
         "min": 3.2,
         "max": 3.2
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q56",
@@ -1636,7 +1695,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q57",
@@ -1666,7 +1726,8 @@
         "(C) LRU incurs 2 more page faults than FIFO",
         "(D) FIFO incurs 1 more page faults than LRU"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q58",
@@ -1693,7 +1754,8 @@
       "natRange": {
         "min": -1.0,
         "max": -1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q59",
@@ -1723,7 +1785,8 @@
         "$2a_{n-2} + a_{n-1} + 2^{n-2}$",
         "$2a_{n-2} + 2a_{n-1} + 2^{n-2}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q60",
@@ -1754,7 +1817,8 @@
         "$r, u$",
         "$q, v$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q61",
@@ -1782,7 +1846,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q62",
@@ -1813,7 +1878,8 @@
         "6",
         "8"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q63",
@@ -1840,7 +1906,8 @@
       "natRange": {
         "min": 69.0,
         "max": 69.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q64",
@@ -1870,7 +1937,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S1_Q65",
@@ -1900,7 +1968,8 @@
         "8",
         "9"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     }
   ]
 }

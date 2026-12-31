@@ -30,7 +30,8 @@
         "VZDP",
         "UXDQ"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q02",
@@ -60,7 +61,8 @@
         "the, was, found, on",
         "a, being, find at"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q03",
@@ -90,7 +92,8 @@
         "outside",
         "useful"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q04",
@@ -120,7 +123,8 @@
         "Kidney : Nephrologist",
         "Skin : Dermatologist"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q05",
@@ -150,7 +154,8 @@
         "43",
         "35"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q06",
@@ -180,7 +185,8 @@
         "Alexander was completely in control of his army and could command it to move towards India.",
         "Since Alexander's kingdom extended to Indian borders after the conquest of Persia, he was keen to move further."
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q07",
@@ -210,7 +216,8 @@
         "P-Home, Q-Power, T-Defense, S-Telecom, U-Finance",
         "Q-Home, U-Power, T-Defense, R-Telecom, P-Finance"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q08",
@@ -238,7 +245,8 @@
       "natRange": {
         "min": 2006.0,
         "max": 2006.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q09",
@@ -268,7 +276,8 @@
         "(i), (ii) and (iii)",
         "(ii) only"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q10",
@@ -299,7 +308,8 @@
         "2003",
         "2004"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q11",
@@ -329,7 +339,8 @@
         "$2^n$",
         "Independent of $n$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q12",
@@ -359,7 +370,8 @@
         "Both S1 and S2 are true",
         "Neither S1 nor S2 are true"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q13",
@@ -389,7 +401,8 @@
         "WHERE P1.capacity > All (select max(P2.capacity) from Cinema P2)",
         "WHERE P1.capacity > Any (select max(P2.capacity) from Cinema P2)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q14",
@@ -419,7 +432,8 @@
         "I or III or IV but not II",
         "II or III or IV but not I"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q15",
@@ -449,7 +463,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q16",
@@ -479,7 +494,8 @@
         "16000",
         "20000"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q17",
@@ -506,7 +522,8 @@
       "natRange": {
         "min": 612.0,
         "max": 613.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q18",
@@ -536,7 +553,9 @@
         "<a href: \"http://www.yourname.com/\">",
         "<base href: \"http://www.yourname.com/\", range: \"...var.html\">"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Web Technologies (HTML/XML/CSS) removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S3_Q19",
@@ -566,7 +585,8 @@
         "1",
         "∞"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q20",
@@ -597,7 +617,8 @@
         "The proposed solution guarantees mutual exclusion and prevents deadlock",
         "The proposed solution fails to prevent deadlock and fails to guarantee mutual exclusion"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q21",
@@ -624,7 +645,8 @@
       "natRange": {
         "min": 199.0,
         "max": 199.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q22",
@@ -651,7 +673,8 @@
       "natRange": {
         "min": 80.0,
         "max": 80.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q23",
@@ -681,7 +704,8 @@
         "69",
         "83"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q24",
@@ -711,7 +735,8 @@
         "E, E20",
         "2, 01F"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q25",
@@ -739,7 +764,8 @@
       "natRange": {
         "min": 15.0,
         "max": 15.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q26",
@@ -769,7 +795,8 @@
         "SLR, canonical LR",
         "LALR, canonical LR"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q27",
@@ -799,7 +826,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q28",
@@ -829,7 +857,8 @@
         "(C) 6",
         "(D) 8"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q29",
@@ -859,7 +888,8 @@
         "(C) 2",
         "(D) 3"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q30",
@@ -889,7 +919,8 @@
         "(C) {P, S} -> {S}",
         "(D) {P, S, U} -> {Q}"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q31",
@@ -919,7 +950,9 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S3_Q32",
@@ -949,7 +982,8 @@
         "(C) Only II and III are correct",
         "(D) All of I, II and III are correct"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q33",
@@ -976,7 +1010,8 @@
       "natRange": {
         "min": 28.0,
         "max": 28.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q34",
@@ -1006,7 +1041,8 @@
         "(C) If the person is of Type 2, then the result is tail",
         "(D) If the person is of Type 1, then the result is tail"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q35",
@@ -1036,7 +1072,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q36",
@@ -1063,7 +1100,8 @@
       "natRange": {
         "min": 308.0,
         "max": 310.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q37",
@@ -1093,7 +1131,8 @@
         "(C) 1024",
         "(D) 2048"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q38",
@@ -1123,7 +1162,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q39",
@@ -1151,7 +1191,8 @@
       "natRange": {
         "min": 50.0,
         "max": 50.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q40",
@@ -1181,7 +1222,8 @@
         "(C) Only S1 and S2 are correct",
         "(D) Only S1 and S3 are correct"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q41",
@@ -1211,7 +1253,8 @@
         "(C) Both S1 and S2",
         "(D) Neither S1 nor S2"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q42",
@@ -1238,7 +1281,8 @@
       "natRange": {
         "min": 230.0,
         "max": 230.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q43",
@@ -1265,7 +1309,8 @@
       "natRange": {
         "min": 140.0,
         "max": 140.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q44",
@@ -1296,7 +1341,8 @@
         "(C) Shortest Remaining Time",
         "(D) Round Robin with Quantum value two"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q45",
@@ -1326,7 +1372,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q46",
@@ -1353,7 +1400,8 @@
       "natRange": {
         "min": 158.0,
         "max": 158.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q47",
@@ -1380,7 +1428,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q48",
@@ -1407,7 +1456,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q49",
@@ -1437,7 +1487,8 @@
         "35",
         "45"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q50",
@@ -1467,7 +1518,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q51",
@@ -1497,7 +1549,8 @@
         "(C) Not reflexive but symmetric",
         "(D) Neither reflexive nor symmetric"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q52",
@@ -1527,7 +1580,8 @@
         "(C) Both I and II",
         "(D) Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q53",
@@ -1554,7 +1608,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q54",
@@ -1584,7 +1639,8 @@
         "(C) (S1)- False, (S2)- False, (S3)- True, (S4)- True",
         "(D) (S1)- True, (S2)- True, (S3)- False, (S4)- False"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q55",
@@ -1611,7 +1667,8 @@
       "natRange": {
         "min": 995.0,
         "max": 995.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q56",
@@ -1638,7 +1695,8 @@
       "natRange": {
         "min": 1575.0,
         "max": 1575.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q57",
@@ -1668,7 +1726,8 @@
         "(C) Only S1 and S3 are true",
         "(D) Only S2 and S3 are true"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q58",
@@ -1698,7 +1757,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q59",
@@ -1725,7 +1785,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q60",
@@ -1756,7 +1817,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q61",
@@ -1784,7 +1846,8 @@
       "natRange": {
         "min": 0.75,
         "max": 0.75
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q62",
@@ -1811,7 +1874,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q63",
@@ -1838,7 +1902,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q64",
@@ -1868,7 +1933,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S3_Q65",
@@ -1899,7 +1965,9 @@
         "(C) 4, 4, 8",
         "(D) 4, 3, 8"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     }
   ]
 }

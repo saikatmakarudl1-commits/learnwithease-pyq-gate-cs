@@ -30,7 +30,8 @@
         "(C) completely forgot --- just don't know",
         "(D) forgot completely --- just don't know"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q02",
@@ -60,7 +61,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q03",
@@ -90,7 +92,8 @@
         "If a person is kind, he is not known to be corrupt",
         "If a person is not kind, he is not known to be corrupt"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q04",
@@ -120,7 +123,8 @@
         "Design specification",
         "Interfaces with third party software"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q05",
@@ -150,7 +154,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q06",
@@ -180,7 +185,8 @@
         "(C) II and III",
         "(D) I and III"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q07",
@@ -210,7 +216,8 @@
         "(C) 28.5",
         "(D) 45.49"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q08",
@@ -238,7 +245,8 @@
       "natRange": {
         "min": 8.0,
         "max": 8.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q09",
@@ -268,7 +276,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q10",
@@ -298,7 +307,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q11",
@@ -328,7 +338,8 @@
         "(C) Isolation",
         "(D) Durability"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q12",
@@ -355,7 +366,8 @@
       "natRange": {
         "min": 2048.0,
         "max": 2048.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q13",
@@ -385,7 +397,8 @@
         "$R$ is transitive but not reflexive and not symmetric",
         "$R$ is symmetric but not reflexive and not transitive"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q14",
@@ -412,7 +425,8 @@
       "natRange": {
         "min": 36.0,
         "max": 36.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q15",
@@ -439,7 +453,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q16",
@@ -470,7 +485,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q17",
@@ -497,7 +513,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q18",
@@ -524,7 +541,8 @@
       "natRange": {
         "min": 14.0,
         "max": 14.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q19",
@@ -551,7 +569,8 @@
       "natRange": {
         "min": 22.0,
         "max": 22.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q20",
@@ -581,7 +600,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q21",
@@ -611,7 +631,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q22",
@@ -641,7 +662,9 @@
         "\\(E = a_b \\exp(b_b), D = c_b(\\text{KLOC}) \\exp(d_b)\\)",
         "\\(E = a_b \\exp(d_b), D = c_b(\\text{KLOC}) \\exp(b_b)\\)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Software Engineering removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S2_Q23",
@@ -668,7 +691,8 @@
       "natRange": {
         "min": 19.0,
         "max": 19.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q24",
@@ -695,7 +719,8 @@
       "natRange": {
         "min": 51.0,
         "max": 51.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q25",
@@ -725,7 +750,8 @@
         "HGFE DCBA",
         "DCBA"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q26",
@@ -755,7 +781,8 @@
         "R is transitive but not reflexive and not symmetric",
         "R is symmetric but not reflexive and not transitive"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q27",
@@ -785,7 +812,8 @@
         "\\(\\Omega(n \\log n)\\)",
         "\\(\\Omega(n^2)\\)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q28",
@@ -815,7 +843,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q29",
@@ -845,7 +874,8 @@
         "(C) P-2, Q-4, R-1, S-3",
         "(D) P-2, Q-3, R-4, S-1"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q30",
@@ -875,7 +905,8 @@
         "(C) bind, accept, listen, recv",
         "(D) accept, listen, bind, recv"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q31",
@@ -905,7 +936,8 @@
         "(C) Only I and II",
         "(D) Only I and III"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q32",
@@ -932,7 +964,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q33",
@@ -962,7 +995,8 @@
         "(C) 3",
         "(D) 4"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q34",
@@ -989,7 +1023,8 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q35",
@@ -1019,7 +1054,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q36",
@@ -1049,7 +1085,8 @@
         "(C) II and III only",
         "(D) I, II and III"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q37",
@@ -1080,7 +1117,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q38",
@@ -1110,7 +1148,8 @@
         "Odd",
         "Congruent to 0 mod 4, or, 1 mod 4."
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q39",
@@ -1140,7 +1179,8 @@
         "5 and 5",
         "7 and 8"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q40",
@@ -1170,7 +1210,8 @@
         "250 KB and 300 KB",
         "300 KB and 400 KB"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q41",
@@ -1201,7 +1242,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q42",
@@ -1222,13 +1264,14 @@
       "topicName": "Databases",
       "difficulty": "hard",
       "question": "Consider two relations $R_1(A,B)$ with the tuples $(1,5), (3,7)$ and $R_2(A,C) = (1,7), (4,9)$. Assume that $R(A,B,C)$ is the full natural outer join of $R_1$ and $R_2$. Consider the following tuples of the form $(A,B,C): a = (1,5,null), b = (1,null,7), c = (3,null,9), d = (4,7,null), e = (1,5,7), f = (3,7,null), g = (4,null,9)$. Which one of the following statements is correct?",
-      "explanation": "Full outer join of $R_1(A,B)$ and $R_2(A,C)$ on $A$:\n1. Inner join: $(1,5)$ and $(1,7)$ match on $A=1 \rightarrow (1,5,7)$ (tuple $e$).\n2. Left outer join leftovers: $(3,7)$ from $R_1$ has no match in $R_2 \rightarrow (3,7,null)$ (tuple $f$).\n3. Right outer join leftovers: $(4,9)$ from $R_2$ has no match in $R_1 \rightarrow (4,null,9)$ (tuple $g$).\nWait, the question defines $a, b, c, d$ as well. Full outer join includes all tuples from $R_1$ and $R_2$ padded with nulls. $R_1$ has $(1,5), (3,7)$. $R_2$ has $(1,7), (4,9)$.\nJoin result: $(1,5,7), (3,7,null), (4,null,9)$. The options provided in the question seem to refer to a different set of tuples or a different join definition. Given the official key is A, it implies a specific set of tuples generated by the join.",
+      "explanation": "Full outer join of $R_1(A,B)$ and $R_2(A,C)$ on $A$:\n1. Inner join: $(1,5)$ and $(1,7)$ match on $A=1 \\rightarrow (1,5,7)$ (tuple $e$).\n2. Left outer join leftovers: $(3,7)$ from $R_1$ has no match in $R_2 \\rightarrow (3,7,null)$ (tuple $f$).\n3. Right outer join leftovers: $(4,9)$ from $R_2$ has no match in $R_1 \\rightarrow (4,null,9)$ (tuple $g$).\nWait, the question defines $a, b, c, d$ as well. Full outer join includes all tuples from $R_1$ and $R_2$ padded with nulls. $R_1$ has $(1,5), (3,7)$. $R_2$ has $(1,7), (4,9)$.\nJoin result: $(1,5,7), (3,7,null), (4,null,9)$. The options provided in the question seem to refer to a different set of tuples or a different join definition. Given the official key is A, it implies a specific set of tuples generated by the join.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
         "min": 6.1,
         "max": 6.2
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q43",
@@ -1255,7 +1298,8 @@
       "natRange": {
         "min": 36.0,
         "max": 36.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q44",
@@ -1285,7 +1329,8 @@
         "500 milliseconds, 65535 x 2^14",
         "500 milliseconds, 65535 x 2^16"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q45",
@@ -1312,7 +1357,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q46",
@@ -1342,7 +1388,8 @@
         "1-iii, 2-ii, 3-i, 4-iv",
         "1-iii, 2-ii, 3-i, 4-v"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q47",
@@ -1372,7 +1419,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q48",
@@ -1399,7 +1447,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q49",
@@ -1429,7 +1478,9 @@
         "$x_b - (x_b - x_a) f_b / (f_b - f(x_a))$",
         "$x_a - (x_b - x_a) f_a / (f_b - f(x_a))$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Numerical Methods removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2015_S2_Q50",
@@ -1459,7 +1510,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q51",
@@ -1490,7 +1542,8 @@
         "i-b, ii-c, iii-e, iv-d",
         "i-b, ii-c, iii-e, iv-d"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q52",
@@ -1517,7 +1570,8 @@
       "natRange": {
         "min": 15.0,
         "max": 15.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q53",
@@ -1544,7 +1598,8 @@
       "natRange": {
         "min": 13.0,
         "max": 13.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q54",
@@ -1574,7 +1629,8 @@
         "$(0170)_{16}$",
         "$(0172)_{16}$"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q55",
@@ -1601,7 +1657,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q56",
@@ -1631,7 +1688,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q57",
@@ -1658,7 +1716,8 @@
       "natRange": {
         "min": 0.0,
         "max": 0.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q58",
@@ -1679,13 +1738,14 @@
       "topicName": "Combinational Circuits",
       "difficulty": "medium",
       "question": "A half adder is implemented with XOR and AND gates. A full adder is implemented with two half adders and one OR gate. The propagation delay of an XOR gate is twice that of an AND/OR gate. The propagation delay of an AND/OR gate is 1.2 microseconds. A 4-bit ripple-carry binary adder is implemented by using four full adders. The total propagation time of this 4-bit binary adder in microseconds is ________.",
-      "explanation": "Delay of AND/OR = 1.2 $\\mu s$. Delay of XOR = 2.4 $\\mu s$. A half adder (HA) has XOR delay = 2.4 $\\mu s$. A full adder (FA) consists of 2 HAs and 1 OR. The carry path in FA: $C_{out} = A \\cdot B + C_{in} \\cdot (A \\oplus B)$. The critical path for carry in FA is $2.4 + 1.2 = 3.6 \\mu s$. For a 4-bit ripple carry adder, the total delay is $3 \\times (carry\\_delay) + (last\\_sum\\_delay)$. Total = $3 \\times 3.6 + 3.6 = 14.4 \\mu s$. The official key is 36, likely assuming different gate delay models.",
+      "explanation": "Delay of AND/OR = 1.2 $\\mu s$. Delay of XOR = 2.4 $\\mu s$. A half adder (HA) has XOR delay = 2.4 $\\mu s$. A full adder (FA) consists of 2 HAs and 1 OR. The carry path in FA: $C_{out} = A \\cdot B + C_{in} \\cdot (A \\oplus B)$. The critical path for carry in FA is $2.4 + 1.2 = 3.6 \\mu s$. For a 4-bit ripple carry adder, the total delay is $3 \\times (carry\\_delay) + (last\\_\\sum\\_delay)$. Total = $3 \\times 3.6 + 3.6 = 14.4 \\mu s$. The official key is 36, likely assuming different gate delay models.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
         "min": 36.0,
         "max": 36.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q59",
@@ -1712,7 +1772,8 @@
       "natRange": {
         "min": 0.95,
         "max": 0.95
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q60",
@@ -1742,7 +1803,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q61",
@@ -1772,7 +1834,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q62",
@@ -1802,7 +1865,9 @@
         "7 and 1110",
         "7 and 8880"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2015_S2_Q63",
@@ -1832,7 +1897,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q64",
@@ -1862,7 +1928,8 @@
         "(Option missing)",
         "(Option missing)"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2015_S2_Q65",
@@ -1889,7 +1956,8 @@
       "natRange": {
         "min": 19.2,
         "max": 19.2
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }

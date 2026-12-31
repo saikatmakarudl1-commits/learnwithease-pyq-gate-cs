@@ -30,7 +30,8 @@
         "breaks down",
         "breaks"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q02",
@@ -60,7 +61,8 @@
         "sinks",
         "bursts"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q03",
@@ -90,7 +92,8 @@
         "3",
         "6"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q04",
@@ -120,7 +123,8 @@
         "6000",
         "12000"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q05",
@@ -150,7 +154,8 @@
         "a syllabus",
         "a school"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q06",
@@ -180,7 +185,8 @@
         "S",
         "Q"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q07",
@@ -211,7 +217,8 @@
         "31 to 45",
         "46 to 60"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q08",
@@ -241,7 +248,8 @@
         "Begging is an offence that has to be dealt with firmly",
         "Begging has to be banned because it adversely affects the welfare of the state"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q09",
@@ -271,7 +279,8 @@
         "900",
         "225"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q10",
@@ -302,7 +311,8 @@
         "(C)",
         "(D)"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q11",
@@ -332,7 +342,8 @@
         "24 bits and 4 bits",
         "28 bits and 0 bits"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q12",
@@ -363,7 +374,8 @@
         "C800 to C8FF",
         "DA00 to DFFF"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q13",
@@ -393,7 +405,8 @@
         "Rightmost",
         "Rightmost in reverse"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q14",
@@ -423,7 +436,8 @@
         "1111 1111 1110 0100",
         "1000 0000 1110 0100"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q15",
@@ -453,7 +467,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q16",
@@ -483,7 +498,8 @@
         "$x \\oplus y = x + y, \\text{ if } xy = 0$",
         "$x \\oplus y = (xy + x'y')'$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q17",
@@ -513,7 +529,8 @@
         "$\\text{Prefix}(L) = \\{x \\in \\Sigma^* | \\exists y \\in \\Sigma^* \\text{ such that } xy \\in L\\}$",
         "$\\text{Suffix}(L) = \\{y \\in \\Sigma^* | \\exists x \\in \\Sigma^* \\text{ such that } xy \\in L\\}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q18",
@@ -543,7 +560,8 @@
         "$n + 1$ bits",
         "$n + 2$ bits"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q19",
@@ -573,7 +591,8 @@
         "I does not imply II; II does not imply I.",
         "I and II are equivalent statements."
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q20",
@@ -603,7 +622,8 @@
         "$R_2$ only",
         "Neither $R_1$ nor $R_2$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q21",
@@ -633,7 +653,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q22",
@@ -667,7 +688,8 @@
       "acceptedIndices": [
         2,
         3
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q23",
@@ -697,7 +719,8 @@
         "108/7",
         "Limit does not exist"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q24",
@@ -727,7 +750,8 @@
         "Key values in each node are kept in sorted order",
         "Each leaf node has a pointer to the next leaf node"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q25",
@@ -757,7 +781,8 @@
         "9",
         "24"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q26",
@@ -787,7 +812,9 @@
         "SMTP, MIME",
         "IMAP, SMTP"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2019_S1_Q27",
@@ -814,7 +841,8 @@
       "natRange": {
         "min": 31.0,
         "max": 31.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q28",
@@ -841,7 +869,8 @@
       "natRange": {
         "min": 26.0,
         "max": 26.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q29",
@@ -869,7 +898,8 @@
       "natRange": {
         "min": 31.0,
         "max": 31.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q30",
@@ -896,7 +926,8 @@
       "natRange": {
         "min": 0.08,
         "max": 0.08
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q31",
@@ -923,7 +954,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q32",
@@ -950,7 +982,8 @@
       "natRange": {
         "min": 0.502,
         "max": 0.504
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q33",
@@ -978,7 +1011,8 @@
       "natRange": {
         "min": 80.0,
         "max": 80.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q34",
@@ -1005,7 +1039,8 @@
       "natRange": {
         "min": 6.0,
         "max": 6.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q35",
@@ -1032,7 +1067,8 @@
       "natRange": {
         "min": 29.0,
         "max": 29.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q36",
@@ -1062,7 +1098,8 @@
         "(C) It will print the binary representation of n but will not terminate",
         "(D) It will not print anything and will not terminate"
       ],
-      "correctIndex": 3
+      "correctIndex": 3,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q37",
@@ -1092,7 +1129,8 @@
         "(C) 63",
         "(D) 630"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q38",
@@ -1122,7 +1160,8 @@
         "Only N and P belong to the same subnet",
         "M, N, and P belong to three different subnets"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q39",
@@ -1152,7 +1191,9 @@
         "X sends an ARP request packet with broadcast MAC address in its local subnet",
         "X sends an ARP request packet with broadcast IP address in its local subnet"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Removed in GATE 2027 CN Syllabus (ARP/ICMP/DHCP/SMTP/FTP/UDP dropped)"
     },
     {
       "id": "GATE_CS_2019_S1_Q40",
@@ -1183,7 +1224,8 @@
         "$\\Sigma(2, 14)$",
         "$\\Sigma(0, 2, 3, 5, 6, 7, 8, 11, 14, 15)$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q41",
@@ -1213,7 +1255,8 @@
         "$\\{w a^n w^R b^n | w \\in \\{a, b\\}^*, n \\ge 0\\}$",
         "$\\{a^n b^i | i \\in \\{n, 3n, 5n\\}, n \\ge 0\\}$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q42",
@@ -1243,7 +1286,8 @@
         "II only",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q43",
@@ -1273,7 +1317,8 @@
         "4$\\times 2^{20}$",
         "8$\\times 2^{20}$"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q44",
@@ -1303,7 +1348,8 @@
         "S2 and S3",
         "S1 and S4"
       ],
-      "correctIndex": 1
+      "correctIndex": 1,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q45",
@@ -1333,7 +1379,8 @@
         "S2 and S3",
         "S1, S2 and S3"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q46",
@@ -1364,7 +1411,8 @@
         "$X_1 = L, X_2 = L, X_3 = L_1, X_4 = T$",
         "$X_1 = T, X_2 = L, X_3 = T, X_4 = L_1$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q47",
@@ -1394,7 +1442,8 @@
         "$O(n^2)$",
         "$\\Omega(n^2 \\log n)$"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q48",
@@ -1424,7 +1473,8 @@
         "Both I and II",
         "Neither I nor II"
       ],
-      "correctIndex": 2
+      "correctIndex": 2,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q49",
@@ -1454,7 +1504,8 @@
         "(C) $\\text{Min} (X_p, X_q) \\ge \\text{Min} \\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$",
         "(D) $\\text{Min} (X_p, X_q) \\le \\text{Max} \\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q50",
@@ -1484,7 +1535,8 @@
         "(C) I, III and IV",
         "(D) II, III and IV"
       ],
-      "correctIndex": 0
+      "correctIndex": 0,
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q51",
@@ -1512,7 +1564,8 @@
       "natRange": {
         "min": 2.0,
         "max": 2.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q52",
@@ -1549,7 +1602,8 @@
           "min": 4.0,
           "max": 4.1
         }
-      ]
+      ],
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q53",
@@ -1576,7 +1630,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q54",
@@ -1604,7 +1659,8 @@
       "natRange": {
         "min": 12.0,
         "max": 12.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q55",
@@ -1631,7 +1687,8 @@
       "natRange": {
         "min": 160.0,
         "max": 160.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q56",
@@ -1658,7 +1715,8 @@
       "natRange": {
         "min": 4.25,
         "max": 4.25
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q57",
@@ -1685,7 +1743,8 @@
       "natRange": {
         "min": 0.8,
         "max": 0.8
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q58",
@@ -1712,7 +1771,8 @@
       "natRange": {
         "min": 120.0,
         "max": 120.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q59",
@@ -1739,7 +1799,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q60",
@@ -1766,7 +1827,8 @@
       "natRange": {
         "min": 3.0,
         "max": 3.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q61",
@@ -1794,7 +1856,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q62",
@@ -1821,7 +1884,8 @@
       "natRange": {
         "min": 5.0,
         "max": 5.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q63",
@@ -1848,7 +1912,8 @@
       "natRange": {
         "min": 10.0,
         "max": 10.0
-      }
+      },
+      "gate2027InSyllabus": true
     },
     {
       "id": "GATE_CS_2019_S1_Q64",
@@ -1875,7 +1940,9 @@
       "natRange": {
         "min": 97.0,
         "max": 97.0
-      }
+      },
+      "gate2027InSyllabus": false,
+      "outOfSyllabusReason": "Network Security & Cryptography removed from GATE CS syllabus"
     },
     {
       "id": "GATE_CS_2019_S1_Q65",
@@ -1903,7 +1970,8 @@
       "natRange": {
         "min": 1.0,
         "max": 1.0
-      }
+      },
+      "gate2027InSyllabus": true
     }
   ]
 }
