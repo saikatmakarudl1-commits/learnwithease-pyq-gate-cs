@@ -221,19 +221,25 @@ def parse_json_safely(raw: str) -> Dict[str, Any]:
     if a != -1 and b > a:
         candidates.append(cleaned[a : b + 1])
 
+    def normalize(val: Any) -> Dict[str, Any]:
+        if isinstance(val, dict):
+            return val
+        if isinstance(val, list):
+            return {"questions": val}
+        return {"questions": []}
+
     for cand in candidates:
         try:
-            return json.loads(cand)
+            return normalize(json.loads(cand))
         except json.JSONDecodeError:
             pass
 
     # Fallback repair: consume valid escape pairs (`\\`, `\"`, `\n`, `\uXXXX`, etc.) FIRST
     # so already-double-escaped `\\alpha` or `\\mathbf` is NEVER corrupted into `\\\alpha`!
     def repair_backslashes(s: str) -> str:
-        # Step 1: pair-safe repair of lone unescaped backslashes
         s1 = re.sub(
             r'\\(\\|"|/|b|f|n|r|t|u[0-9a-fA-F]{4})|\\',
-            lambda m: m.group(0) if m.group(1) else r"\\\\",
+            lambda m: m.group(0) if m.group(1) else r"\\",
             s,
         )
         return s1
@@ -242,12 +248,12 @@ def parse_json_safely(raw: str) -> Dict[str, Any]:
     for cand in candidates:
         repaired = repair_backslashes(cand)
         try:
-            return json.loads(repaired)
+            return normalize(json.loads(repaired))
         except json.JSONDecodeError as e:
             last_err = e
             # Try relaxing control chars (literal newlines/tabs inside strings)
             try:
-                return json.loads(repaired, strict=False)
+                return normalize(json.loads(repaired, strict=False))
             except json.JSONDecodeError as e2:
                 last_err = e2
 
