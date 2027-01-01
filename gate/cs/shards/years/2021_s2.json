@@ -647,7 +647,7 @@
       "topicName": "Discrete Mathematics",
       "difficulty": "medium",
       "question": "Consider the following sets, where $n \\ge 2$:\n$S_1$: Set of all $n \\times n$ matrices with entries from the set $\\{a, b, c\\}$\n$S_2$: Set of all functions from the set $\\{0, 1, 2, ..., n^2 - 1\\}$ to the set $\\{0, 1, 2\\}$\nWhich of the following choice(s) is/are correct?",
-      "explanation": "The set $S_1$ contains $n \\times n$ matrices with 3 possible values per entry, so $|S_1| = 3^{n^2}$. The set $S_2$ contains functions from a domain of size $n^2$ to a codomain of size 3, so $|S_2| = 3^{n^2}$. Since $|S_1| = |S_2|$, there exists a bijection between them. If a bijection exists, then a surjection also exists. Thus, (B) and (C) are correct.",
+      "explanation": "The set $S_1$ contains $n \\times n$ matrices with 3 possible values per entry, so $S_1| = 3^{n^2}$. The set $S_2$ contains functions from a domain of size $n^2$ to a codomain of size 3, so $S_2| = 3^{n^2}$. Since $S_1| = |S_2|$, there exists a bijection between them. If a bijection exists, then a surjection also exists. Thus, (B) and (C) are correct.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -817,8 +817,8 @@
       "topicSlug": "trees",
       "topicName": "Trees",
       "difficulty": "easy",
-      "question": "Consider a complete binary tree with 7 nodes. Let $A$ denote the set of first 3 elements obtained by performing Breadth-First Search (BFS) starting from the root. Let $B$ denote the set of first 3 elements obtained by performing Depth-First Search (DFS) starting from the root. The value of $|A - B|$ is \\_\\_\\_\\_\\_\\_\\_\\_.",
-      "explanation": "In a complete binary tree with 7 nodes, the nodes are labeled 1 to 7 in level order. BFS visits nodes level by level: 1, 2, 3. So $A = \\{1, 2, 3\\}$. DFS visits nodes recursively (pre-order): 1, 2, 4. So $B = \\{1, 2, 4\\}$. The set difference $A - B = \\{1, 2, 3\\} - \\{1, 2, 4\\} = \\{3\\}$. The cardinality $|A - B| = 1$.",
+      "question": "Consider a complete binary tree with 7 nodes. Let $A$ denote the set of first 3 elements obtained by performing Breadth-First Search (BFS) starting from the root. Let $B$ denote the set of first 3 elements obtained by performing Depth-First Search (DFS) starting from the root. The value of $A - B|$ is \\_\\_\\_\\_\\_\\_\\_\\_.",
+      "explanation": "In a complete binary tree with 7 nodes, the nodes are labeled 1 to 7 in level order. BFS visits nodes level by level: 1, 2, 3. So $A = \\{1, 2, 3\\}$. DFS visits nodes recursively (pre-order): 1, 2, 4. So $B = \\{1, 2, 4\\}$. The set difference $A - B = \\{1, 2, 3\\} - \\{1, 2, 4\\} = \\{3\\}$. The cardinality $A - B| = 1$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1380,7 +1380,7 @@
       "topicSlug": "programming-in-c",
       "topicName": "Programming in C",
       "difficulty": "medium",
-      "question": "Consider the following ANSI C program:\n```c\n#include <stdio.h>\n#include <stdlib.h>\nstruct Node{\nint value;\nstruct Node *next;};\nint main(){\nstruct Node *boxE, *head, *boxN; int index = 0;\nboxE = head = (struct Node *) malloc(sizeof(struct Node));\nhead->value = index;\nfor (index = 1; index <= 3; index++){\nboxN = (struct Node *) malloc(sizeof(struct Node));\nboxE->next = boxN;\nboxN->value = index;\nboxE = boxN; }\nfor (index = 0; index <= 3; index++) {\nprintf(\"Value at index %d is %d\\n\", index, head->value);\nhead = head->next;\nprintf(\"Value at index %d is %d\\n\", index+1, head->value); } }\n```\nWhich one of the statements below is correct about the program?",
+      "question": "Consider the following ANSI C program:\n```c\n#include <stdio.h>\n#include <stdlib.h>\nstruct Node{\nint value;\nstruct Node *next;};\nint main(){\nstruct Node *boxE, *head, *boxN; int index = 0;\nboxE = head = (struct Node *) malloc(sizeof(struct Node));\nhead->value = index;\nfor (index = 1; index <= 3; index++){\nboxN = (struct Node *) malloc(sizeof(struct Node));\nboxE->next = boxN;\nboxN->value = index;\nboxE = boxN; }\nfor (index = 0; index <= 3; index++) {\nprintf(\"Value at index %d is %d\n\", index, head->value);\nhead = head->next;\nprintf(\"Value at index %d is %d\n\", index+1, head->value); } }\n```\nWhich one of the statements below is correct about the program?",
       "explanation": "The program creates a linked list of 4 nodes (indices 0, 1, 2, 3). The second loop runs for `index` from 0 to 3. Inside the loop, it prints `head->value`, then moves `head = head->next`, then prints `head->value`. When `index` is 3, `head` is at the last node. After `head = head->next`, `head` becomes `NULL`. The next `printf` tries to access `head->value` where `head` is `NULL`, causing a segmentation fault (dereferencing uninitialized/NULL pointer).",
       "officialKeyVerified": true,
       "source": "PYQ",

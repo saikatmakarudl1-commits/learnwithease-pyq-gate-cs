@@ -362,7 +362,7 @@
       "topicName": "Boolean Algebra",
       "difficulty": "medium",
       "question": "Let $*$ be defined as $x * y = \\bar{x} + y$. Let $z = x * y$. The value of $z * x$ is",
-      "explanation": "Given $z = x * y = \\bar{x} + y$. Now, we evaluate $z * x$ using the definition of $*$:\\n$$z * x = (\\bar{x} + y) * x = \\overline{(\\bar{x} + y)} + x$$\\nUsing De Morgan's Law:\\n$$\\overline{(\\bar{x} + y)} = \\bar{\\bar{x}} \\cdot \\bar{y} = x \\cdot \\bar{y}$$\\nThus,\\n$$z * x = (x \\cdot \\bar{y}) + x$$\\nBy absorption law, $(x \\cdot \\bar{y}) + x = x$. Therefore, the correct option is (b).",
+      "explanation": "Given $z = x * y = \\bar{x} + y$. Now, we evaluate $z * x$ using the definition of $*$:\n$$z * x = (\\bar{x} + y) * x = \\overline{(\\bar{x} + y)} + x$$\nUsing De Morgan's Law:\n$$\\overline{(\\bar{x} + y)} = \\bar{\\bar{x}} \\cdot \\bar{y} = x \\cdot \\bar{y}$$\nThus,\n$$z * x = (x \\cdot \\bar{y}) + x$$\nBy absorption law, $(x \\cdot \\bar{y}) + x = x$. Therefore, the correct option is (b).",
       "officialKeyVerified": true,
       "convertedFromLegacy": false,
       "originalFormat": "MCQ",
@@ -396,7 +396,7 @@
       "topicName": "Microprocessor 8085",
       "difficulty": "easy",
       "question": "RST 7.5 interrupt in 8085 microprocessor executes service routine from interrupt vector location",
-      "explanation": "The interrupt vector location for an RST restart instruction in the 8085 microprocessor is calculated by multiplying the RST number by 8 (which is $8 \\times 8 = 64$ bytes or $38\\text{H}$ for RST 4.5, etc.). For RST 7.5, the vector address is $7.5 \\times 8 = 60$ in decimal. Converting 60 to hexadecimal:\\n$$60_{10} = 3\\text{C}_{16}$$\\nThus, the vector address is $003\\text{CH}$. Therefore, option (c) is correct.",
+      "explanation": "The interrupt vector location for an RST restart instruction in the 8085 microprocessor is calculated by multiplying the RST number by 8 (which is $8 \\times 8 = 64$ bytes or $38\\text{H}$ for RST 4.5, etc.). For RST 7.5, the vector address is $7.5 \\times 8 = 60$ in decimal. Converting 60 to hexadecimal:\n$$60_{10} = 3\\text{C}_{16}$$\nThus, the vector address is $003\\text{CH}$. Therefore, option (c) is correct.",
       "officialKeyVerified": true,
       "convertedFromLegacy": false,
       "originalFormat": "MCQ",
@@ -464,8 +464,8 @@
       "topicSlug": "computer-organization",
       "topicName": "Computer Organization",
       "difficulty": "medium",
-      "question": "The correct matching for the following pairs is:\\n\\n**(A)** DMA I/O \\quad\\quad\\quad\\quad\\quad\\quad\\quad (1) High speed RAM\\n**(B)** Cache \\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad (2) Disk\\n**(C)** Interrupt I/O \\quad\\quad\\quad\\quad\\quad\\quad (3) Printer\\n**(D)** Condition Code Register \\quad\\quad (4) ALU",
-      "explanation": "Matching the items:\\n- (A) DMA I/O is typically used for high-speed block data transfers between memory and secondary storage devices like Disks (A - 2).\\n- (B) Cache is implemented using High speed RAM (B - 1).\\n- (C) Interrupt I/O is commonly used for slower peripheral devices such as a Printer (C - 3).\\n- (D) Condition Code Register (Flags) is closely associated with the ALU operations (D - 4).\\n\\nTherefore, the correct mapping is A-2, B-1, C-3, D-4, making option (b) correct.",
+      "question": "The correct matching for the following pairs is:\n\n**(A)** DMA I/O \\quad\\quad\\quad\\quad\\quad\\quad\\quad (1) High speed RAM\n**(B)** Cache \\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad (2) Disk\n**(C)** Interrupt I/O \\quad\\quad\\quad\\quad\\quad\\quad (3) Printer\n**(D)** Condition Code Register \\quad\\quad (4) ALU",
+      "explanation": "Matching the items:\n- (A) DMA I/O is typically used for high-speed block data transfers between memory and secondary storage devices like Disks (A - 2).\n- (B) Cache is implemented using High speed RAM (B - 1).\n- (C) Interrupt I/O is commonly used for slower peripheral devices such as a Printer (C - 3).\n- (D) Condition Code Register (Flags) is closely associated with the ALU operations (D - 4).\n\nTherefore, the correct mapping is A-2, B-1, C-3, D-4, making option (b) correct.",
       "officialKeyVerified": true,
       "convertedFromLegacy": false,
       "originalFormat": "MCQ",
@@ -1395,7 +1395,7 @@
         "n!",
         "2^n",
         "n^n",
-        "\\binom{n}{2}"
+        "$\\binom{n}{2}$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true
@@ -1805,7 +1805,7 @@
       "options": [
         "n - 1",
         "n - 2",
-        "\\sqrt{2}(n - 1)",
+        "$\\sqrt{2}(n - 1)$",
         "n"
       ],
       "correctIndex": 0,

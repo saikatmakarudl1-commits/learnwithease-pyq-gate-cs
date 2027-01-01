@@ -1266,7 +1266,7 @@
       "topicName": "Compiler Design",
       "difficulty": "medium",
       "question": "Consider the following context-free grammar where the set of terminals is $\\{a, b, c, d, f\\}$.\n$$S \\to d a T \\mid R f$$\n$$T \\to a S \\mid b a T \\mid \\epsilon$$\n$$R \\to c a T R \\mid \\epsilon$$\nThe following is a partially-filled LL(1) parsing table.\n\nWhich one of the following choices represents the correct combination for the numbered cells in the parsing table (\"blank\" denotes that the corresponding cell is empty)?",
-      "explanation": "To fill the LL(1) table: For $S \\to R f$, $FIRST(Rf) = FIRST(R) = \\{c, \\epsilon\\}$. Since $R \\to \\epsilon$, $FIRST(Rf)$ also includes $FOLLOW(S) = \\{\\$\\}$. Thus, $S \\to Rf$ goes in $M[S, c]$ and $M[S, \\$]$. Cell (1) is $M[S, c] = S \\to Rf$. Cell (2) is $M[S, f] = S \\to Rf$. For $T \\to \\epsilon$, $FOLLOW(T) = \\{f, \\$\\}$. Thus $T \\to \\epsilon$ goes in $M[T, f]$ and $M[T, \\$]$. Cell (3) is $M[T, c]$ which is empty (blank). Cell (4) is $M[T, \\$] = T \\to \\epsilon$.",
+      "explanation": "To fill the LL(1) table: For $S \\to R f\\$, $FIRST(Rf) = FIRST(R) = \\{c, \\epsilon\\}$. Since $R \\to \\epsilon\\$, $FIRST(Rf)$ also includes $FOLLOW(S) = \\{\\$\\}$. Thus, $S \\to Rf$ goes in $M[S, c]$ and $M[S, \\$]$. Cell (1) is $M[S, c] = S \\to Rf$. Cell (2) is $M[S, f] = S \\to Rf$. For $T \\to \\epsilon\\$, $FOLLOW(T) = \\{f, \\$\\}$. Thus $T \\to \\epsilon$ goes in $M[T, f]$ and $M[T, \\$]$. Cell (3) is $M[T, c]$ which is empty (blank). Cell (4) is $M[T, \\$] = T \\to \\epsilon$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "diagramPath": "gate/cs/assets/2021_s1_q41.webp",
@@ -1360,7 +1360,7 @@
       "topicName": "Discrete Mathematics",
       "difficulty": "medium",
       "question": "Let $G$ be a group of order 6, and $H$ be a subgroup of $G$ such that $1 < |H| < 6$. Which one of the following options is correct?",
-      "explanation": "A group $G$ of order 6 can be cyclic (isomorphic to $\\mathbb{Z}_6$) or non-cyclic (isomorphic to $S_3$, the symmetric group on 3 elements). By Lagrange's theorem, the order of a subgroup $H$ must divide $|G|=6$. Given $1 < |H| < 6$, $|H|$ can be 2 or 3. Any group of prime order is cyclic. Since 2 and 3 are prime, $H$ must be cyclic. Thus, $G$ may not be cyclic, but $H$ is always cyclic.",
+      "explanation": "A group $G$ of order 6 can be cyclic (isomorphic to $\\mathbb{Z}_6$) or non-cyclic (isomorphic to $S_3$, the symmetric group on 3 elements). By Lagrange's theorem, the order of a subgroup $H$ must divide $G|=6$. Given $1 < |H| < 6$, $H|$ can be 2 or 3. Any group of prime order is cyclic. Since 2 and 3 are prime, $H$ must be cyclic. Thus, $G$ may not be cyclic, but $H$ is always cyclic.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

@@ -742,7 +742,7 @@
       "topicSlug": "c-programming",
       "topicName": "Programming in C",
       "difficulty": "medium",
-      "question": "Consider the following C program.\n```c\n#include<stdio.h>\nvoid mystery(int *ptra, int *ptrb) {\n    int *temp;\n    temp = ptrb;\n    ptrb = ptra;\n    ptra = temp;\n}\nint main() {\n    int a=2016, b=0, c=4, d=42;\n    mystery(&a, &b);\n    if (a < c)\n        mystery(&c, &a);\n    mystery(&a, &d);\n    printf(\"%d\\n\", a);\n}\n```\nThe output of the program is ________.",
+      "question": "Consider the following C program.\n```c\n#include<stdio.h>\nvoid mystery(int *ptra, int *ptrb) {\n    int *temp;\n    temp = ptrb;\n    ptrb = ptra;\n    ptra = temp;\n}\nint main() {\n    int a=2016, b=0, c=4, d=42;\n    mystery(&a, &b);\n    if (a < c)\n        mystery(&c, &a);\n    mystery(&a, &d);\n    printf(\"%d\n\", a);\n}\n```\nThe output of the program is ________.",
       "explanation": "The function `mystery` swaps the local pointer variables `ptra` and `ptrb` inside the function scope. It does NOT swap the values at the addresses pointed to by the pointers. Therefore, the values of `a`, `b`, `c`, and `d` remain unchanged throughout the execution of the program. The final value of `a` remains 2016.",
       "officialKeyVerified": true,
       "source": "PYQ",

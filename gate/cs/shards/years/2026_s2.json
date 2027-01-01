@@ -1112,7 +1112,7 @@
       "topicName": "Algorithms",
       "difficulty": "hard",
       "question": "Consider a complete graph $K_n$ with $n$ vertices ($n > 4$). Note that multiple spanning trees can be constructed over $K_n$. One of these spanning trees is represented as a set of edges. The Jaccard coefficient between any two sets is defined as the ratio of the size of the intersection of the two sets to the size of the union of the two sets.\nWhich one of the following options gives the lowest possible value for the Jaccard coefficient between any two spanning trees of $K_n$?",
-      "explanation": "A spanning tree of $K_n$ has $n-1$ edges. Two spanning trees can be edge-disjoint (i.e., they share no edges). If they share no edges, the size of the intersection is 0. The Jaccard coefficient is $\\frac{|T_1 \\cap T_2|}{|T_1 \\cup T_2|}$. If $|T_1 \\cap T_2| = 0$, the coefficient is 0. Since $n > 4$, it is always possible to find two edge-disjoint spanning trees in $K_n$.",
+      "explanation": "A spanning tree of $K_n$ has $n-1$ edges. Two spanning trees can be edge-disjoint (i.e., they share no edges). If they share no edges, the size of the intersection is 0. The Jaccard coefficient is $\\frac{|T_1 \\cap T_2|}{|T_1 \\cup T_2|}$. If $T_1 \\cap T_2| = 0$, the coefficient is 0. Since $n > 4$, it is always possible to find two edge-disjoint spanning trees in $K_n$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

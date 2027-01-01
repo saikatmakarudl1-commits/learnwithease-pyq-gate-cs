@@ -237,8 +237,8 @@
       "topicSlug": "quantitative-aptitude",
       "topicName": "Quantitative Aptitude",
       "difficulty": "medium",
-      "question": "If $x$ is real and $|x^2 - 2x + 3| = 11$, then possible values of $|-x^3 + x^2 - x|$ include\n(A) 2, 4\n(B) 2, 14\n(C) 4, 52\n(D) 14, 52",
-      "explanation": "$x^2 - 2x + 3 = 11 \\implies x^2 - 2x - 8 = 0 \\implies (x-4)(x+2) = 0 \\implies x=4, -2$. \nIf $x=4$, $|-x^3 + x^2 - x| = |-64 + 16 - 4| = |-52| = 52$. \nIf $x=-2$, $|-x^3 + x^2 - x| = |-(-8) + 4 - (-2)| = |8+4+2| = 14$. \n$x^2 - 2x + 3 = -11 \\implies x^2 - 2x + 14 = 0$ (no real roots).",
+      "question": "If $x$ is real and $x^2 - 2x + 3| = 11$, then possible values of $-x^3 + x^2 - x|$ include\n(A) 2, 4\n(B) 2, 14\n(C) 4, 52\n(D) 14, 52",
+      "explanation": "$x^2 - 2x + 3 = 11 \\implies x^2 - 2x - 8 = 0 \\implies (x-4)(x+2) = 0 \\implies x=4, -2$. \nIf $x=4$, $-x^3 + x^2 - x| = |-64 + 16 - 4| = |-52| = 52$. \nIf $x=-2$, $-x^3 + x^2 - x| = |-(-8) + 4 - (-2)| = |8+4+2| = 14$. \n$x^2 - 2x + 3 = -11 \\implies x^2 - 2x + 14 = 0$ (no real roots).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1744,7 +1744,7 @@
       "topicName": "Probability",
       "difficulty": "medium",
       "question": "The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT divisible by 2, 3 or 5 is \\_\\_\\_\\_\\_.",
-      "explanation": "Using inclusion-exclusion, the number of integers divisible by 2, 3, or 5 in $\\{1, \\dots, 100\\}$ is $|A \\cup B \\cup C| = |A| + |B| + |C| - (|A \\cap B| + |A \\cap C| + |B \\cap C|) + |A \\cap B \\cap C|$, where $|A| = \\lfloor 100/2 \\rfloor = 50$, $|B| = \\lfloor 100/3 \\rfloor = 33$, $|C| = \\lfloor 100/5 \\rfloor = 20$. Intersections: $|A \\cap B| = \\lfloor 100/6 \\rfloor = 16$, $|A \\cap C| = \\lfloor 100/10 \\rfloor = 10$, $|B \\cap C| = \\lfloor 100/15 \\rfloor = 6$, $|A \\cap B \\cap C| = \\lfloor 100/30 \\rfloor = 3$. Total divisible = $50 + 33 + 20 - (16 + 10 + 6) + 3 = 103 - 32 + 3 = 74$. Not divisible = $100 - 74 = 26$. Probability = $26/100 = 0.26$.",
+      "explanation": "Using inclusion-exclusion, the number of integers divisible by 2, 3, or 5 in $\\{1, \\dots, 100\\}$ is $A \\cup B \\cup C| = |A| + |B| + |C| - (|A \\cap B| + |A \\cap C| + |B \\cap C|) + |A \\cap B \\cap C|$, where $A| = \\lfloor 100/2 \\rfloor = 50$, $B| = \\lfloor 100/3 \\rfloor = 33$, $C| = \\lfloor 100/5 \\rfloor = 20$. Intersections: $A \\cap B| = \\lfloor 100/6 \\rfloor = 16$, $A \\cap C| = \\lfloor 100/10 \\rfloor = 10$, $B \\cap C| = \\lfloor 100/15 \\rfloor = 6$, $A \\cap B \\cap C| = \\lfloor 100/30 \\rfloor = 3$. Total divisible = $50 + 33 + 20 - (16 + 10 + 6) + 3 = 103 - 32 + 3 = 74$. Not divisible = $100 - 74 = 26$. Probability = $26/100 = 0.26$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

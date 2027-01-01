@@ -328,8 +328,8 @@
       "topicSlug": "propositional-logic",
       "topicName": "Propositional Logic",
       "difficulty": "easy",
-      "question": "Consider the following two statements:\\n$S1$: If a candidate is known to be corrupt, then he will not be elected\\n$S2$: If a candidate is kind, he will be elected\\n\\nWhich one of the following statements follows from $S1$ and $S2$ as per sound inference rules of logic?",
-      "explanation": "$S1$: $C \\rightarrow \\neg E$\\n$S2$: $K \\rightarrow E$\\nBy contrapositive and hypothetical syllogism: $K \\rightarrow E \\equiv \\neg E \\rightarrow \\neg K$. Combined with $C \\rightarrow \\neg E$, we get $C \\rightarrow \\neg K$, whose contrapositive is $K \\rightarrow \\neg C$ (If a person is kind, he is not known to be corrupt).",
+      "question": "Consider the following two statements:\n$S1$: If a candidate is known to be corrupt, then he will not be elected\n$S2$: If a candidate is kind, he will be elected\n\\nWhich one of the following statements follows from $S1$ and $S2$ as per sound inference rules of logic?",
+      "explanation": "$S1$: $C \\rightarrow \\neg E$\n$S2$: $K \\rightarrow E$\nBy contrapositive and hypothetical syllogism: $K \\rightarrow E \\equiv \\neg E \\rightarrow \\neg K$. Combined with $C \\rightarrow \\neg E$, we get $C \\rightarrow \\neg K$, whose contrapositive is $K \\rightarrow \\neg C$ (If a person is kind, he is not known to be corrupt).",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1378,8 +1378,8 @@
       "topicSlug": "regular-languages",
       "topicName": "Regular Languages",
       "difficulty": "medium",
-      "question": "Which of the following languages is/are regular?\n$$\\begin{align*}\nL_1 &= \\{wxw^{R} \\mid w, x \\in \\{a, b\\}^{*}, |w|, |x| > 0\\}, w^{R} \\text{ is the reverse of string } w \\\\\nL_2 &= \\{a^{n}b^{m} \\mid m \\neq n \\text{ and } m, n \\ge 0\\} \\\\\nL_3 &= \\{a^{p}b^{q}c^{r} \\mid p, q, r \\ge 0\\}\n\\end{align*}$",
-      "explanation": "$L_1$ contains any string containing some non-empty prefix $w$ and its reverse $w^R$ separated by $x$. Since $|w|>0$, $wxw^R$ covers all strings of length $\\ge 3$ over $\\{a,b\\}$ which is regular (or rather, the condition simplifies to $\\Sigma^+ \\Sigma^+ \\Sigma^+$ which is regular). $L_3$ is regular because it is a finite union/product of regular expressions ($a^* b^* c^*$). $L_2$ is context-free, not regular.",
+      "question": "Which of the following languages is/are regular?\n$$\\begin{aligned}\nL_1 &= \\{wxw^{R} \\mid w, x \\in \\{a, b\\}^{*}, |w|, |x| > 0\\}, w^{R} \\text{ is the reverse of string } w \\\\\nL_2 &= \\{a^{n}b^{m} \\mid m \\neq n \\text{ and } m, n \\ge 0\\} \\\\\nL_3 &= \\{a^{p}b^{q}c^{r} \\mid p, q, r \\ge 0\\}\n\\end{aligned}$",
+      "explanation": "$L_1$ contains any string containing some non-empty prefix $w$ and its reverse $w^R$ separated by $x$. Since $w|>0$, $wxw^R$ covers all strings of length $\\ge 3$ over $\\{a,b\\}$ which is regular (or rather, the condition simplifies to $\\Sigma^+ \\Sigma^+ \\Sigma^+$ which is regular). $L_3$ is regular because it is a finite union/product of regular expressions ($a^* b^* c^*$). $L_2$ is context-free, not regular.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1562,7 +1562,7 @@
       "topicSlug": "programming-in-c-and-stacks",
       "topicName": "C Programming & Stacks",
       "difficulty": "medium",
-      "question": "Consider the C program below.\n\n```c\n#include <stdio.h>\nint *A, stkTop;\n\nint stkFunc(int opcode, int val)\n{\n    static int size=0, stkTop=0;\n\n    switch (opcode) {\n        case -1: size = val; break;\n        case  0: if (stkTop < size) A[stkTop++] = val; break;\n        default: if (stkTop) return A[--stkTop];\n    }\n    return -1;\n}\n\nint main()\n{\n    int B[20]; A = B; stkTop = -1;\n\n    stkFunc(-1, 10);\n    stkFunc(0, 5);\n    stkFunc(0, 10);\n    printf(\"%d\\n\", stkFunc(1, 0) + stkFunc(1, 0));\n}\n```\n\nThe value printed by the above program is __________.",
+      "question": "Consider the C program below.\n\n```c\n#include <stdio.h>\nint *A, stkTop;\n\nint stkFunc(int opcode, int val)\n{\n    static int size=0, stkTop=0;\n\n    switch (opcode) {\n        case -1: size = val; break;\n        case  0: if (stkTop < size) A[stkTop++] = val; break;\n        default: if (stkTop) return A[--stkTop];\n    }\n    return -1;\n}\n\nint main()\n{\n    int B[20]; A = B; stkTop = -1;\n\n    stkFunc(-1, 10);\n    stkFunc(0, 5);\n    stkFunc(0, 10);\n    printf(\"%d\n\", stkFunc(1, 0) + stkFunc(1, 0));\n}\n```\n\nThe value printed by the above program is __________.",
       "natRange": {
         "min": 15.0,
         "max": 15.0
@@ -1825,7 +1825,7 @@
       "topicName": "Graph Theory",
       "difficulty": "easy",
       "question": "A graph is self-complementary if it is isomorphic to its complement. For all self-complementary graphs on $n$ vertices, $n$ is",
-      "explanation": "A graph $G$ with $n$ vertices has $\\binom{n}{2}$ edges. If $G$ is self-complementary, $|E(G)| = |E(\\bar{G})| = \\frac{1}{2} \\binom{n}{2} = \\frac{n(n-1)}{4}$. For this to be an integer, $n(n-1)$ must be divisible by 4. This occurs when $n \\equiv 0 \\pmod 4$ or $n \\equiv 1 \\pmod 4$.",
+      "explanation": "A graph $G$ with $n$ vertices has $\\binom{n}{2}$ edges. If $G$ is self-complementary, $E(G)| = |E(\\bar{G})| = \\frac{1}{2} \\binom{n}{2} = \\frac{n(n-1)}{4}$. For this to be an integer, $n(n-1)$ must be divisible by 4. This occurs when $n \\equiv 0 \\pmod 4$ or $n \\equiv 1 \\pmod 4$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

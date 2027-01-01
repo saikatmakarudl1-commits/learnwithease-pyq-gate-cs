@@ -368,9 +368,9 @@
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
-        "(A) For any subsets $A$ and $B$ of $X$, $|f(A \\cup B)| = |f(A)| + |f(B)|$",
+        "(A) For any subsets $A$ and $B$ of $X$, $f(A \\cup B)| = |f(A)| + |f(B)|$",
         "(B) For any subsets $A$ and $B$ of $X$, $f(A \\cap B) = f(A) \\cap f(B)$",
-        "(C) For any subsets $A$ and $B$ of $X$, $|f(A \\cap B)| = \\min \\{|f(A)|, |f(B)|\\}$",
+        "(C) For any subsets $A$ and $B$ of $X$, $f(A \\cap B)| = \\min \\{|f(A)|, |f(B)|\\}$",
         "(D) For any subsets $S$ and $T$ of $Y$, $f^{-1}(S \\cap T) = f^{-1}(S) \\cap f^{-1}(T)$"
       ],
       "correctIndex": 3,
@@ -395,7 +395,7 @@
       "topicName": "Group Theory",
       "difficulty": "medium",
       "question": "Let $G$ be a group with 15 elements. Let $L$ be a subgroup of $G$. It is known that $L \\neq G$ and that the size of $L$ is at least 4. The size of $L$ is ________.",
-      "explanation": "By Lagrange's Theorem, the order of a subgroup $L$ must divide the order of the group $G$. Here $|G| = 15$. The divisors of 15 are 1, 3, 5, and 15. We are given $|L| \\neq |G|$ (so $|L| \\neq 15$) and $|L| \\ge 4$. The only divisor of 15 that satisfies these conditions is 5.",
+      "explanation": "By Lagrange's Theorem, the order of a subgroup $L$ must divide the order of the group $G$. Here $G| = 15$. The divisors of 15 are 1, 3, 5, and 15. We are given $L| \\neq |G|$ (so $L| \\neq 15$) and $L| \\ge 4$. The only divisor of 15 that satisfies these conditions is 5.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {

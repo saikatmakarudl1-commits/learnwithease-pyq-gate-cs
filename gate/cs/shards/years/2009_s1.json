@@ -598,7 +598,7 @@
       "topicSlug": "c-programming",
       "topicName": "C Programming",
       "difficulty": "medium",
-      "question": "Consider the program below:\n```c\n#include <stdio.h>\nint fun(int n, int *f_p) {\n    int t, f;\n    if (n <= 1) {\n        *f_p = 1;\n        return 1;\n    }\n    t = fun(n-1, f_p);\n    f = t + *f_p;\n    *f_p = t;\n    return f;\n}\nint main() {\n    int x = 15;\n    printf(\"%d\\n\", fun(5, &x));\n    return 0;\n}\n```\nThe value printed is",
+      "question": "Consider the program below:\n```c\n#include <stdio.h>\nint fun(int n, int *f_p) {\n    int t, f;\n    if (n <= 1) {\n        *f_p = 1;\n        return 1;\n    }\n    t = fun(n-1, f_p);\n    f = t + *f_p;\n    *f_p = t;\n    return f;\n}\nint main() {\n    int x = 15;\n    printf(\"%d\n\", fun(5, &x));\n    return 0;\n}\n```\nThe value printed is",
       "explanation": "The function `fun` computes Fibonacci numbers while passing the previous Fibonacci value back through the pointer `f_p`:\n- `fun(1)` returns 1, `*f_p = 1`\n- `fun(2)`: `t = fun(1)` returns 1, `*f_p` becomes 1. `f = 1 + 1 = 2`, `*f_p = t = 1`, returns 2.\n- `fun(3)`: returns 3, `*f_p` becomes 2.\n- `fun(4)`: returns 5, `*f_p` becomes 3.\n- `fun(5)`: returns $5 + 3 = 8$, `*f_p` becomes 5.\nThus, `fun(5, &x)` returns 8.",
       "officialKeyVerified": true,
       "convertedFromLegacy": false,

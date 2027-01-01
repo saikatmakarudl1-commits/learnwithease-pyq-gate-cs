@@ -176,7 +176,7 @@
       "topicName": "Set Theory",
       "difficulty": "medium",
       "question": "Among 150 faculty members in an institute, 55 are connected with each other through Facebook and 85 are connected through WhatsApp. 30 faculty members do not have Facebook or WhatsApp accounts. The number of faculty members connected only through Facebook accounts is ________.",
-      "explanation": "Total = 150. Neither = 30. So, Facebook $\\cup$ WhatsApp = 150 - 30 = 120. Let F be Facebook users and W be WhatsApp users. $|F| = 55, |W| = 85$. $|F \\cup W| = |F| + |W| - |F \\cap W| \\implies 120 = 55 + 85 - |F \\cap W| \\implies |F \\cap W| = 140 - 120 = 20$. Only Facebook = $|F| - |F \\cap W| = 55 - 20 = 35$.",
+      "explanation": "Total = 150. Neither = 30. So, Facebook $\\cup$ WhatsApp = 150 - 30 = 120. Let F be Facebook users and W be WhatsApp users. $F| = 55, |W| = 85$. $F \\cup W| = |F| + |W| - |F \\cap W| \\implies 120 = 55 + 85 - |F \\cap W| \\implies |F \\cap W| = 140 - 120 = 20$. Only Facebook = $F| - |F \\cap W| = 55 - 20 = 35$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1510,7 +1510,7 @@
       "topicSlug": "graph-theory",
       "topicName": "Graph Theory",
       "difficulty": "medium",
-      "question": "In an adjacency list representation of an undirected simple graph $G = (V, E)$, each edge $(u, v)$ has two adjacency list entries: $[v]$ in the adjacency list of $u$, and $[u]$ in the adjacency list of $v$. These are called twins of each other. A twin pointer is a pointer from an adjacency list entry to its twin. If $|E| = m$ and $|V| = n$, and the memory size is not a constraint, what is the time complexity of the most efficient algorithm to set the twin pointer in each entry in each adjacency list?\n(A) $\\Theta(n^2)$\n(B) $\\Theta(n+m)$\n(C) $\\Theta(m^2)$\n(D) $\\Theta(n^4)$",
+      "question": "In an adjacency list representation of an undirected simple graph $G = (V, E)$, each edge $(u, v)$ has two adjacency list entries: $[v]$ in the adjacency list of $u$, and $[u]$ in the adjacency list of $v$. These are called twins of each other. A twin pointer is a pointer from an adjacency list entry to its twin. If $E| = m$ and $V| = n$, and the memory size is not a constraint, what is the time complexity of the most efficient algorithm to set the twin pointer in each entry in each adjacency list?\n(A) $\\Theta(n^2)$\n(B) $\\Theta(n+m)$\n(C) $\\Theta(m^2)$\n(D) $\\Theta(n^4)$",
       "explanation": "We can iterate through all vertices $u \\in V$. For each neighbor $v$ in $u$'s list, we need to find the entry for $u$ in $v$'s list. Using a hash map or by pre-processing, we can achieve this in $O(n+m)$ time.",
       "officialKeyVerified": true,
       "source": "PYQ",

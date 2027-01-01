@@ -918,7 +918,7 @@
       "topicSlug": "process-state-transitions",
       "topicName": "Ready Queue Entries",
       "difficulty": "easy",
-      "question": "Q.29 Suppose in a multiprogramming environment, the following C program segment is \nexecuted. A process goes into I/O queue whenever an I/O related operation is \nperformed. Assume that there will always be a context switch whenever a process \nrequests for an I/O, and also whenever the process returns from an I/O. The number \nof times the process will enter the ready queue during its lifetime (not counting the \ntime the process enters the ready queue when it is run initially) is _______. (Answer \nin integer)\n```c\nint main()\n{\n int x=0,i=0;\n scanf(\"%d\",&x);\n for(i=0; i<20; i++)\n {\n x = x+20;\n printf(\"%d\\n\",x);\n }\n return 0;\n}\n```",
+      "question": "Q.29 Suppose in a multiprogramming environment, the following C program segment is \nexecuted. A process goes into I/O queue whenever an I/O related operation is \nperformed. Assume that there will always be a context switch whenever a process \nrequests for an I/O, and also whenever the process returns from an I/O. The number \nof times the process will enter the ready queue during its lifetime (not counting the \ntime the process enters the ready queue when it is run initially) is _______. (Answer \nin integer)\n```c\nint main()\n{\n int x=0,i=0;\n scanf(\"%d\",&x);\n for(i=0; i<20; i++)\n {\n x = x+20;\n printf(\"%d\n\",x);\n }\n return 0;\n}\n```",
       "explanation": "One `scanf` before the loop plus `20` `printf` calls inside the loop trigger `21` blocking I/O operations. Each completion returns the process to the ready queue once, giving `21` entries.",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1271,7 +1271,7 @@
       "topicName": "Engineering Mathematics",
       "difficulty": "medium",
       "question": "Let $A$ be a $2 \\times 2$ matrix as given.\n$$A = \\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$$\nWhat are the eigenvalues of the matrix $A^{13}$?",
-      "explanation": "The characteristic equation of $A$ is $|A - \\lambda I| = 0$, which is $(1-\\lambda)(-1-\\lambda) - 1 = 0 \\implies \\lambda^2 - 1 - 1 = 0 \\implies \\lambda^2 = 2$. Thus, eigenvalues of $A$ are $\\lambda_1 = \\sqrt{2}$ and $\\lambda_2 = -\\sqrt{2}$. By the spectral mapping theorem, the eigenvalues of $A^{13}$ are $\\lambda_1^{13} = (\\sqrt{2})^{13} = 2^{6.5} = 2^6 \\cdot \\sqrt{2} = 64\\sqrt{2}$ and $\\lambda_2^{13} = (-\\sqrt{2})^{13} = -(\\sqrt{2})^{13} = -64\\sqrt{2}$.",
+      "explanation": "The characteristic equation of $A$ is $A - \\lambda I| = 0$, which is $(1-\\lambda)(-1-\\lambda) - 1 = 0 \\implies \\lambda^2 - 1 - 1 = 0 \\implies \\lambda^2 = 2$. Thus, eigenvalues of $A$ are $\\lambda_1 = \\sqrt{2}$ and $\\lambda_2 = -\\sqrt{2}$. By the spectral mapping theorem, the eigenvalues of $A^{13}$ are $\\lambda_1^{13} = (\\sqrt{2})^{13} = 2^{6.5} = 2^6 \\cdot \\sqrt{2} = 64\\sqrt{2}$ and $\\lambda_2^{13} = (-\\sqrt{2})^{13} = -(\\sqrt{2})^{13} = -64\\sqrt{2}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

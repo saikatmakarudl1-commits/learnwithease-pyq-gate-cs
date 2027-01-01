@@ -928,7 +928,7 @@
       "topicName": "Virtual Memory",
       "difficulty": "medium",
       "question": "Let the page fault service time be $10\\text{ ms}$ in a computer with average memory access time being $20\\text{ ns}$. If one page fault is generated for every $10^6$ memory accesses, what is the effective access time for the memory?",
-      "explanation": "Given:\\nPage fault service time ($p_f$) = $10\\text{ ms} = 10 \\times 10^6\\text{ ns} = 10^7\\text{ ns}$\\nMemory access time ($m$) = $20\\text{ ns}$\\nProbability of page fault ($p$) = $\\frac{1}{10^6} = 10^{-6}$\\nEffective access time (EAT) = $(1 - p) \\times m + p \\times p_f$\\n$\\text{EAT} = (1 - 10^{-6}) \\times 20 + 10^{-6} \\times 10^7$\\n$\\text{EAT} \\approx 20 + 10 = 30\\text{ ns}$.",
+      "explanation": "Given:\\nPage fault service time ($p_f$) = $10\\text{ ms} = 10 \\times 10^6\\text{ ns} = 10^7\\text{ ns}$\\nMemory access time ($m$) = $20\\text{ ns}$\\nProbability of page fault ($p$) = $\\frac{1}{10^6} = 10^{-6}$\\nEffective access time (EAT) = $(1 - p) \\times m + p \\times p_f$\n$\\text{EAT} = (1 - 10^{-6}) \\times 20 + 10^{-6} \\times 10^7$\n$\\text{EAT} \\approx 20 + 10 = 30\\text{ ns}$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -989,8 +989,8 @@
       "topicSlug": "arrays-and-pointers",
       "topicName": "Arrays and Pointers",
       "difficulty": "medium",
-      "question": "What does the following fragment of C program print?\\n```c\\nChar c[] = \\\"GATE2011\\\";\\nchar *p = c;\\nprintf(\\\"%s\\\", p + p[3] - p[1]);\\n```",
-      "explanation": "String `c` is `\"GATE2011\"` with indices:\\n`c[0] = 'G', c[1] = 'A', c[2] = 'T', c[3] = 'E', c[4] = '2', ...`\\n`p` points to `c[0]`.\\n`p[3]` is `c[3]`, which is `'E'` (ASCII 69).\\n`p[1]` is `c[1]`, which is `'A'` (ASCII 65).\\n`p[3] - p[1] = 69 - 65 = 4`.\\nThus, `p + p[3] - p[1]` evaluates to `p + 4`, which points to the substring starting at index 4 (`'2'`).\\nPrinting with `\"%s\"` prints `2011`.",
+      "question": "What does the following fragment of C program print?\n```c\\nChar c[] = \\\"GATE2011\\\";\\nchar *p = c;\\nprintf(\\\"%s\\\", p + p[3] - p[1]);\n```",
+      "explanation": "String `c` is `\"GATE2011\"` with indices:\n`c[0] = 'G', c[1] = 'A', c[2] = 'T', c[3] = 'E', c[4] = '2', ...`\n`p` points to `c[0]`.\n`p[3]` is `c[3]`, which is `'E'` (ASCII 69).\n`p[1]` is `c[1]`, which is `'A'` (ASCII 65).\n`p[3] - p[1] = 69 - 65 = 4`.\nThus, `p + p[3] - p[1]` evaluates to `p + 4`, which points to the substring starting at index 4 (`'2'`).\\nPrinting with `\"%s\"` prints `2011`.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1021,7 +1021,7 @@
       "topicName": "Trees",
       "difficulty": "medium",
       "question": "A max-heap is a heap where the value of each parent is greater than or equal to the value of its children. Which of the following is a max-heap?",
-      "explanation": "Checking the max-heap property (parent $\\ge$ children) for tree (A):\\n- Root 10: children 8, 6 (10 $\\ge$ 8, 10 $\\ge$ 6)\\n- Node 8: children 4, 5 (8 $\\ge$ 4, 8 $\\ge$ 5)\\n- Node 6: child 2 (6 $\\ge$ 2)\\n- Node 5: child 1 (5 $\\ge$ 1)\\nAll parent-child relations satisfy the max-heap property in (A). (B) has 6 with children 1, 2 and another node violating; (C) has 10 with children 5, 6, but node 5 has children 8, 2 (8 > 5 violation); (D) violates at root.",
+      "explanation": "Checking the max-heap property (parent $\\ge$ children) for tree (A):\n- Root 10: children 8, 6 (10 $\\ge$ 8, 10 $\\ge$ 6)\n- Node 8: children 4, 5 (8 $\\ge$ 4, 8 $\\ge$ 5)\n- Node 6: child 2 (6 $\\ge$ 2)\n- Node 5: child 1 (5 $\\ge$ 1)\\nAll parent-child relations satisfy the max-heap property in (A). (B) has 6 with children 1, 2 and another node violating; (C) has 10 with children 5, 6, but node 5 has children 8, 2 (8 > 5 violation); (D) violates at root.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [
@@ -1082,7 +1082,7 @@
       "topicSlug": "dynamic-programming",
       "topicName": "Dynamic Programming",
       "difficulty": "medium",
-      "question": "An algorithm to find the length of the longest monotonically increasing sequence of numbers in an array $A[0 : n-1]$ is given below.\\nLet $L_i$ denote the length of the longest monotonically increasing sequence starting at index $i$ in the array.\\nInitialize $L_{n-1} = 1$.\\nFor all $i$ such that $0 \\le i \\le n-2$\\n$$L_i = \\begin{cases} 1 + L_{i+1} & \\text{if } A[i] < A[i+1] \\\\ 1 & \\text{Otherwise} \\end{cases}$$\\nFinally the length of the longest monotonically increasing sequence is $\\text{Max}(L_0, L_1, \\dots, L_{n-1})$.\\nWhich of the following statements is TRUE?",
+      "question": "An algorithm to find the length of the longest monotonically increasing sequence of numbers in an array $A[0 : n-1]$ is given below.\nLet $L_i$ denote the length of the longest monotonically increasing sequence starting at index $i$ in the array.\\nInitialize $L_{n-1} = 1$.\nFor all $i$ such that $0 \\le i \\le n-2$\n$$L_i = \\begin{cases} 1 + L_{i+1} & \\text{if } A[i] < A[i+1] \\\\ 1 & \\text{Otherwise} \\end{cases}$$\nFinally the length of the longest monotonically increasing sequence is $\\text{Max}(L_0, L_1, \\dots, L_{n-1})$.\\nWhich of the following statements is TRUE?",
       "explanation": "The problem is solved by breaking it down into overlapping subproblems and using memoization/tabulation ($L_i$ depends on $L_{i+1}$), which is characteristic of the dynamic programming paradigm.",
       "officialKeyVerified": true,
       "source": "PYQ",

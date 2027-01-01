@@ -90,7 +90,7 @@
         "P = Q = 0",
         "P = Q = 1",
         "P = 1; Q = -1",
-        "\\frac{P}{Q} = 0"
+        "$\\frac{P}{Q} = 0$"
       ],
       "correctIndex": 0,
       "gate2027InSyllabus": true
@@ -585,7 +585,7 @@
       "topicSlug": "c-programming",
       "topicName": "Programming in C",
       "difficulty": "medium",
-      "question": "Consider the following C program:\n```c\n#include <stdio.h>\nvoid stringcopy(char *, char *);\nint main() {\n    char a[30] = \"@#Hello World!\";\n    stringcopy(a, a + 2);\n    printf(\"%s\\n\", a);\n    return 0;\n}\nvoid stringcopy(char *s, char *t) {\n    while(*t)\n        *s++ = *t++;\n}\n```\nWhich ONE of the following will be the output of the program?",
+      "question": "Consider the following C program:\n```c\n#include <stdio.h>\nvoid stringcopy(char *, char *);\nint main() {\n    char a[30] = \"@#Hello World!\";\n    stringcopy(a, a + 2);\n    printf(\"%s\n\", a);\n    return 0;\n}\nvoid stringcopy(char *s, char *t) {\n    while(*t)\n        *s++ = *t++;\n}\n```\nWhich ONE of the following will be the output of the program?",
       "explanation": "The string `a` is \"@#Hello World!\". The function `stringcopy(a, a + 2)` copies the string starting from index 2 (\"Hello World!\") into the memory starting at `a`. Since the source string is shorter than the destination buffer and the copy operation overwrites the original string, the first 12 characters of `a` become \"Hello World!\". The original string had a length of 14 (including null terminator). The copy operation copies the characters and the null terminator. The remaining characters at the end of the original string ('d' and '!') are not overwritten because the loop terminates when it hits the null terminator of the source string. Thus, the buffer `a` becomes \"Hello World!d!\".",
       "officialKeyVerified": true,
       "source": "PYQ",
@@ -1120,7 +1120,7 @@
       "topicName": "Flow Control Protocols",
       "difficulty": "medium",
       "question": "Suppose we are transmitting frames between two nodes using Stop-and-Wait protocol. The frame size is $3000$ bits. The transmission rate of the channel is $2000$ bps (bits/second) and the propagation delay between the two nodes is $100$ milliseconds. Assume that the processing times at the source and destination are negligible. Also, assume that the size of the acknowledgement packet is negligible. Which ONE of the following most accurately gives the channel utilization for the above scenario in percentage?",
-      "explanation": "Transmission time $T_t = \\frac{\\text{Frame size}}{\\text{Bandwidth}} = \\frac{3000\\text{ bits}}{2000\\text{ bps}} = 1.5\\text{ seconds}$.\nPropagation delay $T_p = 100\\text{ ms} = 0.1\\text{ seconds}$.\nChannel utilization for Stop-and-Wait protocol is given by:\n$$U = \\frac{T_t}{T_t + 2T_p} = \\frac{1.5}{1.5 + 2(0.1)} = \\frac{1.5}{1.5 + 0.2} = \\frac{1.5}{1.7} \\approx 0.88235 = 88.23\\%$.",
+      "explanation": "Transmission time $T_t = \\frac{\\text{Frame size}}{\\text{Bandwidth}} = \\frac{3000\\text{ bits}}{2000\\text{ bps}} = 1.5\\text{ seconds}$.\nPropagation delay $T_p = 100\\text{ ms} = 0.1\\text{ seconds}$.\nChannel utilization for Stop-and-Wait protocol is given by:\n$$U = \\frac{T_t}{T_t + 2T_p} = \\frac{1.5}{1.5 + 2(0.1)} = \\frac{1.5}{1.5 + 0.2} = \\frac{1.5}{1.7} \\approx 0.88235 = 88.23\\%$$.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

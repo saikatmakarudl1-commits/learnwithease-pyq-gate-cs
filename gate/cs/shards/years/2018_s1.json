@@ -824,7 +824,7 @@
       "topicName": "Engineering Mathematics",
       "difficulty": "medium",
       "question": "Consider a matrix $A = uv^T$ where $u = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}, v = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$. Note that $v^T$ denotes the transpose of $v$. The largest eigenvalue of $A$ is ____.",
-      "explanation": "$A = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 \\\\ 2 & 2 \\end{pmatrix}$. The characteristic equation is $|A - \\lambda I| = 0 \\implies (1-\\lambda)(2-\\lambda) - 2 = 0 \\implies \\lambda^2 - 3\\lambda + 2 - 2 = 0 \\implies \\lambda^2 - 3\\lambda = 0$. Eigenvalues are $\\lambda = 0, 3$. The largest is 3.",
+      "explanation": "$A = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 \\\\ 2 & 2 \\end{pmatrix}$. The characteristic equation is $A - \\lambda I| = 0 \\implies (1-\\lambda)(2-\\lambda) - 2 = 0 \\implies \\lambda^2 - 3\\lambda + 2 - 2 = 0 \\implies \\lambda^2 - 3\\lambda = 0$. Eigenvalues are $\\lambda = 0, 3$. The largest is 3.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "natRange": {
@@ -1201,8 +1201,8 @@
       "topicSlug": "graph-traversal",
       "topicName": "Graph Traversal",
       "difficulty": "medium",
-      "question": "Let $G$ be a simple undirected graph. Let $T_D$ be a depth first search tree of $G$. Let $T_B$ be a breadth first search tree of $G$. Consider the following statements.\n(I) No edge of $G$ is a cross edge with respect to $T_D$. (A cross edge in $G$ is between two nodes neither of which is an ancestor of the other in $T_D$.)\n(II) For every edge $(u,v)$ of $G$, if $u$ is at depth $i$ and $v$ is at depth $j$ in $T_B$, then $|i - j| = 1$.\nWhich of the statements above must necessarily be true?",
-      "explanation": "In an undirected graph, DFS produces only tree edges and back edges; there are no cross edges (I is true). In BFS, an edge can connect nodes at the same level ($|i-j|=0$) or adjacent levels ($|i-j|=1$), so II is false.",
+      "question": "Let $G$ be a simple undirected graph. Let $T_D$ be a depth first search tree of $G$. Let $T_B$ be a breadth first search tree of $G$. Consider the following statements.\n(I) No edge of $G$ is a cross edge with respect to $T_D$. (A cross edge in $G$ is between two nodes neither of which is an ancestor of the other in $T_D$.)\n(II) For every edge $(u,v)$ of $G$, if $u$ is at depth $i$ and $v$ is at depth $j$ in $T_B$, then $i - j| = 1$.\nWhich of the statements above must necessarily be true?",
+      "explanation": "In an undirected graph, DFS produces only tree edges and back edges; there are no cross edges (I is true). In BFS, an edge can connect nodes at the same level ($|i-j|=0$) or adjacent levels ($i-j|=1$), so II is false.",
       "officialKeyVerified": true,
       "source": "PYQ",
       "options": [

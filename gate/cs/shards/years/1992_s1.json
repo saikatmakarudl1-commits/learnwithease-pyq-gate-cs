@@ -1565,7 +1565,7 @@
       "topicName": "Group Theory",
       "difficulty": "hard",
       "question": "In a finite group G of even order, how many elements x satisfy $x = x^{-1}$ ($x^2 = e$), including the identity element?",
-      "explanation": "By pairing each element $x$ with its inverse $x^{-1}$, elements with $x \\neq x^{-1}$ come in pairs. Since $|G|$ is even, there must be at least an even number of elements equal to their inverse, which includes at least $e$ and one element of order 2 (minimum 2 elements).",
+      "explanation": "By pairing each element $x$ with its inverse $x^{-1}$, elements with $x \\neq x^{-1}$ come in pairs. Since $G|$ is even, there must be at least an even number of elements equal to their inverse, which includes at least $e$ and one element of order 2 (minimum 2 elements).",
       "officialKeyVerified": true,
       "convertedFromLegacy": true,
       "originalFormat": "DESCRIPTIVE",
